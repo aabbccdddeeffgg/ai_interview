@@ -1,0 +1,23 @@
+{
+  "email": "211278922@qq.com",
+  "job": {
+    "company": "某数据分析公司",
+    "description": "负责公司业务数据的采集、清洗、分析和可视化，为业务决策提供数据支持。使用 Python、SQL 等工具进行数据分析，撰写分析报告并提出优化建议。与产品、运营团队合作，推动数据驱动的业务增长。",
+    "education": "本科",
+    "experience": "1-2 年",
+    "location": "深圳",
+    "salary": "10-15K",
+    "title": "数据分析师",
+    "type": "数据分析",
+    "similarity": 80
+  },
+  "resumeMarkdown": "# Python开发工程师\n\n**上海 | 8.2年经验 | 28岁**\n\n## 工作经历\n\n**Python开发工程师** | 上海\n**2018.01 - 2025.12**\n\n*   使用 Flask 框架搭建后台管理系统。\n*   负责统计项目接口的开发和维护。\n*   设计并开发了 10+ Scrapy 爬虫以及自动化脚本，用于搜集不同的统计数据。\n*   设计并实现以 Oauth2 为基础的用户认证的接入功能以及接入支付宝和微信的支付功能。\n*   配合 devops 完成整个系统的docker 部署以及 CI/CD 的过程。\n*   负责项目日常的开发,维护以及应用伸缩以及性能调优的支持。\n\n## 个人项目\n\n**Pipenv**\n\nPipenv 是一个命令行工具,用来自动化管理 python 项目的依赖以及环境变量等因素,意在消除不同环境以及版本给应用带来的可变性。\n\n## 专业技能\n\n*   **Python**：熟练\n*   **Flask**：熟悉\n*   **MongoDB**：熟悉\n*   **Django**：熟悉\n*   **Scrapy**：熟悉\n*   **Tornado**：熟悉\n*   **Bash**：熟悉\n*   **爬虫**：熟悉\n*   **Nginx**：熟练\n*   **Ubuntu**：熟练\n*   **CentOS**：熟练\n*   **Linux**：熟练\n*   **运维**：掌握\n*   **脚本编程**：熟悉\n*   **性能优化**：熟悉\n*   **PostgreSQL**：了解",
+  "interviewerConfig": {
+    "interviewerName": "沐沐（女）",
+    "interviewerValue": "110332017",
+    "vcnValue": "x4_yuexiaoni_assist",
+    "styleValue": "专业严谨型(Professional & Rational)"
+  },
+  "interviewer_name": "沐沐（女）",
+  "interview_style": "专业严谨型(Professional & Rational)"
+}

@@ -1,0 +1,143 @@
+{
+  "interview_id": 29,
+  "total_rounds": 1,
+  "score": "30",
+  "summary": "面试者在首轮面试中整体表现欠佳。语音表达较为流畅，但内容简略，在专业知识展示、技能匹配度等多方面存在明显不足，需在后续学习和面试中加强对岗位相关知识的掌握和表达能力的提升。",
+  "mbti": "难以准确判断，仅一轮表现信息有限，不过从简短且平稳的表达推测可能偏内向，但不足以确定具体类型。",
+  "knowledge_analysis": [
+    {
+      "knowledge_name": "个人介绍",
+      "knowledge_num": 30
+    }
+  ],
+  "scores": {
+    "专业知识水平": 20,
+    "技能匹配度": 20,
+    "语言表达能力": 70,
+    "逻辑思维能力": 30,
+    "创新能力": 10,
+    "应变抗压能力": 70
+  },
+  "round_analysis": [
+    {
+      "round": 1,
+      "audio_analysis": "语音情绪为中性，音高 981.55Hz 处于正常范围，语速 99.83 词/分钟适中，停顿次数为 0，停顿时间占比 0.19，表达流畅，但内容简短，未充分展示个人优势。",
+      "video_analysis": "面部表情正向，且保持了良好的眼神交流，视觉表现较好。",
+      "text_analysis": "语言结构简单，仅提及了学校和专业，内容缺乏丰富度和深度，未能很好地展示个人能力和与岗位的匹配度。",
+      "question_analysis": "面试者仅简单介绍了学校和专业，未全面回应面试官关于自我介绍的要求，对个人能力、经验等关键知识点掌握不足。"
+    }
+  ],
+  "multimodal_signal_summary": {
+    "audio": "语音表达流畅，语速适中，情绪平稳，但内容简略。",
+    "video": "面部表情积极，眼神交流良好。",
+    "text": "语言结构简单，内容缺乏丰富度，未突出个人优势和与岗位的匹配度。"
+  },
+  "recommendations": [
+    {
+      "dimension": "专业知识水平",
+      "issue": "自我介绍未体现专业知识和技能，对岗位相关知识点展示不足。",
+      "suggestion": "深入学习岗位所需的专业知识，在自我介绍中突出相关课程学习、项目经验等。"
+    },
+    {
+      "dimension": "技能匹配度",
+      "issue": "回答未展示与算法工程师岗位相关的技能和经验。",
+      "suggestion": "梳理自身与岗位相关的技能和项目，在面试中清晰阐述。"
+    },
+    {
+      "dimension": "逻辑思维能力",
+      "issue": "内容缺乏条理和层次，未全面展示个人情况。",
+      "suggestion": "提前规划自我介绍的内容结构，按照一定逻辑顺序进行阐述。"
+    },
+    {
+      "dimension": "创新能力",
+      "issue": "表达缺乏独特观点和新颖内容。",
+      "suggestion": "思考自身独特的优势和经历，在表达中体现创新点。"
+    }
+  ],
+  "highlight_abilities": [
+    {
+      "ability": "语言表达流畅",
+      "evidence": "语音表达无停顿，语速适中，情绪平稳。"
+    },
+    {
+      "ability": "视觉表现良好",
+      "evidence": "面部表情正向，眼神交流专注。"
+    }
+  ],
+  "learning_path": [
+    {
+      "stage": "基础强化阶段",
+      "target_skills": [
+        "专业知识学习",
+        "结构化表达"
+      ],
+      "improvements": [
+        "掌握算法工程师岗位所需的专业知识",
+        "学会结构化组织自我介绍内容"
+      ],
+      "recommended_practice": [
+        "学习专业课程和技术文档",
+        "撰写并反复修改自我介绍"
+      ],
+      "resources": [
+        {
+          "name": "Coursera 算法课程",
+          "url": "https://www.coursera.org/courses?query=algorithms"
+        },
+        {
+          "name": "面试自我介绍技巧文章",
+          "url": "https://www.zhihu.com/question/20112491"
+        }
+      ]
+    },
+    {
+      "stage": "进阶提升阶段",
+      "target_skills": [
+        "技能匹配展示",
+        "创新表达"
+      ],
+      "improvements": [
+        "清晰展示与岗位匹配的技能和经验",
+        "在表达中体现独特观点"
+      ],
+      "recommended_practice": [
+        "参与项目实践，积累经验",
+        "阅读行业前沿文章，培养创新思维"
+      ],
+      "resources": [
+        {
+          "name": "GitHub 开源项目",
+          "url": "https://github.com/"
+        },
+        {
+          "name": "行业研究报告",
+          "url": "https://www.iresearch.com.cn/"
+        }
+      ]
+    },
+    {
+      "stage": "综合实战阶段",
+      "target_skills": [
+        "面试应变能力",
+        "多模态表现优化"
+      ],
+      "improvements": [
+        "面对各种问题能冷静应对，优化语音、视频和文本表现"
+      ],
+      "recommended_practice": [
+        "进行模拟面试训练",
+        "录制面试视频并分析改进"
+      ],
+      "resources": [
+        {
+          "name": "面试模拟平台",
+          "url": "https://www.interviewing.io/"
+        },
+        {
+          "name": "视频分析工具",
+          "url": "https://www.obsidian.md/"
+        }
+      ]
+    }
+  ]
+}

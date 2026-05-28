@@ -1,0 +1,25 @@
+{
+  "interview_id": null,
+  "total_rounds": 0,
+  "score": "由于没有提供面试数据，无法给出得分",
+  "summary": "因未提供面试数据，无法总结整场面试表现",
+  "mbti": "因无数据，无法判断MBTI类型",
+  "knowledge_analysis": [],
+  "scores": {
+    "专业知识水平": null,
+    "技能匹配度": null,
+    "语言表达能力": null,
+    "逻辑思维能力": null,
+    "创新能力": null,
+    "应变抗压能力": null
+  },
+  "round_analysis": [],
+  "multimodal_signal_summary": {
+    "audio": "无数据，无法分析整体语音表现",
+    "video": "无数据，无法分析整体视觉信号",
+    "text": "无数据，无法分析整体文本内容"
+  },
+  "recommendations": [],
+  "highlight_abilities": [],
+  "learning_path": []
+}

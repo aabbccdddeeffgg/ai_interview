@@ -1,0 +1,209 @@
+{
+  "industries": [],
+  "pos_types": [
+    {
+      "tag_name": "软件工程师",
+      "tag_weight": 2.982442418735432
+    },
+    {
+      "tag_name": "高级软件工程师",
+      "tag_weight": 1.267337725555579
+    },
+    {
+      "tag_name": "互联网软件开发工程师",
+      "tag_weight": 1.024081106673972
+    },
+    {
+      "tag_name": "多媒体/游戏开发工程师",
+      "tag_weight": 0.5212311625294349
+    },
+    {
+      "tag_name": "手机应用开发工程师",
+      "tag_weight": 0.2908562962538244
+    }
+  ],
+  "pos_tags": [
+    {
+      "tag_name": "java开发工程师",
+      "tag_weight": 2.2
+    },
+    {
+      "tag_name": "android开发工程师",
+      "tag_weight": 1.2
+    },
+    {
+      "tag_name": "java服务器开发",
+      "tag_weight": 0.5390708470344543
+    },
+    {
+      "tag_name": "中级java",
+      "tag_weight": 0.5268804180622101
+    },
+    {
+      "tag_name": "java游戏服务器开发",
+      "tag_weight": 0.5251790821552276
+    },
+    {
+      "tag_name": "中级开发工程师",
+      "tag_weight": 0.5250559902191162
+    },
+    {
+      "tag_name": "中级java开发工程师",
+      "tag_weight": 0.5220202338695525
+    },
+    {
+      "tag_name": "后端java工程师",
+      "tag_weight": 0.5199075293540953
+    },
+    {
+      "tag_name": "java服务器研发工程师",
+      "tag_weight": 0.5194799137115478
+    },
+    {
+      "tag_name": "java服务端工程师",
+      "tag_weight": 0.5173970675468444
+    }
+  ],
+  "skills_tags": [
+    {
+      "tag_name": "springmvc",
+      "tag_weight": 1.0304251289367676
+    },
+    {
+      "tag_name": "mybatis",
+      "tag_weight": 0.9790972387790681
+    },
+    {
+      "tag_name": "mysql",
+      "tag_weight": 0.9361958646774293
+    },
+    {
+      "tag_name": "java",
+      "tag_weight": 0.6
+    },
+    {
+      "tag_name": "安卓开发",
+      "tag_weight": 0.6
+    },
+    {
+      "tag_name": "eclipse",
+      "tag_weight": 0.5797785758972168
+    },
+    {
+      "tag_name": "javascript",
+      "tag_weight": 0.5760585308074951
+    },
+    {
+      "tag_name": "oracle",
+      "tag_weight": 0.5586834263801574
+    },
+    {
+      "tag_name": "bootstrap",
+      "tag_weight": 0.5577645301818848
+    },
+    {
+      "tag_name": "spring",
+      "tag_weight": 0.557571840286255
+    },
+    {
+      "tag_name": "redis",
+      "tag_weight": 0.5340184688568116
+    },
+    {
+      "tag_name": "myeclipse",
+      "tag_weight": 0.5110023498535157
+    },
+    {
+      "tag_name": "软件开发",
+      "tag_weight": 0.49886369705200195
+    },
+    {
+      "tag_name": "前端",
+      "tag_weight": 0.45648512840271
+    },
+    {
+      "tag_name": "docker",
+      "tag_weight": 0.44934935569763185
+    },
+    {
+      "tag_name": "系统管理",
+      "tag_weight": 0.2665556335449219
+    },
+    {
+      "tag_name": "宿舍管理",
+      "tag_weight": 0.2601655149459839
+    },
+    {
+      "tag_name": "费用管理",
+      "tag_weight": 0.23800482988357544
+    },
+    {
+      "tag_name": "账户管理",
+      "tag_weight": 0.21657269239425658
+    },
+    {
+      "tag_name": "生管",
+      "tag_weight": 0.21509372234344482
+    },
+    {
+      "tag_name": "后台",
+      "tag_weight": 0.1434835386276245
+    },
+    {
+      "tag_name": "后台管理",
+      "tag_weight": 0.1383929443359375
+    },
+    {
+      "tag_name": "订单管理",
+      "tag_weight": 0.09714198827743531
+    },
+    {
+      "tag_name": "springboot",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "tomcat服务器",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "内存数据库",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "jqery",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "版本控制工具svn",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "webstorm",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "后台管理员",
+      "tag_weight": 0.07844444036483765
+    },
+    {
+      "tag_name": "系统开发",
+      "tag_weight": 0.07371408939361572
+    },
+    {
+      "tag_name": "数据安全",
+      "tag_weight": 0.0489543616771698
+    },
+    {
+      "tag_name": "普惠",
+      "tag_weight": 0.04883087277412415
+    },
+    {
+      "tag_name": "区块链",
+      "tag_weight": 0.04545634090900422
+    },
+    {
+      "tag_name": "金融平台",
+      "tag_weight": 0.03811624050140381
+    }
+  ]
+}

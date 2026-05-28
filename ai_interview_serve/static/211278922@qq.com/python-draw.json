@@ -1,0 +1,512 @@
+{
+  "status": {
+    "code": 200,
+    "message": "success"
+  },
+  "result": {
+    "work_year": "8.2",
+    "work_year_inf": "8.2",
+    "work_start_time": "2018.01",
+    "work_start_time_inf": "2018.01",
+    "work_position": "Python开发工程师",
+    "work_pos_type_p": "软件工程师",
+    "work_location": "上海",
+    "expect_job": "Python开发工程师",
+    "age_inf": "28",
+    "work_year_norm": "8.2",
+    "work_location_norm": "中国-上海-上海市",
+    "resume_type": "0",
+    "resume_name": "cv20260306_134959156_003.pdf",
+    "resume_parse_time": "2026-03-06 13:49:59",
+    "resume_integrity": "18",
+    "education_objs": [],
+    "job_exp_objs": [
+      {
+        "start_date": "2018.01",
+        "end_date": "2025.12",
+        "job_position": "Python开发工程师",
+        "job_pos_type_p": "软件工程师",
+        "job_location": "上海",
+        "job_duration": "7年11个月",
+        "job_content": "使用 Flask 框架搭建后台管理系统。\n负责统计项目接口的开发和维护 。\n设计并开发了 10+ Scrapy 爬虫以及自动化脚本,用于搜集不同的统计数据。\n设计并实现以 Oauth2 为基础的用户认证的接入功能以及接入支付宝和微信的支\n付功能。\n配合 devops 完成整个系统的docker 部署以及 CI/CD 的过程。\n负责项目日常的开发,维护以及应用伸缩以及性能调优的支持。"
+      }
+    ],
+    "proj_exp_objs": [],
+    "social_exp_objs": [],
+    "training_objs": [],
+    "expect_job_objs": [
+      {
+        "expect_job": "Python开发工程师"
+      }
+    ],
+    "lang_objs": [],
+    "cert_objs": [],
+    "all_cert_objs": [],
+    "skills_objs": [
+      {
+        "skills_name": "Flask",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "MongoDB",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Python",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "Django",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Scrapy",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Tornado",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Bash",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "爬虫",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Nginx",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "Ubuntu",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "脚本编程",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "CentOS",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "性能优化",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Linux",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "运维",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "PostgreSQL",
+        "skills_level": "了解"
+      }
+    ],
+    "cont_basic_info": "Python开发工程师\n上海\n2018/01 - 2025/12\n使用 Flask 框架搭建后台管理系统。\n负责统计项目接口的开发和维护 。\n设计并开发了 10+ Scrapy 爬虫以及自动化脚本,用于搜集不同的统计数据。\n设计并实现以 Oauth2 为基础的用户认证的接入功能以及接入支付宝和微信的支\n付功能。\n配合 devops 完成整个系统的docker 部署以及 CI/CD 的过程。\n负责项目日常的开发,维护以及应用伸缩以及性能调优的支持。",
+    "cont_job_skill": "Python\n五年经验\n精通标准库,生态,性能优化,最佳实践\n熟悉 Flask / Django / Tornado 框架使用与实践\n熟悉 Scrapy 爬虫开发,熟悉爬虫性能优化、有过超大规模(>10TB 级别)、高性能(单机 1w qps)爬虫经验。\n数据库\n熟悉 MongoDB,有 Mongodb 集群部署经验\n了解 MySql / PostgreSQL\n了解 Redis\n运维部署\n熟练使用 Linux 常用命令以及各种发行版(Ubuntu / CentOS)。\n熟悉 Bash 脚本编程。\n熟练使用 Nginx / Gunicorn 部署 Python 应用。\n个人项目\nPipenv\nPipenv 是一个命令行工具,用来自动化管理 python 项目的依赖以及环境变量等因素,意在消除不同环境以及版本给应用带来的可变性。",
+    "raw_text": "Python开发工程师\n上海\n2018/01 - 2025/12\n使用 Flask 框架搭建后台管理系统。\n负责统计项目接口的开发和维护 。\n设计并开发了 10+ Scrapy 爬虫以及自动化脚本,用于搜集不同的统计数据。\n设计并实现以 Oauth2 为基础的用户认证的接入功能以及接入支付宝和微信的支\n付功能。\n配合 devops 完成整个系统的docker 部署以及 CI/CD 的过程。\n负责项目日常的开发,维护以及应用伸缩以及性能调优的支持。\n专业技能\nPython\n五年经验\n精通标准库,生态,性能优化,最佳实践\n熟悉 Flask / Django / Tornado 框架使用与实践\n熟悉 Scrapy 爬虫开发,熟悉爬虫性能优化、有过超大规模(>10TB 级别)、高性\n能(单机 1w qps)爬虫经验。\n数据库\n熟悉 MongoDB,有 Mongodb 集群部署经验\n了解 MySql / PostgreSQL\n了解 Redis\n运维部署\n熟练使用 Linux 常用命令以及各种发行版(Ubuntu / CentOS)。\n熟悉 Bash 脚本编程。\n熟练使用 Nginx / Gunicorn 部署 Python应用。\n个人项目\nPipenv\nPipenv 是一个命令行工具,用来自动化管理 python 项目的依赖以及环境变量等因素,意\n在消除不同环境以及版本给应用带来的可变性。"
+  },
+  "tags": {
+    "industries": [],
+    "pos_types": [
+      {
+        "tag_name": "软件工程师",
+        "tag_weight": 1.3324111064104807
+      },
+      {
+        "tag_name": "高级软件工程师",
+        "tag_weight": 1.1894940151146478
+      },
+      {
+        "tag_name": "互联网软件开发工程师",
+        "tag_weight": 1.1615481087877635
+      },
+      {
+        "tag_name": "其他",
+        "tag_weight": 0.26025488555431364
+      },
+      {
+        "tag_name": "多媒体/游戏开发工程师",
+        "tag_weight": 0.24104195611817494
+      }
+    ],
+    "pos_tags": [
+      {
+        "tag_name": "python开发工程师",
+        "tag_weight": 2.2
+      },
+      {
+        "tag_name": "python研发工程师",
+        "tag_weight": 0.5512403082847595
+      },
+      {
+        "tag_name": "高级python开发工程师",
+        "tag_weight": 0.5460160410404205
+      },
+      {
+        "tag_name": "python后端工程师",
+        "tag_weight": 0.5406385481357574
+      },
+      {
+        "tag_name": "python后端开发工程师",
+        "tag_weight": 0.529843043088913
+      },
+      {
+        "tag_name": "python后台工程师",
+        "tag_weight": 0.5251936376094818
+      },
+      {
+        "tag_name": "python数据工程师",
+        "tag_weight": 0.5222665750980376
+      },
+      {
+        "tag_name": "python爬虫工程师",
+        "tag_weight": 0.5205097711086273
+      },
+      {
+        "tag_name": "python开发",
+        "tag_weight": 0.5201689374446868
+      },
+      {
+        "tag_name": "中级python开发工程师",
+        "tag_weight": 0.5123768520355224
+      }
+    ],
+    "skills_tags": [
+      {
+        "tag_name": "flask",
+        "tag_weight": 1.0131476879119874
+      },
+      {
+        "tag_name": "爬虫",
+        "tag_weight": 0.8491644620895387
+      },
+      {
+        "tag_name": "nginx",
+        "tag_weight": 0.6093814373016357
+      },
+      {
+        "tag_name": "mongodb",
+        "tag_weight": 0.6049686908721924
+      },
+      {
+        "tag_name": "mysql",
+        "tag_weight": 0.6015535831451416
+      },
+      {
+        "tag_name": "python开发",
+        "tag_weight": 0.6
+      },
+      {
+        "tag_name": "python",
+        "tag_weight": 0.5934201717376709
+      },
+      {
+        "tag_name": "tornado",
+        "tag_weight": 0.5782119750976563
+      },
+      {
+        "tag_name": "postgresql",
+        "tag_weight": 0.5707137584686279
+      },
+      {
+        "tag_name": "性能优化",
+        "tag_weight": 0.567824411392212
+      },
+      {
+        "tag_name": "django",
+        "tag_weight": 0.5659257411956787
+      },
+      {
+        "tag_name": "redis",
+        "tag_weight": 0.5546857357025147
+      },
+      {
+        "tag_name": "centos",
+        "tag_weight": 0.5434996604919434
+      },
+      {
+        "tag_name": "ubuntu",
+        "tag_weight": 0.5278699398040771
+      },
+      {
+        "tag_name": "docker",
+        "tag_weight": 0.3939520597457886
+      },
+      {
+        "tag_name": "devops",
+        "tag_weight": 0.37419626712799076
+      },
+      {
+        "tag_name": "bash",
+        "tag_weight": 0.3445093631744385
+      },
+      {
+        "tag_name": "设计",
+        "tag_weight": 0.2708744049072266
+      },
+      {
+        "tag_name": "脚本编程",
+        "tag_weight": 0.25565855503082274
+      },
+      {
+        "tag_name": "后台管理",
+        "tag_weight": 0.2424668312072754
+      },
+      {
+        "tag_name": "性能调优",
+        "tag_weight": 0.22608673572540283
+      },
+      {
+        "tag_name": "scrapy",
+        "tag_weight": 0.08000000000000002
+      }
+    ]
+  },
+  "eval": {
+    "salary": 20700
+  },
+  "profiler_result": {
+    "basic": [
+      {
+        "tag": "25-30岁",
+        "type": "age"
+      },
+      {
+        "tag": "5-10年经验",
+        "type": "experience"
+      }
+    ],
+    "education": [],
+    "job_exp": [
+      {
+        "tag": "Python开发工程师",
+        "type": "position"
+      },
+      {
+        "tag": "互联网技术-后端开发-Python开发工程师",
+        "type": "position_type"
+      },
+      {
+        "tag": "互联网技术-后端开发-软件工程师",
+        "type": "position_type"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-计算机软件",
+        "type": "industry"
+      },
+      {
+        "tag": "专业服务/教育/培训-教育/培训/院校",
+        "type": "industry"
+      }
+    ],
+    "skills": {
+      "job_skills": [
+        {
+          "tag": "Flask",
+          "type": "后端开发",
+          "weight": 83
+        },
+        {
+          "tag": "MongoDB",
+          "type": "后端开发",
+          "weight": 80
+        },
+        {
+          "tag": "Python",
+          "type": "后端开发",
+          "weight": 80
+        },
+        {
+          "tag": "Django",
+          "type": "后端开发",
+          "weight": 79
+        },
+        {
+          "tag": "PostgreSQL",
+          "type": "运维/技术支持",
+          "weight": 78
+        },
+        {
+          "tag": "Scrapy",
+          "type": "其它",
+          "weight": 76
+        },
+        {
+          "tag": "Tornado",
+          "type": "其它",
+          "weight": 75
+        },
+        {
+          "tag": "Bash",
+          "type": "其它",
+          "weight": 75
+        },
+        {
+          "tag": "爬虫",
+          "type": "运维/技术支持",
+          "weight": 75
+        },
+        {
+          "tag": "MySql",
+          "type": "后端开发",
+          "weight": 74
+        },
+        {
+          "tag": "Nginx",
+          "type": "运维/技术支持",
+          "weight": 74
+        },
+        {
+          "tag": "Redis",
+          "type": "后端开发",
+          "weight": 70
+        },
+        {
+          "tag": "Ubuntu",
+          "type": "电子/电器/仪器仪表",
+          "weight": 68
+        },
+        {
+          "tag": "脚本编程",
+          "type": "测试",
+          "weight": 68
+        },
+        {
+          "tag": "CentOS",
+          "type": "运维/技术支持",
+          "weight": 66
+        },
+        {
+          "tag": "性能优化",
+          "type": "移动开发",
+          "weight": 61
+        }
+      ],
+      "soft_skills": [],
+      "hobbies": [],
+      "languages": [],
+      "certificates": [],
+      "awards": []
+    },
+    "stability": {
+      "average_job_time": 95.0,
+      "average_job_type_time": 95.0,
+      "average_industry_time": 95.0,
+      "long_job_time_num": 1,
+      "short_job_time_num": 0,
+      "job_stability": "稳定"
+    },
+    "capacity": {
+      "education": 10,
+      "honor": 10,
+      "language": 10,
+      "management": 10,
+      "job_exp": 51,
+      "social_exp": 10
+    },
+    "predicted_pos_types": [
+      {
+        "c1": "互联网技术",
+        "c2": "后端开发",
+        "c3": "Python开发工程师",
+        "weight": 50
+      },
+      {
+        "c1": "互联网技术",
+        "c2": "后端开发",
+        "c3": "软件工程师",
+        "weight": 12
+      }
+    ],
+    "predicted_industries_c1": [
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "weight": 75
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "weight": 25
+      },
+      {
+        "c1": "制药/医疗",
+        "weight": 0
+      },
+      {
+        "c1": "房地产/建筑",
+        "weight": 0
+      },
+      {
+        "c1": "政府/非营利组织/其他",
+        "weight": 0
+      },
+      {
+        "c1": "广告/媒体",
+        "weight": 0
+      },
+      {
+        "c1": "贸易/消费/制造/营运",
+        "weight": 0
+      },
+      {
+        "c1": "服务业",
+        "weight": 0
+      },
+      {
+        "c1": "物流/运输",
+        "weight": 0
+      },
+      {
+        "c1": "会计/金融/银行/保险",
+        "weight": 0
+      },
+      {
+        "c1": "能源/环保/化工",
+        "weight": 0
+      }
+    ],
+    "predicted_industries_c2": [
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "计算机软件",
+        "weight": 21
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "c2": "教育/培训/院校",
+        "weight": 7
+      }
+    ],
+    "predicted_salary": "20-30K",
+    "highlights": [
+      {
+        "title": "工作稳定",
+        "content": "【工作稳定】：平均每段工作经历持续【95】个月，且存在【1】段工作经历2年以上",
+        "type": "job_exp"
+      },
+      {
+        "title": "",
+        "content": "在【Python开发工程师】职能领域和【计算机软件】行业里有【较丰富】工作经历",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【较丰富】的【后端开发】经验：在Flask、MongoDB、Python、Django、MySql、Redis等技能上有深入的理解",
+        "type": "job_exp"
+      }
+    ],
+    "risks": [
+      {
+        "title": "教育经历缺失",
+        "content": "【教育经历缺失】：简历中缺少对教育经历的描述",
+        "type": "education"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+**Wang Yanqi**
+**Age:** 22 | **Gender:** Male | **Email:** 18016293563@163.com
+
+**Education**
+*   **Shanghai University (SHU)** | Artificial Intelligence (Bachelor)
+    *   Sep 2022 - Jul 2026
+    *   **GPA:** 86+/100 | **Ranking:** Top 30%
+    *   **Scholarship:** 2025 Innovation and Entrepreneurship Scholarship
+    *   **Core Courses:** Data Structures, Computer Organization and Architecture, Operating Systems, Database Systems, Data Mining, Computer Networks, Algorithm Design, Machine Learning, Large Language Models, Big Data
+
+**Internship Experience**
+
+*   **AIRudder** | Algorithm Engineer
+    *   **Dec 2025 - Present**
+    *   Optimized traditional VAD segmentation process to meet speech synthesis model training data needs, independently designing an end-to-end data processing solution.
+    *   Compared Silero VAD and Ten VAD, selected Silero for stronger robustness, designed context window segmentation rules, and optimized large model automatic annotation logic (retaining only the previous context window), achieving over 90% manual verification accuracy.
+    *   Built a three-label (sentence end/multi-speaker/audio clarity) binary classification model based on pre-trained Wave2Vec. Froze CNN weights, jointly trained Transformer layers with 3 classification heads, and adopted DDP distributed training, weighted BCE loss (for data imbalance) and Dropout/regularization. Improved model comprehensive accuracy from 60% to over 80%, with ASR-assisted training optimization under consideration.
+
+*   **iFLYTEK** | Algorithm Engineer
+    *   **Sep 2025 - Dec 2026**
+    *   Participated in designing a 100% automated pipeline for end-to-end synthetic speech data generation (including sampling adjustment, xvector/VQ-code extraction, LMDB packaging, sampling detection), generating over 50 hours of required data to accelerate speech synthesis.
+    *   Trained a binary classification model for Venezuelan (VE) accented Spanish recognition. Cleaned and enhanced over 30 hours of speech data, used 1.2B-parameter pre-trained Wav2Vec as a feature extractor, added linear layers, and decoupled speaker/accent information with two output heads, achieving 92 precision and 89 F1-score.
+    *   Proposed mHubert as a supplementary feature extractor, combined with Wav2Vec for multi-modal feature extraction. Through comparative experiments, accuracy was further improved to 96 precision and 92 F1-score.
+
+*   **BeiGene** | Data Scientist
+    *   **Apr 2025 - Aug 2026**
+    *   Independently designed and deployed a medical text translation model fine-tuned on Qwen3-4B. Cleaned data by removing entries with ≤1 character, compared LoRA and DeepSpeed ZeRO-3 fine-tuning, and optimized cross-lingual alignment, improving BLEU by 12%.
+    *   Reconstructed NER pipeline to extract drugs, dosages, and start times from treatment records. Used GPT-4 for chain-of-thought distillation into Llama3-8B, achieving 0.89 accuracy.
+    *   Led the development of a Qwen3-Embedding-4B-based medical term matching model. Trained on 20k samples with InfoNCE loss and innovative sampling strategies (30% random negative sampling + gradient accumulation), boosting accuracy from 0.34 to 0.67 on one A100 GPU.
+    *   Integrated Dolphin + Microsoft dual OCR models to improve complex table extraction accuracy, and designed an AE-CIOMS conflict detection prompt to support tens of millions of clinical records.
+
+**Projects**
+
+*   **Multilingual and Multicultural Enhancement of Large Language Models Based on Fine-Tuned Pre-trained model gemma2**
+    *   Published at ETAI2025 Conference (EI Indexed: 20253519074930).
+    *   Focused on fine-tuning Gemma2 for multilingual understanding (Simplified Chinese).
+    *   Crawled reading comprehension and literary creation questions; used LLM as teacher models for knowledge distillation.
+    *   Adopted LoRA for fine-tuning, experimented with chain-of-thought prompting, evaluated with Rouge metrics, improved test set Rouge score by 20%.
+
+*   **CNKI Literature Recommendation Browser Plug-in** (Leader)
+    *   **Jan 2025 - Jun 2026**
+    *   Won Bronze Award at 2024 China International College Students Innovation Competition (SHU Division).
+    *   Implemented web embedding of user demand graph and literature keyword node graphs.
+    *   Provided relevance scores to help users expand search keywords.
+
+*   **Course Selection System** (Leader)
+    *   **Dec 2024 - Feb 2026**
+    *   Tech Stack: Flask (Python) + HTML + CSS + JavaScript + MySQL.
+    *   Developed a three-end (Student, Teacher, Administrator) system.
+    *   Responsible for database design, system architecture, and back-end student functions (selection, timetable, profile).
+
+*   **Shopping Knowledge Reasoning** (Participant)
+    *   **Jun 2024 - Aug 2024**
+    *   Participated in 2024 KDD Cup Shopping Knowledge Reasoning track.
+    *   Fine-tuned Llama3-8B-Instruct using LoRA and SFT for dataset expansion.
+    *   Achieved 95% test set accuracy through chain-of-thought experiments and prompt tuning.
+
+*   **Character Knowledge Graph Construction** (Leader)
+    *   **Apr 2024 - Jun 2024**
+    *   Responsible for entity extraction (THULAC) and relationship extraction (BERT/Rule-based).
+    *   Constructed RDF triples imported into Neo4j database for visualization.
+
+**Skills**
+
+*   **Programming:** Python, C++, C/C++, JavaScript, HTML/CSS, Linux, Git.
+*   **AI & Machine Learning:** PyTorch, NLP, LLM, BERT, Transformer, CNN, RNN, NumPy, Pandas, Matplotlib, Audio Processing, ASR, Tuning.
+*   **Databases & Tools:** MySQL, Database, Model, Coding, Front-end, Algorithm.
+*   **Language Proficiency:** CET-6 (592), IELTS 6.5.
+*   **Competitions & Certifications:** Bronze Award at 15th Lanqiao Cup (Shanghai Division, C/C++), Top 27.82% in 34th CCF Certification (220 points), Top 30% in College Ranking.

@@ -1,0 +1,784 @@
+{
+  "status": {
+    "code": 200,
+    "message": "success"
+  },
+  "result": {
+    "name": "Wang Yanqi",
+    "gender": "Male",
+    "age": "22",
+    "email": "18016293563@163.com",
+    "name_en": "Wang Yanqi",
+    "grad_time": "2026.07",
+    "college": "Shanghai University",
+    "major": "Artificial Intelligence",
+    "degree": "Bachelor",
+    "college_type": "2",
+    "college_rank": "64",
+    "college_rank_qs": "489",
+    "work_year": "0",
+    "work_year_inf": "0",
+    "work_position": "Algorithm Engineer",
+    "work_pos_type_p": "其他",
+    "work_company": "AIRudder",
+    "work_job_nature": "实习",
+    "work_year_norm": "0",
+    "resume_type": "1",
+    "resume_name": "cv20260320_192510088_739.pdf",
+    "resume_parse_time": "2026-03-20 19:25:10",
+    "resume_integrity": "60",
+    "education_objs": [
+      {
+        "start_date": "2022.09",
+        "end_date": "2026.07",
+        "edu_college": "Shanghai University",
+        "edu_college_type": "2",
+        "edu_college_rank": "64",
+        "edu_college_rank_qs": "489",
+        "edu_major": "Artificial Intelligence",
+        "edu_degree": "Bachelor",
+        "edu_degree_norm": "Bachelor",
+        "edu_gpa": "86+/100",
+        "edu_content": "Ranking: Top 30%  Scholarship: 2025 Innovation and Entrepreneurship Scholarship\nCore Courses: Data Structures, Computer Organization and Architecture, Operating Systems, Database Systems, Data\nMining, Computer Networks, Algorithm Design, Machine Learning, Large Language Models, Big Data"
+      }
+    ],
+    "job_exp_objs": [
+      {
+        "start_date": "2025.12",
+        "end_date": "至今",
+        "job_cpy": "AIRudder",
+        "job_position": "Algorithm Engineer",
+        "job_pos_type_p": "其他",
+        "job_nature": "实习",
+        "job_duration": "3个月",
+        "job_content": "· Optimized traditional VAD segmentation process to meet speech synthesis model training data needs, independently\ndesigning an end-to-end data processing solution.\n· Compared Silero VAD and Ten VAD, selected Silero for stronger robustness, designed context window segmentation\nrules, and optimized large model automatic annotation logic (retaining only the previous context window), achieving\nover 90% manual verification accuracy.\n· Built a three-label (sentence end/multi-speaker/audio clarity) binary classification model based on pre-trained\nWave2Vec. Froze CNN weights, jointly trained Transformer layers with 3 classification heads, and adopted DDP\ndistributed training, weighted BCE loss (for data imbalance) and Dropout/regularization. Improved model\ncomprehensive accuracy from 60% to over 80%, with ASR-assisted training optimization under consideration."
+      },
+      {
+        "start_date": "2025.09",
+        "end_date": "2026.12",
+        "job_cpy": "iFLYTEK",
+        "job_position": "Algorithm Engineer",
+        "job_pos_type_p": "其他",
+        "job_nature": "实习",
+        "job_duration": "1年3个月",
+        "job_content": "· Participated in designing a 100% automated pipeline for end-to-end synthetic speech data generation (includingsampling adjustment, xvector/VQ-code extraction, LMDB packaging, sampling detection), generating over 50 hours of\nrequired data to accelerate speech synthesis.\n· Trained a binary classification model for Venezuelan (VE) accented Spanish recognition. Cleaned and enhanced over 30\nhours of speech data, used 1.2B-parameter pre-trained Wav2Vec as a feature extractor, added linear layers, and\ndecoupled speaker/accent information with two output heads, achieving 92 precision and 89 F1-score.\n· Proposed mHubert as a supplementary feature extractor, combined with Wav2Vec for multi-modal feature extraction.\nThrough comparative experiments, accuracy was further improved to 96 precision and 92 F1-score."
+      },
+      {
+        "start_date": "2025.04",
+        "end_date": "2026.08",
+        "job_cpy": "BeiGene",
+        "job_position": "Data Scientist",
+        "job_pos_type_p": "生物工程/生物制药",
+        "job_nature": "实习",
+        "job_duration": "1年4个月",
+        "job_content": "· Independently designed and deployed a medical text translation model fine-tuned on Qwen3-4B. Cleaned data by\nremoving entries with ≤1 character, compared LoRA and DeepSpeed ZeRO-3 fine-tuning, and optimized cross-lingual\nalignment, improving BLEU by 12%.\n· Reconstructed NER pipeline to extract drugs, dosages, and start times from treatment records. Used GPT-4 for chain-\nof-thought distillation into Llama3-8B, achieving 0.89 accuracy.\n· Led the development of a Qwen3-Embedding-4B-based medical term matching model. Trained on 20k samples with\nInfoNCE loss and innovative sampling strategies (30% random negative sampling + gradient accumulation), boosting\naccuracy from 0.34 to 0.67 on one A100 GPU.\n· Integrated Dolphin + Microsoft dual OCR models to improve complex table extraction accuracy, and designed an AE-\nCIOMS conflict detection prompt to support tens of millions of clinical records."
+      }
+    ],
+    "proj_exp_objs": [
+      {
+        "proj_name": "Multilingual and Multicultural Enhancement of Large Language Models Based on Fine-Tuned Pre-trained model gemma2",
+        "proj_content": "Model Gemma2\nIntroduction: Focused on fine-tuning the Gemma2 large language model to enhance its multilingual and multicultural\ncomprehension, especially in Simplified Chinese. Published at the ETAI2025 Conference and indexed in the EI database\n(Accession Number: 20253519074930).\nContent: Completed according to the Kaggle competition \"Google - Unlock Global Communication with Gemma\".\nCrawled reading comprehension questions and literary creation questions, used LLM as teacher models for knowledge\ndistillation, and created dialogue-formatted datasets for model fine-tuning, focusing on Chinese literary comprehension\nand creation. Adopted LoRA for efficient parameter fine-tuning, experimented with chain-of-thought technology in\nprompt tuning, evaluated using Rouge metrics, and successfully improved the Rouge score on the test set by 20%.\nProject experience"
+      },
+      {
+        "proj_name": "CNKI Literature Recommendation Browser Plug-in",
+        "proj_position": "Leader",
+        "proj_content": "Addressed the lack of effective recommendation functions in existing literature databases by developing this plug-in.\nImplemented web embedding of two data structure node graphs: user demand graph and literature keyword graph,\nhelping users track their past needs and quickly grasp key words of searched literature. The plug-in also provides\nrelevance scores between user needs and literature, allowing users to expand search keywords with additional personal\nrequirements. Won the Bronze Award at the 2024 China International College Students Innovation Competition (SHUDivision)."
+      },
+      {
+        "start_date": "2024.06",
+        "end_date": "2024.08",
+        "proj_name": "Course Selection System",
+        "proj_position": "Leader",
+        "proj_content": "Developed a course selection system with three ends (student, teacher, and administrator). Responsible for database\nconceptual and logical design, system architecture design (including front-end coding and back-end structure setup forthree clients), and back-end development for student functions (course selection/drop, timetable viewing, personal\ninformation viewing, and password modification). Built triggers and stored procedures in the database and managed\noverall project progress. Tech Stack: Flask (Python) + HTML + CSS + JavaScript + MySQL."
+      },
+      {
+        "start_date": "2024.04",
+        "end_date": "2024.06",
+        "proj_name": "Shopping Knowledge Reasoning",
+        "proj_position": "Participant",
+        "proj_content": "Completed the project for the Shopping Knowledge Reasoning track of the 2024 KDD Cup, aiming to design algorithms\nto improve accuracy in shopping knowledge reasoning. Responsible for dataset expansion (in Q&A format), fine-tuned\nthe Llama3-8B-Instruct large model using LoRA and SFT (including concept understanding, function writing, andparameter tuning) due to hardware constraints. Participated in chain-of-thought experiments and prompt tuning,\nachieving a test set accuracy of 95%.\nCharacter Knowledge Graph Construction for  Leader\nResponsible for character entity extraction (using THULAC library), participated in character relationship extraction (usingpre-trained models such as BERT and rule-based methods), and helped construct RDF triples imported into the Neo4j\ngraph database for knowledge graph visualization."
+      }
+    ],
+    "social_exp_objs": [],
+    "training_objs": [],
+    "expect_job_objs": [],
+    "lang_objs": [],
+    "cert_objs": [],
+    "all_cert_objs": [],
+    "skills_objs": [
+      {
+        "skills_name": "RNN",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Transformer",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Python",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Matplotlib",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "PyTorch",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "LLM",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "CNN",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "NumPy",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Pandas",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "front-end",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "C++",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "C/C++",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Linux",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "JS",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "MySQL",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "NLP",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Git",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "IELTS",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "HTML/CSS",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "tuning"
+      },
+      {
+        "skills_name": "Algorithm"
+      },
+      {
+        "skills_name": "node"
+      },
+      {
+        "skills_name": "database"
+      },
+      {
+        "skills_name": "BERT"
+      },
+      {
+        "skills_name": "Flask"
+      },
+      {
+        "skills_name": "synthesis"
+      },
+      {
+        "skills_name": "coding"
+      },
+      {
+        "skills_name": "ASR"
+      },
+      {
+        "skills_name": "setup"
+      },
+      {
+        "skills_name": "Kaggle"
+      },
+      {
+        "skills_name": "Neo4j"
+      },
+      {
+        "skills_name": "window"
+      },
+      {
+        "skills_name": "hardware"
+      },
+      {
+        "skills_name": "manual"
+      },
+      {
+        "skills_name": "GPT"
+      },
+      {
+        "skills_name": "pipeline"
+      },
+      {
+        "skills_name": "JavaScript"
+      },
+      {
+        "skills_name": "audio"
+      },
+      {
+        "skills_name": "track"
+      }
+    ],
+    "cont_basic_info": "Wang Yanqi\nAge:22 years old   Gender:Male\nEmail:18016293563@163.com",
+    "cont_education": "Sep 2022 - Jul 2026\nShanghai University(SHU)  Artificial Intelligence(Bachelor)\nGPA: 86+/100  Ranking: Top 30%  Scholarship: 2025 Innovation and Entrepreneurship Scholarship\nCore Courses: Data Structures, Computer Organization and Architecture, Operating Systems, Database Systems, Data\nMining, Computer Networks, Algorithm Design, Machine Learning, Large Language Models, Big Data",
+    "cont_job_exp": "Paper Title: Multilingual and Multicultural Enhancement of Large Language Models Based on Fine-Tuned Pre-trained\nModel Gemma2\nIntroduction: Focused on fine-tuning the Gemma2 large language model to enhance its multilingual and multicultural\ncomprehension, especially in Simplified Chinese. Published at the ETAI2025 Conference and indexed in the EI database\n(Accession Number: 20253519074930).\nContent: Completed according to the Kaggle competition \"Google - Unlock Global Communication with Gemma\".\nCrawled reading comprehension questions and literary creation questions, used LLM as teacher models for knowledge\ndistillation, and created dialogue-formatted datasets for model fine-tuning, focusing on Chinese literary comprehension\nand creation. Adopted LoRA for efficient parameter fine-tuning, experimented with chain-of-thought technology in\nprompt tuning, evaluated using Rouge metrics, and successfully improved the Rouge score on the test set by 20%.",
+    "cont_proj_exp": "Jan 2025 - Jun 2026\nCNKI Literature Recommendation Browser Plug-in  Leader\nAddressed the lack of effective recommendation functions in existing literature databases by developing this plug-in.\nImplemented web embedding of two data structure node graphs: user demand graph and literature keyword graph,\nhelping users track their past needs and quickly grasp key words of searched literature. The plug-in also provides\nrelevance scores between user needs and literature, allowing users to expand search keywords with additional personal\nrequirements. Won the Bronze Award at the 2024 China International College Students Innovation Competition (SHUDivision).\nDec 2024 - Feb 2026\nCourse Selection System  Leader\nDeveloped a course selection system with three ends (student, teacher, and administrator). Responsible for database\nconceptual and logical design, system architecture design (including front-end coding and back-end structure setup forthree clients), and back-end development for student functions (course selection/drop, timetable viewing, personal\ninformation viewing, and password modification). Built triggers and stored procedures in the database and managed\noverall project progress. Tech Stack: Flask (Python) + HTML + CSS + JavaScript + MySQL.\nJun 2024 - Aug 2024\nShopping Knowledge Reasoning  Participant\nCompleted the project for the Shopping Knowledge Reasoning track of the 2024 KDD Cup, aiming to design algorithms\nto improve accuracy in shopping knowledge reasoning. Responsible for dataset expansion (in Q&A format), fine-tuned\nthe Llama3-8B-Instruct large model using LoRA and SFT (including concept understanding, function writing, andparameter tuning) due to hardware constraints. Participated in chain-of-thought experiments and prompt tuning,\nachieving a test set accuracy of 95%.\nApr 2024 - Jun 2024\nCharacter Knowledge Graph Construction for  Leader\nResponsible for character entity extraction (using THULAC library), participated in character relationship extraction (usingpre-trained models such as BERT and rule-based methods), and helped construct RDF triples imported into the Neo4j\ngraph database for knowledge graph visualization.",
+    "cont_internship": "Dec 2025 - Present\nAIRudder  Algorithm Engineer\n· Optimized traditional VAD segmentation process to meet speech synthesis model training data needs, independently\ndesigning an end-to-end data processing solution.\n· Compared Silero VAD and Ten VAD, selected Silero for stronger robustness, designed context window segmentation\nrules, and optimized large model automatic annotation logic (retaining only the previous context window), achieving\nover 90% manual verification accuracy.\n· Built a three-label (sentence end/multi-speaker/audio clarity) binary classification model based on pre-trained\nWave2Vec. Froze CNN weights, jointly trained Transformer layers with 3 classification heads, and adopted DDP\ndistributed training, weighted BCE loss (for data imbalance) and Dropout/regularization. Improved model\ncomprehensive accuracy from 60% to over 80%, with ASR-assisted training optimization under consideration.\nSep 2025 - Dec 2026\niFLYTEK  Algorithm Engineer\n· Participated in designing a 100% automated pipeline for end-to-end synthetic speech data generation (includingsampling adjustment, xvector/VQ-code extraction, LMDB packaging, sampling detection), generating over 50 hours of\nrequired data to accelerate speech synthesis.\n· Trained a binary classification model for Venezuelan (VE) accented Spanish recognition. Cleaned and enhanced over 30\nhours of speech data, used 1.2B-parameter pre-trained Wav2Vec as a feature extractor, added linear layers, and\ndecoupled speaker/accent information with two output heads, achieving 92 precision and 89 F1-score.\n· Proposed mHubert as a supplementary feature extractor, combined with Wav2Vec for multi-modal feature extraction.\nThrough comparative experiments, accuracy was further improved to 96 precision and 92 F1-score.\nApr 2025 - Aug 2026\nBeiGene  Data Scientist\n· Independently designed and deployed a medical text translation model fine-tuned on Qwen3-4B. Cleaned data by\nremoving entries with ≤1 character, compared LoRA and DeepSpeed ZeRO-3 fine-tuning, and optimized cross-lingual\nalignment, improving BLEU by 12%.\n· Reconstructed NER pipeline to extract drugs, dosages, and start times from treatment records. Used GPT-4 for chain-\nof-thought distillation into Llama3-8B, achieving 0.89 accuracy.\n· Led the development of a Qwen3-Embedding-4B-based medical term matching model. Trained on 20k samples with\nInfoNCE loss and innovative sampling strategies (30% random negative sampling + gradient accumulation), boosting\naccuracy from 0.34 to 0.67 on one A100 GPU.\n· Integrated Dolphin + Microsoft dual OCR models to improve complex table extraction accuracy, and designed an AE-\nCIOMS conflict detection prompt to support tens of millions of clinical records.",
+    "cont_job_skill": "Language Proficiency: CET-6 (592), IELTS 6.5 (excellent listening, speaking, reading, and writing).\nAI & Software Development: Proficient in Python/C++, front-end technologies (HTML/CSS/JS), MySQL, Linux, Git,\nPyTorch, and model training (NLP/Speech /LLM/Embedding etc.). Skilled in data processing libraries\n(NumPy/Pandas/Matplotlib) and model architectures (CNN/RNN/Transformer etc.).\nCompetitions & Certifications: Bronze Award at 15th Lanqiao Cup (Shanghai Division, C/C++), Top 27.82% in 34th CCF\nCertification (220 points), strong algorithmic ability.",
+    "raw_text": "Wang Yanqi\nAge:22 years old   Gender:Male\nEmail:18016293563@163.com\nEducation\nSep 2022 - Jul 2026\nShanghai University(SHU)  Artificial Intelligence(Bachelor)\nGPA: 86+/100  Ranking: Top 30%  Scholarship: 2025 Innovation and Entrepreneurship Scholarship\nCore Courses: Data Structures, Computer Organization and Architecture, Operating Systems, Database Systems, Data\nMining, Computer Networks, Algorithm Design, Machine Learning, Large Language Models, Big Data\nResearch Experience\nPaper Title: Multilingual and Multicultural Enhancement of Large Language Models Based on Fine-Tuned Pre-trained\nModel Gemma2\nIntroduction: Focused on fine-tuning the Gemma2 large language model to enhance its multilingual and multicultural\ncomprehension, especially in Simplified Chinese. Published at the ETAI2025 Conference and indexed in the EI database\n(Accession Number: 20253519074930).\nContent: Completed according to the Kaggle competition \"Google - Unlock Global Communication with Gemma\".\nCrawled reading comprehension questions and literary creation questions, used LLM as teacher models for knowledge\ndistillation, and created dialogue-formatted datasets for model fine-tuning, focusing on Chinese literary comprehension\nand creation. Adopted LoRA for efficient parameter fine-tuning, experimented with chain-of-thought technology in\nprompt tuning, evaluated using Rouge metrics, and successfully improved the Rouge score on the test set by 20%.\nProject experience\nJan 2025 - Jun 2026\nCNKI Literature Recommendation Browser Plug-in  Leader\nAddressed the lack of effective recommendation functions in existing literature databases by developing this plug-in.\nImplemented web embedding of two data structure node graphs: user demand graph and literature keyword graph,\nhelping users track their past needs and quickly grasp key words of searched literature. The plug-in also provides\nrelevance scores between user needs and literature, allowing users to expand search keywords with additional personal\nrequirements. Won the Bronze Award at the 2024 China International College Students Innovation Competition (SHUDivision).\nDec 2024 - Feb 2026\nCourse Selection System  Leader\nDeveloped a course selection system with three ends (student, teacher, and administrator). Responsible for database\nconceptual and logical design, system architecture design (including front-end coding and back-end structure setup forthree clients), and back-end development for student functions (course selection/drop, timetable viewing, personal\ninformation viewing, and password modification). Built triggers and stored procedures in the database and managed\noverall project progress. Tech Stack: Flask (Python) + HTML + CSS + JavaScript + MySQL.\nJun 2024 - Aug 2024\nShopping Knowledge Reasoning  Participant\nCompleted the project for the Shopping Knowledge Reasoning track of the 2024 KDD Cup, aiming to design algorithms\nto improve accuracy in shopping knowledge reasoning. Responsible for dataset expansion (in Q&A format), fine-tuned\nthe Llama3-8B-Instruct large model using LoRA and SFT (including concept understanding, function writing, andparameter tuning) due to hardware constraints. Participated in chain-of-thought experiments and prompt tuning,\nachieving a test set accuracy of 95%.\nApr 2024 - Jun 2024\nCharacter Knowledge Graph Construction for  Leader\nResponsible for character entity extraction (using THULAC library), participated in character relationship extraction (usingpre-trained models such as BERT and rule-based methods), and helped construct RDF triples imported into the Neo4j\ngraph database for knowledge graph visualization.\nInternship experience\nDec 2025 - Present\nAIRudder  Algorithm Engineer\n· Optimized traditional VAD segmentation process to meet speech synthesis model training data needs, independently\ndesigning an end-to-end data processing solution.\n· Compared Silero VAD and Ten VAD, selected Silero for stronger robustness, designed context window segmentation\nrules, and optimized large model automatic annotation logic (retaining only the previous context window), achieving\nover 90% manual verification accuracy.\n· Built a three-label (sentence end/multi-speaker/audio clarity) binary classification model based on pre-trained\nWave2Vec. Froze CNN weights, jointly trained Transformer layers with 3 classification heads, and adopted DDP\ndistributed training, weighted BCE loss (for data imbalance) and Dropout/regularization. Improved model\ncomprehensive accuracy from 60% to over 80%, with ASR-assisted training optimization under consideration.\nSep 2025 - Dec 2026\niFLYTEK  Algorithm Engineer\n· Participated in designing a 100% automated pipeline for end-to-end synthetic speech data generation (includingsampling adjustment, xvector/VQ-code extraction, LMDB packaging, sampling detection), generating over 50 hours of\nrequired data to accelerate speech synthesis.\n· Trained a binary classification model for Venezuelan (VE) accented Spanish recognition. Cleaned and enhanced over 30\nhours of speech data, used 1.2B-parameter pre-trained Wav2Vec as a feature extractor, added linear layers, and\ndecoupled speaker/accent information with two output heads, achieving 92 precision and 89 F1-score.\n· Proposed mHubert as a supplementary feature extractor, combined with Wav2Vec for multi-modal feature extraction.\nThrough comparative experiments, accuracy was further improved to 96 precision and 92 F1-score.\nApr 2025 - Aug 2026\nBeiGene  Data Scientist\n· Independently designed and deployed a medical text translation model fine-tuned on Qwen3-4B. Cleaned data by\nremoving entries with ≤1 character, compared LoRA and DeepSpeed ZeRO-3 fine-tuning, and optimized cross-lingual\nalignment, improving BLEU by 12%.\n· Reconstructed NER pipeline to extract drugs, dosages, and start times from treatment records. Used GPT-4 for chain-\nof-thought distillation into Llama3-8B, achieving 0.89 accuracy.\n· Led the development of a Qwen3-Embedding-4B-based medical term matching model. Trained on 20k samples with\nInfoNCE loss and innovative sampling strategies (30% random negative sampling + gradient accumulation), boosting\naccuracy from 0.34 to 0.67 on one A100 GPU.\n· Integrated Dolphin + Microsoft dual OCR models to improve complex table extraction accuracy, and designed an AE-\nCIOMS conflict detection prompt to support tens of millions of clinical records.\nSkills\nLanguage Proficiency: CET-6 (592), IELTS 6.5 (excellent listening, speaking, reading, and writing).\nAI & Software Development: Proficient in Python/C++, front-end technologies (HTML/CSS/JS), MySQL, Linux, Git,\nPyTorch, and model training (NLP/Speech /LLM/Embedding etc.). Skilled in data processing libraries\n(NumPy/Pandas/Matplotlib) and model architectures (CNN/RNN/Transformer etc.).\nCompetitions & Certifications: Bronze Award at 15th Lanqiao Cup (Shanghai Division, C/C++), Top 27.82% in 34th CCF\nCertification (220 points), strong algorithmic ability."
+  },
+  "tags": {
+    "industries": [],
+    "pos_types": [],
+    "pos_tags": [
+      {
+        "tag_name": "algorithm engineer",
+        "tag_weight": 1.2
+      },
+      {
+        "tag_name": "participant",
+        "tag_weight": 0.1
+      },
+      {
+        "tag_name": "model",
+        "tag_weight": 0.014732600623369216
+      },
+      {
+        "tag_name": "speaker",
+        "tag_weight": 0.011938146114349365
+      },
+      {
+        "tag_name": "logic",
+        "tag_weight": 0.010984945297241212
+      },
+      {
+        "tag_name": "audio",
+        "tag_weight": 0.010826594829559326
+      },
+      {
+        "tag_name": "data scientist",
+        "tag_weight": 0.01
+      },
+      {
+        "tag_name": "window",
+        "tag_weight": 0.008743247389793396
+      },
+      {
+        "tag_name": "database",
+        "tag_weight": 0.0059075896084308625
+      },
+      {
+        "tag_name": "architecture",
+        "tag_weight": 0.004847343564033509
+      }
+    ],
+    "skills_tags": [
+      {
+        "tag_name": "model",
+        "tag_weight": 1.0229942905902862
+      },
+      {
+        "tag_name": "python",
+        "tag_weight": 1.0125192642211913
+      },
+      {
+        "tag_name": "mysql",
+        "tag_weight": 0.9396469831466676
+      },
+      {
+        "tag_name": "database",
+        "tag_weight": 0.6347570526599884
+      },
+      {
+        "tag_name": "front-end",
+        "tag_weight": 0.6183887481689454
+      },
+      {
+        "tag_name": "c++",
+        "tag_weight": 0.60508131980896
+      },
+      {
+        "tag_name": "speaker",
+        "tag_weight": 0.5923709392547608
+      },
+      {
+        "tag_name": "logic",
+        "tag_weight": 0.43939781188964844
+      },
+      {
+        "tag_name": "audio",
+        "tag_weight": 0.4330637931823731
+      },
+      {
+        "tag_name": "architecture",
+        "tag_weight": 0.3877874851226807
+      },
+      {
+        "tag_name": "coding",
+        "tag_weight": 0.38071599006652834
+      },
+      {
+        "tag_name": "nlp",
+        "tag_weight": 0.3658003091812134
+      },
+      {
+        "tag_name": "tuning",
+        "tag_weight": 0.36479234576225283
+      },
+      {
+        "tag_name": "stack",
+        "tag_weight": 0.35384225845336914
+      },
+      {
+        "tag_name": "javascript",
+        "tag_weight": 0.29911150932312014
+      },
+      {
+        "tag_name": "ielts",
+        "tag_weight": 0.27557833194732667
+      },
+      {
+        "tag_name": "spanish",
+        "tag_weight": 0.18259109258651735
+      },
+      {
+        "tag_name": "packaging",
+        "tag_weight": 0.18153526782989504
+      },
+      {
+        "tag_name": "was",
+        "tag_weight": 0.17796945571899414
+      },
+      {
+        "tag_name": "hardware",
+        "tag_weight": 0.1665268135070801
+      },
+      {
+        "tag_name": "gpu",
+        "tag_weight": 0.09287403225898744
+      },
+      {
+        "tag_name": "ocr",
+        "tag_weight": 0.09005984067916871
+      },
+      {
+        "tag_name": "html/css/js",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "pandas",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "c/c++",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "translation",
+        "tag_weight": 0.06199157238006592
+      }
+    ]
+  },
+  "eval": {
+    "salary": 8400
+  },
+  "profiler_result": {
+    "basic": [
+      {
+        "tag": "Male",
+        "type": "gender"
+      },
+      {
+        "tag": "20-25岁",
+        "type": "age"
+      },
+      {
+        "tag": "无工作经验",
+        "type": "experience"
+      }
+    ],
+    "education": [
+      {
+        "tag": "Bachelor学历",
+        "type": "degree"
+      },
+      {
+        "tag": "应届生",
+        "type": "graduate"
+      },
+      {
+        "tag": "Artificial Intelligence专业",
+        "type": "major"
+      },
+      {
+        "tag": "Shanghai University",
+        "type": "college"
+      },
+      {
+        "tag": "211院校",
+        "type": "college_level"
+      }
+    ],
+    "job_exp": [
+      {
+        "tag": "Algorithm Engineer",
+        "type": "position"
+      },
+      {
+        "tag": "Data Scientist",
+        "type": "position"
+      },
+      {
+        "tag": "互联网技术-人工智能-算法工程师",
+        "type": "position_type"
+      },
+      {
+        "tag": "专业服务/教育/培训-教育/培训/院校",
+        "type": "industry"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-计算机软件",
+        "type": "industry"
+      }
+    ],
+    "skills": {
+      "job_skills": [
+        {
+          "tag": "tuning",
+          "type": "移动开发",
+          "weight": 81
+        },
+        {
+          "tag": "Algorithm",
+          "type": "其它",
+          "weight": 80
+        },
+        {
+          "tag": "RNN",
+          "type": "人工智能",
+          "weight": 76
+        },
+        {
+          "tag": "Transformer",
+          "type": "人工智能",
+          "weight": 76
+        },
+        {
+          "tag": "Python",
+          "type": "后端开发",
+          "weight": 72
+        },
+        {
+          "tag": "node",
+          "type": "前端开发",
+          "weight": 70
+        },
+        {
+          "tag": "database",
+          "type": "其它",
+          "weight": 69
+        },
+        {
+          "tag": "Matplotlib",
+          "type": "后端开发",
+          "weight": 69
+        },
+        {
+          "tag": "BERT",
+          "type": "人工智能",
+          "weight": 69
+        },
+        {
+          "tag": "Flask",
+          "type": "后端开发",
+          "weight": 69
+        },
+        {
+          "tag": "PyTorch",
+          "type": "人工智能",
+          "weight": 69
+        },
+        {
+          "tag": "LLM",
+          "type": "人工智能",
+          "weight": 68
+        },
+        {
+          "tag": "CNN",
+          "type": "人工智能",
+          "weight": 68
+        },
+        {
+          "tag": "NumPy",
+          "type": "后端开发",
+          "weight": 67
+        },
+        {
+          "tag": "Pandas",
+          "type": "后端开发",
+          "weight": 66
+        },
+        {
+          "tag": "front-end",
+          "type": "其它",
+          "weight": 65
+        },
+        {
+          "tag": "synthesis",
+          "type": "半导体/芯片",
+          "weight": 64
+        },
+        {
+          "tag": "coding",
+          "type": "其它",
+          "weight": 63
+        },
+        {
+          "tag": "C++",
+          "type": "后端开发",
+          "weight": 63
+        },
+        {
+          "tag": "C/C++",
+          "type": "电子/电器/仪器仪表",
+          "weight": 62
+        },
+        {
+          "tag": "ASR",
+          "type": "工程/机械",
+          "weight": 61
+        },
+        {
+          "tag": "setup",
+          "type": "工程/机械",
+          "weight": 60
+        },
+        {
+          "tag": "Kaggle",
+          "type": "人工智能",
+          "weight": 59
+        },
+        {
+          "tag": "Neo4j",
+          "type": "其它",
+          "weight": 58
+        },
+        {
+          "tag": "window",
+          "type": "后端开发",
+          "weight": 58
+        },
+        {
+          "tag": "hardware",
+          "type": "运维/技术支持",
+          "weight": 57
+        },
+        {
+          "tag": "manual",
+          "type": "半导体/芯片",
+          "weight": 56
+        },
+        {
+          "tag": "Linux",
+          "type": "运维/技术支持",
+          "weight": 56
+        },
+        {
+          "tag": "GPT",
+          "type": "人工智能",
+          "weight": 55
+        },
+        {
+          "tag": "pipeline",
+          "type": "市场/营销",
+          "weight": 55
+        },
+        {
+          "tag": "JS",
+          "type": "前端开发",
+          "weight": 55
+        },
+        {
+          "tag": "JavaScript",
+          "type": "前端开发",
+          "weight": 55
+        },
+        {
+          "tag": "audio",
+          "type": "电子/电器/仪器仪表",
+          "weight": 54
+        },
+        {
+          "tag": "track",
+          "type": "半导体/芯片",
+          "weight": 53
+        },
+        {
+          "tag": "GPU",
+          "type": "后端开发",
+          "weight": 53
+        },
+        {
+          "tag": "LoRA",
+          "type": "电子/电器/仪器仪表",
+          "weight": 53
+        },
+        {
+          "tag": "MySQL",
+          "type": "后端开发",
+          "weight": 53
+        },
+        {
+          "tag": "translation",
+          "type": "其它",
+          "weight": 52
+        },
+        {
+          "tag": "NLP",
+          "type": "人工智能",
+          "weight": 47
+        }
+      ],
+      "soft_skills": [],
+      "hobbies": [],
+      "languages": [],
+      "certificates": [],
+      "awards": []
+    },
+    "stability": {
+      "average_job_time": 0,
+      "average_job_type_time": 0,
+      "average_industry_time": 0,
+      "long_job_time_num": 0,
+      "short_job_time_num": 0,
+      "job_stability": ""
+    },
+    "capacity": {
+      "education": 30,
+      "honor": 10,
+      "language": 10,
+      "management": 10,
+      "job_exp": 26,
+      "social_exp": 10
+    },
+    "predicted_pos_types": [
+      {
+        "c1": "互联网技术",
+        "c2": "人工智能",
+        "c3": "算法工程师",
+        "weight": 11
+      }
+    ],
+    "predicted_industries_c1": [
+      {
+        "c1": "专业服务/教育/培训",
+        "weight": 66
+      },
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "weight": 33
+      },
+      {
+        "c1": "能源/环保/化工",
+        "weight": 0
+      },
+      {
+        "c1": "贸易/消费/制造/营运",
+        "weight": 0
+      },
+      {
+        "c1": "服务业",
+        "weight": 0
+      },
+      {
+        "c1": "物流/运输",
+        "weight": 0
+      },
+      {
+        "c1": "广告/媒体",
+        "weight": 0
+      },
+      {
+        "c1": "制药/医疗",
+        "weight": 0
+      },
+      {
+        "c1": "会计/金融/银行/保险",
+        "weight": 0
+      },
+      {
+        "c1": "房地产/建筑",
+        "weight": 0
+      },
+      {
+        "c1": "政府/非营利组织/其他",
+        "weight": 0
+      }
+    ],
+    "predicted_industries_c2": [
+      {
+        "c1": "专业服务/教育/培训",
+        "c2": "教育/培训/院校",
+        "weight": 14
+      },
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "计算机软件",
+        "weight": 7
+      }
+    ],
+    "predicted_salary": "5-10K",
+    "highlights": [
+      {
+        "title": "实习经验丰富",
+        "content": "【很丰富】的实习经验：应届生, 毕业前有过【3段】实习或者工作经历",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【较丰富】的【人工智能】经验：在RNN、Transformer、BERT、PyTorch、LLM、CNN、Kaggle、GPT、NLP等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【较丰富】的【后端开发】经验：在Python、Matplotlib、Flask、NumPy、Pandas、C++、window、GPU、MySQL等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "",
+        "content": "拥有【较丰富】的项目经验",
+        "type": "project"
+      },
+      {
+        "title": "211院校",
+        "content": "【较不错】的教育背景：Bachelor学历，毕业于【211院校】",
+        "type": "education"
+      }
+    ],
+    "risks": []
+  }
+}

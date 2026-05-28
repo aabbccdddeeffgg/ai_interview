@@ -1,0 +1,152 @@
+{
+  "industries": [],
+  "pos_types": [],
+  "pos_tags": [
+    {
+      "tag_name": "algorithm engineer",
+      "tag_weight": 1.2
+    },
+    {
+      "tag_name": "participant",
+      "tag_weight": 0.1
+    },
+    {
+      "tag_name": "model",
+      "tag_weight": 0.014732600623369216
+    },
+    {
+      "tag_name": "speaker",
+      "tag_weight": 0.011938146114349365
+    },
+    {
+      "tag_name": "logic",
+      "tag_weight": 0.010984945297241212
+    },
+    {
+      "tag_name": "audio",
+      "tag_weight": 0.010826594829559326
+    },
+    {
+      "tag_name": "data scientist",
+      "tag_weight": 0.01
+    },
+    {
+      "tag_name": "window",
+      "tag_weight": 0.008743247389793396
+    },
+    {
+      "tag_name": "database",
+      "tag_weight": 0.0059075896084308625
+    },
+    {
+      "tag_name": "architecture",
+      "tag_weight": 0.004847343564033509
+    }
+  ],
+  "skills_tags": [
+    {
+      "tag_name": "model",
+      "tag_weight": 1.0229942905902862
+    },
+    {
+      "tag_name": "python",
+      "tag_weight": 1.0125192642211913
+    },
+    {
+      "tag_name": "mysql",
+      "tag_weight": 0.9396469831466676
+    },
+    {
+      "tag_name": "database",
+      "tag_weight": 0.6347570526599884
+    },
+    {
+      "tag_name": "front-end",
+      "tag_weight": 0.6183887481689454
+    },
+    {
+      "tag_name": "c++",
+      "tag_weight": 0.60508131980896
+    },
+    {
+      "tag_name": "speaker",
+      "tag_weight": 0.5923709392547608
+    },
+    {
+      "tag_name": "logic",
+      "tag_weight": 0.43939781188964844
+    },
+    {
+      "tag_name": "audio",
+      "tag_weight": 0.4330637931823731
+    },
+    {
+      "tag_name": "architecture",
+      "tag_weight": 0.3877874851226807
+    },
+    {
+      "tag_name": "coding",
+      "tag_weight": 0.38071599006652834
+    },
+    {
+      "tag_name": "nlp",
+      "tag_weight": 0.3658003091812134
+    },
+    {
+      "tag_name": "tuning",
+      "tag_weight": 0.36479234576225283
+    },
+    {
+      "tag_name": "stack",
+      "tag_weight": 0.35384225845336914
+    },
+    {
+      "tag_name": "javascript",
+      "tag_weight": 0.29911150932312014
+    },
+    {
+      "tag_name": "ielts",
+      "tag_weight": 0.27557833194732667
+    },
+    {
+      "tag_name": "spanish",
+      "tag_weight": 0.18259109258651735
+    },
+    {
+      "tag_name": "packaging",
+      "tag_weight": 0.18153526782989504
+    },
+    {
+      "tag_name": "was",
+      "tag_weight": 0.17796945571899414
+    },
+    {
+      "tag_name": "hardware",
+      "tag_weight": 0.1665268135070801
+    },
+    {
+      "tag_name": "gpu",
+      "tag_weight": 0.09287403225898744
+    },
+    {
+      "tag_name": "ocr",
+      "tag_weight": 0.09005984067916871
+    },
+    {
+      "tag_name": "html/css/js",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "pandas",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "c/c++",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "translation",
+      "tag_weight": 0.06199157238006592
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "interview_id": 0,
+  "total_rounds": 0,
+  "score": "因无有效数据，无法评分",
+  "summary": "由于未提供任何面试数据，无法对整场面试表现进行总结。",
+  "mbti": "因无有效数据，无法判断",
+  "knowledge_analysis": [],
+  "scores": {
+    "专业知识水平": 0,
+    "技能匹配度": 0,
+    "语言表达能力": 0,
+    "逻辑思维能力": 0,
+    "创新能力": 0,
+    "应变抗压能力": 0
+  },
+  "round_analysis": [],
+  "multimodal_signal_summary": {
+    "audio": "无有效音频数据，无法分析",
+    "video": "无有效视频数据，无法分析",
+    "text": "无有效文本数据，无法分析"
+  },
+  "recommendations": [],
+  "highlight_abilities": [],
+  "learning_path": []
+}

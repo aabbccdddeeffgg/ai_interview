@@ -1,0 +1,157 @@
+{
+  "industries": [],
+  "pos_types": [
+    {
+      "tag_name": "软件工程师",
+      "tag_weight": 1.3324111064104807
+    },
+    {
+      "tag_name": "高级软件工程师",
+      "tag_weight": 1.1894940151146478
+    },
+    {
+      "tag_name": "互联网软件开发工程师",
+      "tag_weight": 1.1615481087877635
+    },
+    {
+      "tag_name": "其他",
+      "tag_weight": 0.26025488555431364
+    },
+    {
+      "tag_name": "多媒体/游戏开发工程师",
+      "tag_weight": 0.24104195611817494
+    }
+  ],
+  "pos_tags": [
+    {
+      "tag_name": "python开发工程师",
+      "tag_weight": 2.2
+    },
+    {
+      "tag_name": "python研发工程师",
+      "tag_weight": 0.5512403082847595
+    },
+    {
+      "tag_name": "高级python开发工程师",
+      "tag_weight": 0.5460160410404205
+    },
+    {
+      "tag_name": "python后端工程师",
+      "tag_weight": 0.5406385481357574
+    },
+    {
+      "tag_name": "python后端开发工程师",
+      "tag_weight": 0.529843043088913
+    },
+    {
+      "tag_name": "python后台工程师",
+      "tag_weight": 0.5251936376094818
+    },
+    {
+      "tag_name": "python数据工程师",
+      "tag_weight": 0.5222665750980376
+    },
+    {
+      "tag_name": "python爬虫工程师",
+      "tag_weight": 0.5205097711086273
+    },
+    {
+      "tag_name": "python开发",
+      "tag_weight": 0.5201689374446868
+    },
+    {
+      "tag_name": "中级python开发工程师",
+      "tag_weight": 0.5123768520355224
+    }
+  ],
+  "skills_tags": [
+    {
+      "tag_name": "flask",
+      "tag_weight": 1.0131476879119874
+    },
+    {
+      "tag_name": "爬虫",
+      "tag_weight": 0.8491644620895387
+    },
+    {
+      "tag_name": "nginx",
+      "tag_weight": 0.6093814373016357
+    },
+    {
+      "tag_name": "mongodb",
+      "tag_weight": 0.6049686908721924
+    },
+    {
+      "tag_name": "mysql",
+      "tag_weight": 0.6015535831451416
+    },
+    {
+      "tag_name": "python开发",
+      "tag_weight": 0.6
+    },
+    {
+      "tag_name": "python",
+      "tag_weight": 0.5934201717376709
+    },
+    {
+      "tag_name": "tornado",
+      "tag_weight": 0.5782119750976563
+    },
+    {
+      "tag_name": "postgresql",
+      "tag_weight": 0.5707137584686279
+    },
+    {
+      "tag_name": "性能优化",
+      "tag_weight": 0.567824411392212
+    },
+    {
+      "tag_name": "django",
+      "tag_weight": 0.5659257411956787
+    },
+    {
+      "tag_name": "redis",
+      "tag_weight": 0.5546857357025147
+    },
+    {
+      "tag_name": "centos",
+      "tag_weight": 0.5434996604919434
+    },
+    {
+      "tag_name": "ubuntu",
+      "tag_weight": 0.5278699398040771
+    },
+    {
+      "tag_name": "docker",
+      "tag_weight": 0.3939520597457886
+    },
+    {
+      "tag_name": "devops",
+      "tag_weight": 0.37419626712799076
+    },
+    {
+      "tag_name": "bash",
+      "tag_weight": 0.3445093631744385
+    },
+    {
+      "tag_name": "设计",
+      "tag_weight": 0.2708744049072266
+    },
+    {
+      "tag_name": "脚本编程",
+      "tag_weight": 0.25565855503082274
+    },
+    {
+      "tag_name": "后台管理",
+      "tag_weight": 0.2424668312072754
+    },
+    {
+      "tag_name": "性能调优",
+      "tag_weight": 0.22608673572540283
+    },
+    {
+      "tag_name": "scrapy",
+      "tag_weight": 0.08000000000000002
+    }
+  ]
+}

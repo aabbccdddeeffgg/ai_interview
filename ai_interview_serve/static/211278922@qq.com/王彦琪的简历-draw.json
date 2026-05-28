@@ -1,0 +1,1066 @@
+{
+  "status": {
+    "code": 200,
+    "message": "success"
+  },
+  "result": {
+    "name": "王彦琪",
+    "email": "18016293563@163.com",
+    "phone": "18016293563",
+    "gender": "男",
+    "age": "22",
+    "living_address": "上海市",
+    "surname": "王",
+    "city": "上海市",
+    "grad_time": "2028.03",
+    "college": "南洋理工大学",
+    "major": "计算机(信号处理与机器学习)",
+    "degree": "硕士",
+    "college_type": "4",
+    "college_rank_qs": "15",
+    "has_oversea_edu": "1",
+    "work_year": "0",
+    "work_year_inf": "0",
+    "work_position": "算法工程师",
+    "work_pos_type_p": "算法工程师",
+    "work_company": "赛舵智能科技",
+    "work_job_nature": "实习",
+    "work_year_norm": "0",
+    "city_norm": "中国-上海-上海市",
+    "living_address_norm": "中国-上海-上海市",
+    "languages": "英语",
+    "english_level": "大学英语6级",
+    "resume_type": "0",
+    "resume_name": "cv20260308_111249669_552.pdf",
+    "resume_parse_time": "2026-03-08 11:12:49",
+    "resume_integrity": "69",
+    "education_objs": [
+      {
+        "start_date": "2026.09",
+        "end_date": "2028.03",
+        "edu_college": "南洋理工大学",
+        "edu_college_type": "4",
+        "edu_college_rank_qs": "15",
+        "edu_major": "计算机(信号处理与机器学习)",
+        "edu_degree": "硕士",
+        "edu_degree_norm": "硕士研究生",
+        "edu_content": "已被录取"
+      },
+      {
+        "start_date": "2022.09",
+        "end_date": "2026.07",
+        "edu_college": "上海大学",
+        "edu_college_type": "2",
+        "edu_college_rank": "64",
+        "edu_college_rank_qs": "489",
+        "edu_major": "人工智能",
+        "edu_degree": "本科",
+        "edu_degree_norm": "本科",
+        "edu_gpa": "86+/100",
+        "edu_content": "排名:前30%  奖学金:2025学年上海大学创新创业奖学金\n主修课程:数据结构,计算机组成原理,操作系统,数据库,数据挖掘,计网,机器学习,大语言模型"
+      }
+    ],
+    "job_exp_objs": [
+      {
+        "start_date": "2025.12",
+        "end_date": "至今",
+        "job_cpy": "赛舵智能科技",
+        "job_position": "算法工程师",
+        "job_pos_type_p": "算法工程师",
+        "job_nature": "实习",
+        "job_duration": "3个月",
+        "job_content": "· 针对语音合成模型训练数据需求,优化传统VAD切割流程,独立设计全流程数据处理方案。\n· 对比测试silero vad与ten vad,选定鲁棒性更强的silero,设计上下文窗口切割规则,优化大模型自动化标注\n逻辑(仅保留上文窗口),人工验证标注准确率超90%。\n· 构建三标签(句尾/多说话人/音频清晰度)二分类模型,基于预训练的Wave2Vec模型,冻结CNN权重,联合\n训练Transformer层与3个分类头。采用DDP分布式训练,通过AdamW、带权重BCE损失(解决数据失衡)及\nDropout/正则化防过拟合,通过不断对比实验,模型综合准确率从第一次训练的60%提升至80%+,目前正在\n考虑推进ASR辅助训练优化。"
+      },
+      {
+        "start_date": "2025.09",
+        "end_date": "2025.12",
+        "job_cpy": "科大讯飞",
+        "job_position": "算法工程师",
+        "job_pos_type_p": "算法工程师",
+        "job_nature": "实习",
+        "job_duration": "3个月",
+        "job_content": "· 针对语音合成的端到端伪语音数据生成,参与设计100%自动化流水线(采样调整,xvector/VQ_code提取,LMDB封装,抽样检测),自动化生成了超过50小时的语言生成所需数据,大大加速了数据生成的流\n程。\n· 使用开源的和公司的数据集,训练了一个口音识别二分类模型来识别委内瑞拉(ve)口音西班牙语数据。对超\n过30小时的语言数据进行清洗与加强,利用1.2 b参数量wav2vec模型为特征提取器提取通用语音特征,添加\n多个线性层,并采用两个输出头用于说话人和口音信息解耦,使用AdamW优化器训练最高指标达到92的\nprecision和89的f1,有效加速了语言合成端对ve口音数据的筛选和训练。\n· 提出使用mhubert替换wav2vec作为特征提取器,并且联合使用两个特征提取器提取多种模式特征,做了多个\n对比实验,最终能达到96的precision和92的f1,将ve口语西语数据的提取精度进一步提升。"
+      },
+      {
+        "start_date": "2025.04",
+        "end_date": "2025.08",
+        "job_cpy": "百济神州",
+        "job_position": "数据科学家",
+        "job_pos_type_p": "数据库工程师/管理员",
+        "job_nature": "实习",
+        "job_duration": "4个月",
+        "job_content": "· 独立设计并落地基于Qwen3-4B微调的医疗文本翻译模型:数据清洗删除了字符数<=1的数据,对比采用\nLoRA(非分布式)与DeepSpeed ZeRO-3(分布式全参数)微调,BLEU指标提升12%,大大缩短公司对新\n药上市中大量文本翻译的工作时间。针对中日韩字符级、欧美单词级差异,设计正则匹配+difflib分词器并打\ntag,实现跨语言精准对齐,作为微调后大模型的知识库使用。\n· 重构NER管线,对医生所给出的对病人的治疗记录中的(药物,使用剂量,开始时间)进行提取,引入GPT-4\n教师模型生成思维链蒸馏至Llama3-8B,准确率达0.89。\n· 主导基于的Qwen3-Embedding-4B医学术语匹配模型:在20 k样本上使用InfoNCE损失,加入多正例动态采\n样,在1张A100上训练20 epoch早停,Accuracy从0.34→0.67;创新负例30 %随机采样+梯度累积+权重衰\n减。该匹配模型用于将医生表达多样的疾病诊断对应到国际标准用语meddra词典中的术语,大大加速了业务\n部门原本使用人力匹配的速度。\n· 融合Dolphin+微软双OCR模型部署,复杂表格抽取准确率提升。设计AE-CIOMS冲突检测prompt,自动化准\n确率较高,支撑千万级临床记录。"
+      }
+    ],
+    "proj_exp_objs": [
+      {
+        "start_date": "2025.06",
+        "end_date": "2025.11",
+        "proj_name": "知网文献推荐浏览器插件",
+        "proj_position": "负责人",
+        "proj_content": "该项目是针对目前文献数据库(如知网)没有良好的推荐功能,因此开发了该插件。我负责实现了两张数据结构\n意义上的结点图的网页嵌入:用户需求图和文献关键词图,它们帮助用户记住自己的过往需求,以及快速了解所\n搜文献的关键词。插件还提供用户需求和文献之间的相关度,用户可以自由从搜索文献的关键词中扩展出去添加\n自己的额外需求。该项目获2024中国国际大学生创新大赛上海大学选拔赛铜奖。"
+      },
+      {
+        "start_date": "2024.12",
+        "end_date": "2025.02",
+        "proj_name": "选课系统",
+        "proj_position": "负责人",
+        "proj_content": "项目实现了一个具有学生、教师和管理员三端的选课系统。我负责数据库概念设计和逻辑设计,设计了系统的架\n构包括前端的代码编写和三个客户端后端结构的设定,随后编写后端代码实现学生端(包括选课退课功能、课表查看功能、个人信息查看功能以及修改密码功能),在数据库中构建触发器和存储过程,负责项目的总体进度。\n项目的技术栈是flask(python)+HTML+CSS+JS+mysql。"
+      },
+      {
+        "start_date": "2024.06",
+        "end_date": "2024.07",
+        "proj_name": "购物知识推理模型",
+        "proj_position": "参与者",
+        "proj_content": "针对2024 KDD Cup中的购物知识推理赛道的比赛要求完成该项目,目的是设计算法在购物知识推理的准确率上\n得到更高的分数。我负责扩充数据集,数据集格式采用问答形式,由于硬件的限制使用lora技术用SFT方法微调大\n模型Llamma3-8B-Instruct(包括概念理解,函数编写和参数微调),参与思维链尝试以及prompt微调,将测试\n集上的准确率提升到95%。"
+      },
+      {
+        "start_date": "2024.04",
+        "end_date": "2024.06",
+        "proj_name": "《射雕英雄传》人物知识图谱构建",
+        "proj_position": "负责人",
+        "proj_content": "负责人物实体抽取(使用thulac库),参与人物关系抽取(使用预训练的模型如Bert以及根据规则的两种抽取方式),\n参与构建RDF三元组并导入neo4j图数据库实现知识图谱绘制。"
+      }
+    ],
+    "social_exp_objs": [],
+    "training_objs": [],
+    "expect_job_objs": [],
+    "lang_objs": [
+      {
+        "language_name": "英语"
+      }
+    ],
+    "cert_objs": [
+      {
+        "langcert_lang": "英语",
+        "langcert_name": "大学英语6级",
+        "langcert_score": "592"
+      },
+      {
+        "langcert_lang": "英语",
+        "langcert_name": "英语雅思",
+        "langcert_score": "6.5"
+      }
+    ],
+    "all_cert_objs": [
+      {
+        "cert_name": "IELTS",
+        "cert_type": "certificate"
+      },
+      {
+        "cert_name": "大学英语6级",
+        "cert_type": "certificate"
+      },
+      {
+        "cert_name": "英语雅思",
+        "cert_type": "certificate"
+      }
+    ],
+    "skills_objs": [
+      {
+        "skills_name": "自然语言处理",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "pytorch",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "C++/python",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "大模型",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "pandas",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "matplotlib",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "语音算法",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "数据结构",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "linux开发环境",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "numpy",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "github",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "数据处理",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "git代码管理",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "软件开发",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "前端开发语言",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Javascrip",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "RNN",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "CNN",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Transformer",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "C/C++程序设计",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "IELTS",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "算法",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "深度学习",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "数据挖掘",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "mysql",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "AI技术",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "智能系统",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "数据分析",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "分布式训练"
+      },
+      {
+        "skills_name": "模型训练"
+      },
+      {
+        "skills_name": "特征提取"
+      },
+      {
+        "skills_name": "模型部署"
+      },
+      {
+        "skills_name": "设计算法"
+      },
+      {
+        "skills_name": "Bert"
+      },
+      {
+        "skills_name": "大语言模型"
+      },
+      {
+        "skills_name": "kaggle"
+      },
+      {
+        "skills_name": "分词"
+      },
+      {
+        "skills_name": "python"
+      },
+      {
+        "skills_name": "neo4j"
+      },
+      {
+        "skills_name": "知识图谱"
+      },
+      {
+        "skills_name": "flask"
+      },
+      {
+        "skills_name": "语音合成"
+      },
+      {
+        "skills_name": "数据清洗"
+      },
+      {
+        "skills_name": "ASR"
+      },
+      {
+        "skills_name": "爬虫"
+      },
+      {
+        "skills_name": "爬取"
+      },
+      {
+        "skills_name": "GPT"
+      },
+      {
+        "skills_name": "OCR"
+      },
+      {
+        "skills_name": "分布式"
+      },
+      {
+        "skills_name": "LoRA"
+      }
+    ],
+    "cont_basic_info": "基本信息\n姓  名: 王彦琪  年  龄: 22岁\n性  别: 男  电  话: 18016293563\n邮  箱: 18016293563@163.com 地  址: 上海市",
+    "cont_education": "2026-09 ~ 2028-03  南洋理工大学  计算机(信号处理与机器学习)(硕士)\n已被录取\n2022-09 ~ 2026-07  上海大学(211)  人工智能(本科)\n成绩:86+/100  排名:前30%  奖学金:2025学年上海大学创新创业奖学金\n主修课程:数据结构,计算机组成原理,操作系统,数据库,数据挖掘,计网,机器学习,大语言模型",
+    "cont_internship": "2025-12 ~ 至今  赛舵智能科技  算法工程师\n· 针对语音合成模型训练数据需求,优化传统VAD切割流程,独立设计全流程数据处理方案。\n· 对比测试silero vad与ten vad,选定鲁棒性更强的silero,设计上下文窗口切割规则,优化大模型自动化标注\n逻辑(仅保留上文窗口),人工验证标注准确率超90%。\n· 构建三标签(句尾/多说话人/音频清晰度)二分类模型,基于预训练的Wave2Vec模型,冻结CNN权重,联合\n训练Transformer层与3个分类头。采用DDP分布式训练,通过AdamW、带权重BCE损失(解决数据失衡)及\nDropout/正则化防过拟合,通过不断对比实验,模型综合准确率从第一次训练的60%提升至80%+,目前正在\n考虑推进ASR辅助训练优化。\n2025-09 ~ 2025-12  科大讯飞  算法工程师\n· 针对语音合成的端到端伪语音数据生成,参与设计100%自动化流水线(采样调整,xvector/VQ_code提取,LMDB封装,抽样检测),自动化生成了超过50小时的语言生成所需数据,大大加速了数据生成的流\n程。\n· 使用开源的和公司的数据集,训练了一个口音识别二分类模型来识别委内瑞拉(ve)口音西班牙语数据。对超\n过30小时的语言数据进行清洗与加强,利用1.2 b参数量wav2vec模型为特征提取器提取通用语音特征,添加\n多个线性层,并采用两个输出头用于说话人和口音信息解耦,使用AdamW优化器训练最高指标达到92的\nprecision和89的f1,有效加速了语言合成端对ve口音数据的筛选和训练。\n· 提出使用mhubert替换wav2vec作为特征提取器,并且联合使用两个特征提取器提取多种模式特征,做了多个\n对比实验,最终能达到96的precision和92的f1,将ve口语西语数据的提取精度进一步提升。\n2025-04 ~ 2025-08  百济神州  数据科学家\n· 独立设计并落地基于Qwen3-4B微调的医疗文本翻译模型:数据清洗删除了字符数<=1的数据,对比采用\nLoRA(非分布式)与DeepSpeed ZeRO-3(分布式全参数)微调,BLEU指标提升12%,大大缩短公司对新\n药上市中大量文本翻译的工作时间。针对中日韩字符级、欧美单词级差异,设计正则匹配+difflib分词器并打\ntag,实现跨语言精准对齐,作为微调后大模型的知识库使用。\n· 重构NER管线,对医生所给出的对病人的治疗记录中的(药物,使用剂量,开始时间)进行提取,引入GPT-4\n教师模型生成思维链蒸馏至Llama3-8B,准确率达0.89。\n· 主导基于的Qwen3-Embedding-4B医学术语匹配模型:在20 k样本上使用InfoNCE损失,加入多正例动态采\n样,在1张A100上训练20 epoch早停,Accuracy从0.34→0.67;创新负例30 %随机采样+梯度累积+权重衰\n减。该匹配模型用于将医生表达多样的疾病诊断对应到国际标准用语meddra词典中的术语,大大加速了业务\n部门原本使用人力匹配的速度。\n· 融合Dolphin+微软双OCR模型部署,复杂表格抽取准确率提升。设计AE-CIOMS冲突检测prompt,自动化准\n确率较高,支撑千万级临床记录。",
+    "cont_research": "论文名称:基于微调预训练模型gemma2的大型语言模型的多语言和多文化增强\n论文介绍:针对gemma2大语言模型微调,着重增加其多语言和多文化理解力(尤其是在简体中文上)。该项目\n在ETAI2025会议上发表论文,已被被EI数据库检索,检索号为20253519074930。\n论文内容:本项目是根据kaggle比赛“Google - Unlock Global Communication with Gemma”的要求并参与\n了比赛,通过爬虫爬取中学阅读理解题或文学创作题,并使用现有高质量大模型作为教师模型进行知识蒸馏,创\n建数据集对模型微调,数据格式采用对话形式。主要是针对中文上的文学的理解和创作。使用LoRA进行高效参数\n微调,并且实验了提示词微调中的思维链技术,使用Rouge指标进行测试集评估,成功将测试集上的Rouge提升\n20%。",
+    "cont_proj_exp": "2025-06 ~ 2025-11  知网文献推荐浏览器插件  负责人\n该项目是针对目前文献数据库(如知网)没有良好的推荐功能,因此开发了该插件。我负责实现了两张数据结构\n意义上的结点图的网页嵌入:用户需求图和文献关键词图,它们帮助用户记住自己的过往需求,以及快速了解所\n搜文献的关键词。插件还提供用户需求和文献之间的相关度,用户可以自由从搜索文献的关键词中扩展出去添加\n自己的额外需求。该项目获2024中国国际大学生创新大赛上海大学选拔赛铜奖。\n2024-12 ~ 2025-02  选课系统  负责人\n项目实现了一个具有学生、教师和管理员三端的选课系统。我负责数据库概念设计和逻辑设计,设计了系统的架\n构包括前端的代码编写和三个客户端后端结构的设定,随后编写后端代码实现学生端(包括选课退课功能、课表查看功能、个人信息查看功能以及修改密码功能),在数据库中构建触发器和存储过程,负责项目的总体进度。\n项目的技术栈是flask(python)+HTML+CSS+JS+mysql。\n2024-06 ~ 2024-07  购物知识推理模型  参与者\n针对2024 KDD Cup中的购物知识推理赛道的比赛要求完成该项目,目的是设计算法在购物知识推理的准确率上\n得到更高的分数。我负责扩充数据集,数据集格式采用问答形式,由于硬件的限制使用lora技术用SFT方法微调大\n模型Llamma3-8B-Instruct(包括概念理解,函数编写和参数微调),参与思维链尝试以及prompt微调,将测试\n集上的准确率提升到95%。\n2024-04 ~ 2024-06  《射雕英雄传》人物知识图谱构建  负责人\n负责人物实体抽取(使用thulac库),参与人物关系抽取(使用预训练的模型如Bert以及根据规则的两种抽取方式),\n参与构建RDF三元组并导入neo4j图数据库实现知识图谱绘制。",
+    "cont_job_skill": "语言能力:CET-6 592分,IELTS 6.5,具备优秀的听说读写能力。\nAI技能及软件开发:熟练运用office办公软件,熟悉C++/python语言以及前端开发语言HTML、CSS、\nJavascrip,熟悉常用数据结构和算法,熟悉mysql,了解linux开发环境,熟悉git代码管理操作。熟悉机器学习各种算法,有着丰富的深度学习以及数据挖掘/数据分析经验,了解智能系统架构,对AI技术热忱,有丰富的大模型微调、自然语言处理和语音算法等经验,具有丰富的提示词工程经验。熟悉numpy、pandas、\nmatplotlib等数据处理库,熟悉pytorch等编程框架,熟悉CNN、RNN、Transformer等模型架构。掌握良好的代码语言规范,善于查找技术资料,熟练使用大模型以及智能体协作办公,有自己的github仓库。\n竞赛或证书:第十五届蓝桥杯大赛上海赛区C/C++程序设计大学A组三等奖;第34次CCF计算机软件能力认证220分,排名前27.82%;算法能力强。",
+    "raw_text": "基本信息\n姓  名: 王彦琪  年  龄: 22岁\n性  别: 男  电  话: 18016293563\n邮  箱: 18016293563@163.com 地  址: 上海市\n教育背景\n2026-09 ~ 2028-03  南洋理工大学  计算机(信号处理与机器学习)(硕士)\n已被录取\n2022-09 ~ 2026-07  上海大学(211)  人工智能(本科)\n成绩:86+/100  排名:前30%  奖学金:2025学年上海大学创新创业奖学金\n主修课程:数据结构,计算机组成原理,操作系统,数据库,数据挖掘,计网,机器学习,大语言模型\n实习经验\n2025-12 ~ 至今  赛舵智能科技  算法工程师\n· 针对语音合成模型训练数据需求,优化传统VAD切割流程,独立设计全流程数据处理方案。\n· 对比测试silero vad与ten vad,选定鲁棒性更强的silero,设计上下文窗口切割规则,优化大模型自动化标注\n逻辑(仅保留上文窗口),人工验证标注准确率超90%。\n· 构建三标签(句尾/多说话人/音频清晰度)二分类模型,基于预训练的Wave2Vec模型,冻结CNN权重,联合\n训练Transformer层与3个分类头。采用DDP分布式训练,通过AdamW、带权重BCE损失(解决数据失衡)及\nDropout/正则化防过拟合,通过不断对比实验,模型综合准确率从第一次训练的60%提升至80%+,目前正在\n考虑推进ASR辅助训练优化。\n2025-09 ~ 2025-12  科大讯飞  算法工程师\n· 针对语音合成的端到端伪语音数据生成,参与设计100%自动化流水线(采样调整,xvector/VQ_code提取,LMDB封装,抽样检测),自动化生成了超过50小时的语言生成所需数据,大大加速了数据生成的流\n程。\n· 使用开源的和公司的数据集,训练了一个口音识别二分类模型来识别委内瑞拉(ve)口音西班牙语数据。对超\n过30小时的语言数据进行清洗与加强,利用1.2 b参数量wav2vec模型为特征提取器提取通用语音特征,添加\n多个线性层,并采用两个输出头用于说话人和口音信息解耦,使用AdamW优化器训练最高指标达到92的\nprecision和89的f1,有效加速了语言合成端对ve口音数据的筛选和训练。\n· 提出使用mhubert替换wav2vec作为特征提取器,并且联合使用两个特征提取器提取多种模式特征,做了多个\n对比实验,最终能达到96的precision和92的f1,将ve口语西语数据的提取精度进一步提升。\n2025-04 ~ 2025-08  百济神州  数据科学家\n· 独立设计并落地基于Qwen3-4B微调的医疗文本翻译模型:数据清洗删除了字符数<=1的数据,对比采用\nLoRA(非分布式)与DeepSpeed ZeRO-3(分布式全参数)微调,BLEU指标提升12%,大大缩短公司对新\n药上市中大量文本翻译的工作时间。针对中日韩字符级、欧美单词级差异,设计正则匹配+difflib分词器并打\ntag,实现跨语言精准对齐,作为微调后大模型的知识库使用。\n· 重构NER管线,对医生所给出的对病人的治疗记录中的(药物,使用剂量,开始时间)进行提取,引入GPT-4\n教师模型生成思维链蒸馏至Llama3-8B,准确率达0.89。\n· 主导基于的Qwen3-Embedding-4B医学术语匹配模型:在20 k样本上使用InfoNCE损失,加入多正例动态采\n样,在1张A100上训练20 epoch早停,Accuracy从0.34→0.67;创新负例30 %随机采样+梯度累积+权重衰\n减。该匹配模型用于将医生表达多样的疾病诊断对应到国际标准用语meddra词典中的术语,大大加速了业务\n部门原本使用人力匹配的速度。\n· 融合Dolphin+微软双OCR模型部署,复杂表格抽取准确率提升。设计AE-CIOMS冲突检测prompt,自动化准\n确率较高,支撑千万级临床记录。\n科研经历\n论文名称:基于微调预训练模型gemma2的大型语言模型的多语言和多文化增强\n论文介绍:针对gemma2大语言模型微调,着重增加其多语言和多文化理解力(尤其是在简体中文上)。该项目\n在ETAI2025会议上发表论文,已被被EI数据库检索,检索号为20253519074930。\n论文内容:本项目是根据kaggle比赛“Google - Unlock Global Communication with Gemma”的要求并参与\n了比赛,通过爬虫爬取中学阅读理解题或文学创作题,并使用现有高质量大模型作为教师模型进行知识蒸馏,创\n建数据集对模型微调,数据格式采用对话形式。主要是针对中文上的文学的理解和创作。使用LoRA进行高效参数\n微调,并且实验了提示词微调中的思维链技术,使用Rouge指标进行测试集评估,成功将测试集上的Rouge提升\n20%。\n项目经验\n2025-06 ~ 2025-11  知网文献推荐浏览器插件  负责人\n该项目是针对目前文献数据库(如知网)没有良好的推荐功能,因此开发了该插件。我负责实现了两张数据结构\n意义上的结点图的网页嵌入:用户需求图和文献关键词图,它们帮助用户记住自己的过往需求,以及快速了解所\n搜文献的关键词。插件还提供用户需求和文献之间的相关度,用户可以自由从搜索文献的关键词中扩展出去添加\n自己的额外需求。该项目获2024中国国际大学生创新大赛上海大学选拔赛铜奖。\n2024-12 ~ 2025-02  选课系统  负责人\n项目实现了一个具有学生、教师和管理员三端的选课系统。我负责数据库概念设计和逻辑设计,设计了系统的架\n构包括前端的代码编写和三个客户端后端结构的设定,随后编写后端代码实现学生端(包括选课退课功能、课表查看功能、个人信息查看功能以及修改密码功能),在数据库中构建触发器和存储过程,负责项目的总体进度。\n项目的技术栈是flask(python)+HTML+CSS+JS+mysql。\n2024-06 ~ 2024-07  购物知识推理模型  参与者\n针对2024 KDD Cup中的购物知识推理赛道的比赛要求完成该项目,目的是设计算法在购物知识推理的准确率上\n得到更高的分数。我负责扩充数据集,数据集格式采用问答形式,由于硬件的限制使用lora技术用SFT方法微调大\n模型Llamma3-8B-Instruct(包括概念理解,函数编写和参数微调),参与思维链尝试以及prompt微调,将测试\n集上的准确率提升到95%。\n2024-04 ~ 2024-06  《射雕英雄传》人物知识图谱构建  负责人\n负责人物实体抽取(使用thulac库),参与人物关系抽取(使用预训练的模型如Bert以及根据规则的两种抽取方式),\n参与构建RDF三元组并导入neo4j图数据库实现知识图谱绘制。\n技能特长\n语言能力:CET-6 592分,IELTS 6.5,具备优秀的听说读写能力。\nAI技能及软件开发:熟练运用office办公软件,熟悉C++/python语言以及前端开发语言HTML、CSS、\nJavascrip,熟悉常用数据结构和算法,熟悉mysql,了解linux开发环境,熟悉git代码管理操作。熟悉机器学\n习各种算法,有着丰富的深度学习以及数据挖掘/数据分析经验,了解智能系统架构,对AI技术热忱,有丰富的大\n模型微调、自然语言处理和语音算法等经验,具有丰富的提示词工程经验。熟悉numpy、pandas、\nmatplotlib等数据处理库,熟悉pytorch等编程框架,熟悉CNN、RNN、Transformer等模型架构。掌握良好\n的代码语言规范,善于查找技术资料,熟练使用大模型以及智能体协作办公,有自己的github仓库。\n竞赛或证书:第十五届蓝桥杯大赛上海赛区C/C++程序设计大学A组三等奖;第34次CCF计算机软件能力认证220\n分,排名前27.82%;算法能力强。"
+  },
+  "tags": {
+    "industries": [],
+    "pos_types": [
+      {
+        "tag_name": "算法工程师",
+        "tag_weight": 1.8195931005405426
+      },
+      {
+        "tag_name": "高级软件工程师",
+        "tag_weight": 0.37786288620241615
+      },
+      {
+        "tag_name": "软件工程师",
+        "tag_weight": 0.3550171959887306
+      },
+      {
+        "tag_name": "其他",
+        "tag_weight": 0.28068938019944467
+      },
+      {
+        "tag_name": "招聘经理/主管",
+        "tag_weight": 0.06
+      }
+    ],
+    "pos_tags": [
+      {
+        "tag_name": "算法工程师",
+        "tag_weight": 1.2
+      },
+      {
+        "tag_name": "负责人",
+        "tag_weight": 0.6
+      },
+      {
+        "tag_name": "人脸识别算法工程师",
+        "tag_weight": 0.2722130155563354
+      },
+      {
+        "tag_name": "机器学习算法工程师",
+        "tag_weight": 0.27175909996032716
+      },
+      {
+        "tag_name": "高级图像算法工程师",
+        "tag_weight": 0.2707997488975525
+      },
+      {
+        "tag_name": "高级算法工程师",
+        "tag_weight": 0.2699138259887695
+      },
+      {
+        "tag_name": "反作弊算法工程师",
+        "tag_weight": 0.26918132543563844
+      },
+      {
+        "tag_name": "人工智能算法工程师",
+        "tag_weight": 0.26868923664093014
+      },
+      {
+        "tag_name": "高级图像处理算法工程师",
+        "tag_weight": 0.2675644469261169
+      },
+      {
+        "tag_name": "深度学习算法工程师",
+        "tag_weight": 0.26733083724975587
+      }
+    ],
+    "skills_tags": [
+      {
+        "tag_name": "算法",
+        "tag_weight": 0.6946201241016388
+      },
+      {
+        "tag_name": "mysql",
+        "tag_weight": 0.6157345056533814
+      },
+      {
+        "tag_name": "机器学习",
+        "tag_weight": 0.607579803466797
+      },
+      {
+        "tag_name": "设计",
+        "tag_weight": 0.5756584882736206
+      },
+      {
+        "tag_name": "自然语言处理",
+        "tag_weight": 0.5612205028533935
+      },
+      {
+        "tag_name": "数据挖掘",
+        "tag_weight": 0.5391883373260499
+      },
+      {
+        "tag_name": "语音合成",
+        "tag_weight": 0.49505851268768314
+      },
+      {
+        "tag_name": "软件开发",
+        "tag_weight": 0.48141083717346195
+      },
+      {
+        "tag_name": "自动化",
+        "tag_weight": 0.4746958076953888
+      },
+      {
+        "tag_name": "测试",
+        "tag_weight": 0.4678026533126831
+      },
+      {
+        "tag_name": "github",
+        "tag_weight": 0.46336297988891606
+      },
+      {
+        "tag_name": "深度学习",
+        "tag_weight": 0.4480759620666504
+      },
+      {
+        "tag_name": "数据处理",
+        "tag_weight": 0.4215453624725342
+      },
+      {
+        "tag_name": "分布式",
+        "tag_weight": 0.3537020862102509
+      },
+      {
+        "tag_name": "javascrip",
+        "tag_weight": 0.3359560489654541
+      },
+      {
+        "tag_name": "搜索",
+        "tag_weight": 0.3243202447891236
+      },
+      {
+        "tag_name": "数据分析",
+        "tag_weight": 0.29344773292541504
+      },
+      {
+        "tag_name": "音频",
+        "tag_weight": 0.28809580802917484
+      },
+      {
+        "tag_name": "嵌入",
+        "tag_weight": 0.2213533878326416
+      },
+      {
+        "tag_name": "ielts",
+        "tag_weight": 0.18228666782379152
+      },
+      {
+        "tag_name": "采样",
+        "tag_weight": 0.15345843136310577
+      },
+      {
+        "tag_name": "逻辑设计",
+        "tag_weight": 0.1278235197067261
+      },
+      {
+        "tag_name": "flask",
+        "tag_weight": 0.10971497297286988
+      },
+      {
+        "tag_name": "存储过程",
+        "tag_weight": 0.10782569646835327
+      },
+      {
+        "tag_name": "前端",
+        "tag_weight": 0.09612725973129273
+      },
+      {
+        "tag_name": "python",
+        "tag_weight": 0.08584302067756654
+      },
+      {
+        "tag_name": "数据清洗",
+        "tag_weight": 0.08031972646713258
+      },
+      {
+        "tag_name": "运用office办公软件",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "c++/python",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "前端开发语言",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "linux开发环境",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "git代码管理",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "ai技术",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "pandas",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "c/c++程序设计",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "硬件",
+        "tag_weight": 0.07823675632476806
+      },
+      {
+        "tag_name": "概念设计",
+        "tag_weight": 0.07619673609733582
+      },
+      {
+        "tag_name": "西班牙语",
+        "tag_weight": 0.07442305088043213
+      },
+      {
+        "tag_name": "ocr",
+        "tag_weight": 0.07139891386032104
+      },
+      {
+        "tag_name": "语音",
+        "tag_weight": 0.07113714218139648
+      },
+      {
+        "tag_name": "翻译",
+        "tag_weight": 0.05135696530342102
+      },
+      {
+        "tag_name": "知识库",
+        "tag_weight": 0.04369474649429322
+      }
+    ]
+  },
+  "eval": {
+    "salary": 17900
+  },
+  "profiler_result": {
+    "basic": [
+      {
+        "tag": "男",
+        "type": "gender"
+      },
+      {
+        "tag": "20-25岁",
+        "type": "age"
+      },
+      {
+        "tag": "上海市",
+        "type": "current_city"
+      },
+      {
+        "tag": "无工作经验",
+        "type": "experience"
+      }
+    ],
+    "education": [
+      {
+        "tag": "硕士学历",
+        "type": "degree"
+      },
+      {
+        "tag": "在校生",
+        "type": "graduate"
+      },
+      {
+        "tag": "计算机(信号处理与机器学习)专业",
+        "type": "major"
+      },
+      {
+        "tag": "人工智能专业",
+        "type": "major"
+      },
+      {
+        "tag": "南洋理工大学",
+        "type": "college"
+      },
+      {
+        "tag": "上海大学",
+        "type": "college"
+      },
+      {
+        "tag": "211院校",
+        "type": "college_level"
+      },
+      {
+        "tag": "海外留学经历",
+        "type": "abroad_edu"
+      }
+    ],
+    "job_exp": [
+      {
+        "tag": "算法工程师",
+        "type": "position"
+      },
+      {
+        "tag": "数据科学家",
+        "type": "position"
+      },
+      {
+        "tag": "互联网技术-人工智能-算法工程师",
+        "type": "position_type"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-计算机软件",
+        "type": "industry"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-互联网/电子商务",
+        "type": "industry"
+      }
+    ],
+    "skills": {
+      "job_skills": [
+        {
+          "tag": "算法",
+          "type": "人工智能",
+          "weight": 83
+        },
+        {
+          "tag": "分布式训练",
+          "type": "人工智能",
+          "weight": 83
+        },
+        {
+          "tag": "模型训练",
+          "type": "人工智能",
+          "weight": 82
+        },
+        {
+          "tag": "特征提取",
+          "type": "人工智能",
+          "weight": 80
+        },
+        {
+          "tag": "模型部署",
+          "type": "人工智能",
+          "weight": 79
+        },
+        {
+          "tag": "设计算法",
+          "type": "人工智能",
+          "weight": 79
+        },
+        {
+          "tag": "机器学习",
+          "type": "人工智能",
+          "weight": 78
+        },
+        {
+          "tag": "Bert",
+          "type": "人工智能",
+          "weight": 78
+        },
+        {
+          "tag": "深度学习",
+          "type": "人工智能",
+          "weight": 77
+        },
+        {
+          "tag": "RNN",
+          "type": "人工智能",
+          "weight": 76
+        },
+        {
+          "tag": "自然语言处理",
+          "type": "人工智能",
+          "weight": 74
+        },
+        {
+          "tag": "pytorch",
+          "type": "人工智能",
+          "weight": 71
+        },
+        {
+          "tag": "python",
+          "type": "后端开发",
+          "weight": 71
+        },
+        {
+          "tag": "分词",
+          "type": "人工智能",
+          "weight": 71
+        },
+        {
+          "tag": "CNN",
+          "type": "人工智能",
+          "weight": 71
+        },
+        {
+          "tag": "neo4j",
+          "type": "其它",
+          "weight": 71
+        },
+        {
+          "tag": "C++/python",
+          "type": "后端开发",
+          "weight": 71
+        },
+        {
+          "tag": "大模型",
+          "type": "人工智能",
+          "weight": 70
+        },
+        {
+          "tag": "知识图谱",
+          "type": "人工智能",
+          "weight": 70
+        },
+        {
+          "tag": "flask",
+          "type": "后端开发",
+          "weight": 68
+        },
+        {
+          "tag": "语音合成",
+          "type": "人工智能",
+          "weight": 68
+        },
+        {
+          "tag": "数据清洗",
+          "type": "数据",
+          "weight": 67
+        },
+        {
+          "tag": "ASR",
+          "type": "工程/机械",
+          "weight": 67
+        },
+        {
+          "tag": "Transformer",
+          "type": "人工智能",
+          "weight": 65
+        },
+        {
+          "tag": "pandas",
+          "type": "后端开发",
+          "weight": 65
+        },
+        {
+          "tag": "语音算法",
+          "type": "人工智能",
+          "weight": 65
+        },
+        {
+          "tag": "matplotlib",
+          "type": "后端开发",
+          "weight": 65
+        },
+        {
+          "tag": "数据结构",
+          "type": "后端开发",
+          "weight": 65
+        },
+        {
+          "tag": "linux开发环境",
+          "type": "运维/技术支持",
+          "weight": 63
+        },
+        {
+          "tag": "数据挖掘",
+          "type": "人工智能",
+          "weight": 63
+        },
+        {
+          "tag": "GPT",
+          "type": "人工智能",
+          "weight": 62
+        },
+        {
+          "tag": "numpy",
+          "type": "后端开发",
+          "weight": 61
+        },
+        {
+          "tag": "OCR",
+          "type": "工程/机械",
+          "weight": 59
+        },
+        {
+          "tag": "github",
+          "type": "后端开发",
+          "weight": 58
+        },
+        {
+          "tag": "分布式",
+          "type": "后端开发",
+          "weight": 57
+        },
+        {
+          "tag": "mysql",
+          "type": "后端开发",
+          "weight": 56
+        },
+        {
+          "tag": "C/C++程序设计",
+          "type": "后端开发",
+          "weight": 55
+        },
+        {
+          "tag": "lora",
+          "type": "电子/电器/仪器仪表",
+          "weight": 53
+        },
+        {
+          "tag": "标注",
+          "type": "数据",
+          "weight": 53
+        },
+        {
+          "tag": "代码实现",
+          "type": "后端开发",
+          "weight": 53
+        },
+        {
+          "tag": "数据处理",
+          "type": "数据",
+          "weight": 52
+        },
+        {
+          "tag": "数据科学",
+          "type": "数据",
+          "weight": 52
+        },
+        {
+          "tag": "前端",
+          "type": "前端开发",
+          "weight": 52
+        },
+        {
+          "tag": "逻辑设计",
+          "type": "半导体/芯片",
+          "weight": 50
+        },
+        {
+          "tag": "AI技术",
+          "type": "人工智能",
+          "weight": 50
+        },
+        {
+          "tag": "优化器",
+          "type": "硬件开发",
+          "weight": 48
+        },
+        {
+          "tag": "存储过程",
+          "type": "后端开发",
+          "weight": 45
+        },
+        {
+          "tag": "疾病诊断",
+          "type": "医生/医技",
+          "weight": 45
+        },
+        {
+          "tag": "git代码管理",
+          "type": "后端开发",
+          "weight": 44
+        },
+        {
+          "tag": "知识库",
+          "type": "广告",
+          "weight": 43
+        },
+        {
+          "tag": "软件开发",
+          "type": "后端开发",
+          "weight": 43
+        },
+        {
+          "tag": "配模",
+          "type": "技工/普工",
+          "weight": 41
+        }
+      ],
+      "soft_skills": [
+        {
+          "tag": "语言能力"
+        }
+      ],
+      "hobbies": [],
+      "languages": [
+        {
+          "tag": "英语"
+        }
+      ],
+      "certificates": [
+        {
+          "tag": "IELTS"
+        },
+        {
+          "tag": "大学英语6级"
+        },
+        {
+          "tag": "英语雅思"
+        }
+      ],
+      "awards": []
+    },
+    "stability": {
+      "average_job_time": 0,
+      "average_job_type_time": 0,
+      "average_industry_time": 0,
+      "long_job_time_num": 0,
+      "short_job_time_num": 0,
+      "job_stability": ""
+    },
+    "capacity": {
+      "education": 45,
+      "honor": 10,
+      "language": 50,
+      "management": 10,
+      "job_exp": 45,
+      "social_exp": 10
+    },
+    "predicted_pos_types": [
+      {
+        "c1": "互联网技术",
+        "c2": "人工智能",
+        "c3": "算法工程师",
+        "weight": 46
+      }
+    ],
+    "predicted_industries_c1": [
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "weight": 100
+      },
+      {
+        "c1": "能源/环保/化工",
+        "weight": 0
+      },
+      {
+        "c1": "贸易/消费/制造/营运",
+        "weight": 0
+      },
+      {
+        "c1": "服务业",
+        "weight": 0
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "weight": 0
+      },
+      {
+        "c1": "物流/运输",
+        "weight": 0
+      },
+      {
+        "c1": "广告/媒体",
+        "weight": 0
+      },
+      {
+        "c1": "制药/医疗",
+        "weight": 0
+      },
+      {
+        "c1": "会计/金融/银行/保险",
+        "weight": 0
+      },
+      {
+        "c1": "房地产/建筑",
+        "weight": 0
+      },
+      {
+        "c1": "政府/非营利组织/其他",
+        "weight": 0
+      }
+    ],
+    "predicted_industries_c2": [
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "计算机软件",
+        "weight": 35
+      },
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "互联网/电子商务",
+        "weight": 8
+      }
+    ],
+    "predicted_salary": "10-20K",
+    "highlights": [
+      {
+        "title": "实习经验丰富",
+        "content": "【很丰富】的实习经验：在校生, 毕业前有过【3段】实习或者工作经历",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【很丰富】的【人工智能】经验：在算法、分布式训练、模型训练、特征提取、模型部署、设计算法、机器学习、Bert、深度学习、RNN、自然语言处理、pytorch、分词、CNN、大模型、知识图谱、语音合成、Transformer、语音算法、数据挖掘、GPT、AI技术等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【很丰富】的【后端开发】经验：在python、C++/python、flask、pandas、matplotlib、数据结构、numpy、github、分布式、mysql、C/C++程序设计、代码实现、存储过程、git代码管理、软件开发等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "",
+        "content": "拥有【较丰富】的项目经验",
+        "type": "project"
+      },
+      {
+        "title": "海外留学经历",
+        "content": "",
+        "type": "education"
+      },
+      {
+        "title": "211院校",
+        "content": "【较不错】的教育背景：硕士学历，毕业于【211院校】",
+        "type": "education"
+      }
+    ],
+    "risks": []
+  }
+}

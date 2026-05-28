@@ -1,0 +1,170 @@
+{
+  "interview_id": 8,
+  "total_rounds": 4,
+  "score": "20",
+  "summary": "面试者在面试过程中表现欠佳。语言表达存在较多停顿，且未准确回答专业问题，显示出专业知识掌握不足，技能匹配度低。虽然在视觉上保持了较好的专注度，但整体表现难以满足岗位需求。",
+  "mbti": "难以明确判断，面试者语言简短随意，情绪相对平淡，未展现出明显的MBTI类型特征。",
+  "knowledge_analysis": [
+    {
+      "knowledge_name": "个人介绍",
+      "knowledge_num": 60
+    },
+    {
+      "knowledge_name": "SQL JOIN操作",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "Scrapy框架",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "数据采集和结构化清洗",
+      "knowledge_num": 20
+    }
+  ],
+  "scores": {
+    "专业知识水平": 10,
+    "技能匹配度": 10,
+    "语言表达能力": 30,
+    "逻辑思维能力": 10,
+    "创新能力": 10,
+    "应变抗压能力": 20
+  },
+  "round_analysis": [
+    {
+      "round": 1,
+      "audio_analysis": "面试者语音情绪为中性，但停顿次数较多，停顿时间占比较高，平均音高较高，语速适中。在自我介绍时，逻辑较为简单，仅列举了毕业院校和擅长技能。",
+      "video_analysis": "面部表情无正向情绪，但保持了较好的眼神交流，专注度良好。",
+      "text_analysis": "语言结构简单，只是简单列举信息，缺乏丰富度和条理。",
+      "question_analysis": "面试者能简单介绍毕业院校和擅长技能，但未突出与数据分析师岗位的关联，对个人介绍这一知识点掌握一般。"
+    },
+    {
+      "round": 2,
+      "audio_analysis": "语音情绪中性，停顿时间占比高，平均音高较高，回答简短，未体现出对问题的思考逻辑。",
+      "video_analysis": "面部有正向情绪，专注度良好。",
+      "text_analysis": "语言表达过于简略，未对SQL中JOIN操作的不同类型及其适用场景进行回答，逻辑缺失。",
+      "question_analysis": "面试者未回答出相关知识点，对SQL JOIN操作的知识掌握不足。"
+    },
+    {
+      "round": 3,
+      "audio_analysis": "语音情绪为悲伤，停顿时间占比较高，平均音高较高，回答态度随意，缺乏逻辑。",
+      "video_analysis": "面部有正向情绪，专注度良好。",
+      "text_analysis": "语言表达不专业，未对Scrapy框架的工作原理及其在数据采集中的优势进行阐述，逻辑混乱。",
+      "question_analysis": "面试者未回答出相关知识点，对Scrapy框架的知识掌握不足。"
+    },
+    {
+      "round": 4,
+      "audio_analysis": "语音情绪中性，停顿时间占比极高，平均音高较高，回答未针对问题，缺乏逻辑。",
+      "video_analysis": "面部无正向情绪，专注度良好。",
+      "text_analysis": "语言表达未切中问题要点，逻辑不清晰。",
+      "question_analysis": "面试者未准确回答SQL中JOIN操作的类型及其区别，对该知识点掌握不足。"
+    }
+  ],
+  "multimodal_signal_summary": {
+    "audio": "语音情绪多为中性，存在较多停顿，平均音高较高，语速有一定波动，回答缺乏逻辑和深度。",
+    "video": "面试者在面试过程中保持了较好的专注度，但面部表情不够积极。",
+    "text": "语言结构简单，内容缺乏专业性和逻辑性，未准确回答专业问题。"
+  },
+  "recommendations": [
+    {
+      "dimension": "专业知识水平",
+      "issue": "对岗位相关的专业知识掌握不足，无法准确回答专业问题。",
+      "suggestion": "系统学习数据分析师岗位所需的专业知识，如SQL、Scrapy框架等，通过在线课程、书籍等进行深入学习，并做相关练习题巩固知识。"
+    },
+    {
+      "dimension": "语言表达能力",
+      "issue": "表达不流畅，停顿较多，缺乏条理。",
+      "suggestion": "进行口语表达训练，如朗读文章、模拟面试等，提高表达的流畅性和逻辑性，同时学会合理停顿。"
+    },
+    {
+      "dimension": "逻辑思维能力",
+      "issue": "回答问题缺乏逻辑，未形成清晰的因果链条和层次展开。",
+      "suggestion": "学习逻辑推理和分析方法，通过做逻辑题、分析案例等方式提高逻辑思维能力，在回答问题时先理清思路再作答。"
+    }
+  ],
+  "highlight_abilities": [
+    {
+      "ability": "专注度好",
+      "evidence": "面试过程中保持了较好的眼神交流，专注度良好。"
+    }
+  ],
+  "learning_path": [
+    {
+      "stage": "基础强化阶段",
+      "target_skills": [
+        "数据分析师专业知识",
+        "语言表达基础"
+      ],
+      "improvements": [
+        "掌握SQL、Scrapy框架等专业知识",
+        "提高语言表达的流畅性和逻辑性"
+      ],
+      "recommended_practice": [
+        "学习专业课程并做笔记",
+        "进行口语表达练习，如朗读、复述"
+      ],
+      "resources": [
+        {
+          "name": "SQL基础教程",
+          "url": "https://www.runoob.com/sql/sql-tutorial.html"
+        },
+        {
+          "name": "Scrapy官方文档",
+          "url": "https://docs.scrapy.org/en/latest/"
+        },
+        {
+          "name": "口才训练书籍",
+          "url": "https://book.douban.com/subject/10597839/"
+        }
+      ]
+    },
+    {
+      "stage": "进阶提升阶段",
+      "target_skills": [
+        "专业知识应用",
+        "逻辑思维能力"
+      ],
+      "improvements": [
+        "能够运用专业知识解决实际问题",
+        "提高逻辑思维和分析能力"
+      ],
+      "recommended_practice": [
+        "做数据分析案例题",
+        "参加逻辑思维训练课程"
+      ],
+      "resources": [
+        {
+          "name": "数据分析案例集",
+          "url": "https://www.kaggle.com/datasets"
+        },
+        {
+          "name": "逻辑思维训练课程",
+          "url": "https://www.coursera.org/courses?query=logical+thinking"
+        }
+      ]
+    },
+    {
+      "stage": "综合实战阶段",
+      "target_skills": [
+        "面试实战能力"
+      ],
+      "improvements": [
+        "在面试中准确表达专业知识，展现良好的逻辑和应变能力"
+      ],
+      "recommended_practice": [
+        "进行模拟面试",
+        "分析面试中的表现并改进"
+      ],
+      "resources": [
+        {
+          "name": "面试技巧课程",
+          "url": "https://www.udemy.com/course/interview-skills-course/"
+        },
+        {
+          "name": "面试经验分享平台",
+          "url": "https://www.nowcoder.com/discuss"
+        }
+      ]
+    }
+  ]
+}

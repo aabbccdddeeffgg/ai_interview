@@ -1,0 +1,189 @@
+{
+  "interview_id": 38,
+  "total_rounds": 6,
+  "score": "25",
+  "summary": "面试者在自我介绍时能提及专业和实习经历，但整体表现欠佳。在专业知识和技能方面，对专业问题回答较差，未能展现与岗位的匹配度。语言表达存在较多停顿和语气词，不够流畅。逻辑思维和创新能力未得到有效体现，应变抗压能力也有待提升。",
+  "mbti": "INFP。判断依据：面试者在回答问题时表现出紧张、情绪波动较大，且语言表达不够自信和流畅，更倾向于内向、情感丰富的INFP类型。",
+  "knowledge_analysis": [
+    {
+      "knowledge_name": "个人介绍",
+      "knowledge_num": 60
+    },
+    {
+      "knowledge_name": "动态规划与贪心算法",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "Python算法实现",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "分布式系统架构",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "抖音账号风险识别算法",
+      "knowledge_num": 20
+    },
+    {
+      "knowledge_name": "简历项目内容",
+      "knowledge_num": 30
+    }
+  ],
+  "scores": {
+    "专业知识水平": 15,
+    "技能匹配度": 20,
+    "语言表达能力": 30,
+    "逻辑思维能力": 20,
+    "创新能力": 10,
+    "应变抗压能力": 20
+  },
+  "round_analysis": [
+    {
+      "round": 1,
+      "audio_analysis": "面试者语音情绪为fear，音高较高，语速适中，但停顿次数较多，存在语气词，反映出可能比较紧张，逻辑不够清晰。",
+      "video_analysis": "面部表情正向，且保持聚焦，视觉表现较好。",
+      "text_analysis": "语言结构较简单，能介绍专业和实习经历，但表述不够流畅，使用了较多语气词。",
+      "question_analysis": "面试者能对自我介绍问题做出回应，提及了专业和实习经历，但缺乏细节。"
+    },
+    {
+      "round": 2,
+      "audio_analysis": "语音情绪为neutral，音高适中，停顿时间占比高，语速较慢，仅简单回应，未给出有效内容，逻辑不清晰。",
+      "video_analysis": "面部表情正向，保持聚焦。",
+      "text_analysis": "回答过于简略，未体现对动态规划和贪心算法的理解。",
+      "question_analysis": "面试者未能回答出动态规划的核心思想和与贪心算法在适用场景上的区别，对该知识点掌握不足。"
+    },
+    {
+      "round": 3,
+      "audio_analysis": "语音情绪为surprise，音高较低，无停顿但也无有效回答，反映出可能对问题感到意外，缺乏应对能力。",
+      "video_analysis": "面部表情正向，但未保持聚焦。",
+      "text_analysis": "未给出任何回答，无法体现逻辑和专业知识。",
+      "question_analysis": "面试者未能用Python实现指定算法，对该知识点掌握较差。"
+    },
+    {
+      "round": 4,
+      "audio_analysis": "语音情绪为neutral，音高较低，无停顿但无有效回答，表现出对问题的无措。",
+      "video_analysis": "面部表情正向，但未保持聚焦。",
+      "text_analysis": "未给出有效回答，无法体现相关知识。",
+      "question_analysis": "面试者未能设计出抖音账号风险识别的分布式系统架构，对该知识点掌握不足。"
+    },
+    {
+      "round": 5,
+      "audio_analysis": "语音情绪为sad，音高适中，停顿时间占比高，语速较快但内容空洞，逻辑不清晰。",
+      "video_analysis": "面部表情正向，但未保持聚焦。",
+      "text_analysis": "回答过于简略，未提出具体算法策略。",
+      "question_analysis": "面试者未能设计出识别和拦截虚假账号的算法策略，对该知识点掌握较差。"
+    },
+    {
+      "round": 6,
+      "audio_analysis": "语音情绪为sad，音高较高，停顿次数较多，语速适中，但回答未切中问题要点，逻辑不清晰。",
+      "video_analysis": "面部表情正向，且保持聚焦。",
+      "text_analysis": "语言结构较松散，未回答出如何设计上下文窗口规则。",
+      "question_analysis": "面试者未能回答出在实习中如何设计上下文窗口规则，对简历项目内容掌握不足。"
+    }
+  ],
+  "multimodal_signal_summary": {
+    "audio": "语音方面，存在较多停顿和语气词，情绪不稳定，音高波动较大，部分回答语速不当，整体表达不够流畅。",
+    "video": "面部表情大多正向，但后期聚焦度不足。",
+    "text": "语言结构简单，内容缺乏深度和逻辑性，对专业问题回答较差。"
+  },
+  "recommendations": [
+    {
+      "dimension": "专业知识水平",
+      "issue": "对专业问题回答较差，缺乏对动态规划、Python算法、分布式系统架构等知识点的掌握。",
+      "suggestion": "系统学习专业知识，通过在线课程、专业书籍等深入学习相关算法和架构知识，多做练习题巩固。"
+    },
+    {
+      "dimension": "语言表达能力",
+      "issue": "表达不够流畅，存在较多停顿和语气词。",
+      "suggestion": "进行口语表达训练，如朗读文章、模拟面试等，减少语气词的使用，提高表达的流畅性。"
+    },
+    {
+      "dimension": "逻辑思维能力",
+      "issue": "回答内容缺乏逻辑和条理。",
+      "suggestion": "学习逻辑推理和结构化表达方法，在回答问题前先理清思路，列出要点。"
+    },
+    {
+      "dimension": "应变抗压能力",
+      "issue": "面对问题情绪不稳定，无法有效应对。",
+      "suggestion": "进行模拟面试训练，提高应对压力的能力，保持冷静和自信。"
+    }
+  ],
+  "highlight_abilities": [
+    {
+      "ability": "视觉聚焦",
+      "evidence": "在部分面试过程中能保持良好的眼神交流。"
+    }
+  ],
+  "learning_path": [
+    {
+      "stage": "基础强化阶段",
+      "target_skills": [
+        "专业知识学习",
+        "口语表达训练"
+      ],
+      "improvements": [
+        "掌握专业核心知识点",
+        "提高表达流畅性"
+      ],
+      "recommended_practice": [
+        "学习专业课程，做练习题",
+        "进行口语朗读和模拟面试"
+      ],
+      "resources": [
+        {
+          "name": "Coursera算法课程",
+          "url": "https://www.coursera.org/"
+        },
+        {
+          "name": "哔哩哔哩口语表达训练视频",
+          "url": "https://www.bilibili.com/"
+        }
+      ]
+    },
+    {
+      "stage": "进阶提升阶段",
+      "target_skills": [
+        "逻辑思维训练",
+        "应变能力提升"
+      ],
+      "improvements": [
+        "增强回答的逻辑性",
+        "提高应对压力的能力"
+      ],
+      "recommended_practice": [
+        "做逻辑推理题，参加小组讨论",
+        "进行多次模拟面试"
+      ],
+      "resources": [
+        {
+          "name": "逻辑思维训练书籍《金字塔原理》",
+          "url": "https://book.douban.com/subject/10228516/"
+        },
+        {
+          "name": "面试技巧网站面试星球",
+          "url": "https://www.mianshixingqiu.com/"
+        }
+      ]
+    },
+    {
+      "stage": "综合实战阶段",
+      "target_skills": [
+        "综合能力应用"
+      ],
+      "improvements": [
+        "在实际面试中展现专业能力和良好的沟通能力"
+      ],
+      "recommended_practice": [
+        "参加真实面试",
+        "总结经验教训"
+      ],
+      "resources": [
+        {
+          "name": "脉脉职场社区",
+          "url": "https://maimai.cn/"
+        }
+      ]
+    }
+  ]
+}

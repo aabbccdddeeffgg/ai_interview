@@ -1,0 +1,38 @@
+# Ignore common build/output directories
+node_modules/
+dist/
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Ignore logs and local editor state
+*.log
+*.local
+.vscode/
+.idea/
+.DS_Store
+
+# Ignore Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore environment and secret files
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.crt
+
+# Ignore local secret config files
+/ai_interview_serve/api_key.py
+/ai_interview_serve/config.py
+
+# Ignore generated local database or uploads
+*.sqlite3
+*.db
+
+# Ignore OS files
+Thumbs.db
+desktop.ini

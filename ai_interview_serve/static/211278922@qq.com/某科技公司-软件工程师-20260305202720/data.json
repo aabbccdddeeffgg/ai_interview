@@ -1,0 +1,23 @@
+{
+  "email": "211278922@qq.com",
+  "job": {
+    "company": "某科技公司",
+    "description": "负责公司核心产品的开发与维护，参与需求分析、系统设计及代码实现。与团队协作，确保项目按时交付并符合质量标准。持续优化系统性能，提升用户体验。",
+    "education": "本科",
+    "experience": "3-5年",
+    "location": "北京",
+    "salary": "15-25K",
+    "title": "软件工程师",
+    "type": "技术",
+    "similarity": 90
+  },
+  "resumeMarkdown": "",
+  "interviewerConfig": {
+    "interviewerName": "沐沐（女）",
+    "interviewerValue": "110332017",
+    "vcnValue": "x4_yuexiaoni_assist",
+    "styleValue": "施压挑战型(Challenging & Critical)"
+  },
+  "interviewer_name": "沐沐（女）",
+  "interview_style": "施压挑战型(Challenging & Critical)"
+}

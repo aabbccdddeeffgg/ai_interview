@@ -1,0 +1,569 @@
+{
+  "status": {
+    "code": 200,
+    "message": "success"
+  },
+  "result": {
+    "name": "张三",
+    "gender": "男",
+    "age": "25",
+    "work_year": "2",
+    "surname": "张",
+    "grad_time": "2025.06",
+    "college": "上海大学",
+    "major": "人工智能",
+    "degree": "本科",
+    "college_type": "2",
+    "college_rank": "64",
+    "college_rank_qs": "489",
+    "work_year_inf": "0",
+    "work_position": "算法工程师",
+    "work_pos_type_p": "算法工程师",
+    "work_company": "字节跳动",
+    "work_job_nature": "实习",
+    "expect_job": "算法工程师",
+    "expect_salary": "25000元/月",
+    "expect_industry": "互联网",
+    "expect_salary_min": "25000",
+    "expect_salary_max": "25000",
+    "work_year_norm": "2",
+    "resume_type": "0",
+    "resume_name": "cv20260517_200850295_790.pdf",
+    "resume_parse_time": "2026-05-17 20:08:50",
+    "resume_integrity": "63",
+    "education_objs": [
+      {
+        "start_date": "2021.09",
+        "end_date": "2025.06",
+        "edu_college": "上海大学",
+        "edu_college_type": "2",
+        "edu_college_rank": "64",
+        "edu_college_rank_qs": "489",
+        "edu_major": "人工智能",
+        "edu_degree": "本科",
+        "edu_degree_norm": "本科",
+        "edu_gpa": "3.7(专业前8%)",
+        "edu_content": "核心课程:机器学习,深度学习,计算机视觉,自然语言处理,数据挖掘"
+      }
+    ],
+    "job_exp_objs": [
+      {
+        "start_date": "2023.10",
+        "end_date": "2023.11",
+        "job_cpy": "字节跳动",
+        "job_position": "算法工程师",
+        "job_pos_type_p": "算法工程师",
+        "job_nature": "实习",
+        "job_duration": "1个月",
+        "job_content": "工作职责及业绩:\n模型优化:使用Pytorch优化推荐模型,将准确率提升5%。\n代码开发:编写Python脚本处理数据,处理效率提高30%。\n系统维护:在Linux环境下部署算法服务,系统稳定性达99.9%。\n数据库管理:利用Mysql优化查询,查询速度加快20%。"
+      }
+    ],
+    "proj_exp_objs": [
+      {
+        "start_date": "2023.08",
+        "end_date": "2023.11",
+        "proj_name": "基于Pytorch的目标检测算法优化",
+        "proj_content": "研究描述:参与字节跳动算法团队,针对工业场景下的目标检测任务进行算法优化。",
+        "proj_resp": "个人职责:使用Pytorch框架实现模型训练,编写Python脚本处理数据,通过C++优化模型推理速度。\n研究成果:将模型推理速度提升30%,在Mysql数据库中验证了优化效果。"
+      }
+    ],
+    "social_exp_objs": [
+      {
+        "start_date": "2023.10",
+        "end_date": "2023.11",
+        "job_cpy": "上海大学人工智能学院",
+        "job_position": "人工智能项目组成员",
+        "job_content": "工作职责及业绩:\n模型优化:参与深度学习模型的参数调优,将模型准确率提升了15%。\n算法设计:负责设计并实现基于Pytorch的图像分类算法,处理速度比传统方法快30%。\n数据管理:协助搭建Mysql数据库,管理超过10万条训练数据,确保数据完整性。"
+      }
+    ],
+    "training_objs": [],
+    "expect_job_objs": [
+      {
+        "expect_job": "算法工程师",
+        "expect_salary": "25000元/月",
+        "expect_salary_min": "25000",
+        "expect_salary_max": "25000",
+        "expect_industry": "互联网"
+      }
+    ],
+    "lang_objs": [],
+    "cert_objs": [],
+    "all_cert_objs": [],
+    "skills_objs": [
+      {
+        "skills_name": "C++编程",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "算法",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Pytorch",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Python",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "C++",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Linux环境",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Linux操作",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Mysql数据库操作",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "人工智能",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "MySQL数据库",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "创新思维",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "模型训练"
+      },
+      {
+        "skills_name": "算法优化"
+      },
+      {
+        "skills_name": "Python脚本"
+      },
+      {
+        "skills_name": "目标检测"
+      },
+      {
+        "skills_name": "模型优化"
+      },
+      {
+        "skills_name": "优化模型"
+      },
+      {
+        "skills_name": "系统稳定性"
+      },
+      {
+        "skills_name": "处理数据"
+      }
+    ],
+    "cont_basic_info": "个·人·简·历\nPERSONAL\n张三\n年龄:25  经验:2\n手机:1*********8  邮箱:****@zcmima.cn\n性别:男",
+    "cont_expect_job": "意向岗位:算法工程师  薪资要求:25k  期望行业:互联网",
+    "cont_job_skill": "专业能力:具备扎实的Python、Pytorch、C++编程能力,熟悉Linux环境和Mysql数据库操作,掌握人工智能领域核心算法。\n核心优势:拥有字节跳动算法工程师实习经验,实战能力强,能快速适应团队需求,解决复杂技术问题。\n综合素质:本科毕业于上海大学人工智能专业,学习能力强,具备良好的沟通协作能力和创新思维。\n技能:Pytorch,Python,C++,Linux操作系统,MySQL数据库",
+    "cont_education": "2021.09-2025.06  上海大学  人工智能  本科\n学分绩点:3.7(专业前8%)\n核心课程:机器学习,深度学习,计算机视觉,自然语言处理,数据挖掘",
+    "cont_internship": "2023.10-2023.11  字节跳动  算法工程师\n工作职责及业绩:\n模型优化:使用Pytorch优化推荐模型,将准确率提升5%。\n代码开发:编写Python脚本处理数据,处理效率提高30%。\n系统维护:在Linux环境下部署算法服务,系统稳定性达99.9%。\n数据库管理:利用Mysql优化查询,查询速度加快20%。",
+    "cont_campus_exp": "2023.10-2023.11  上海大学人工智能学院  人工智能项目组成员\n工作职责及业绩:\n模型优化:参与深度学习模型的参数调优,将模型准确率提升了15%。\n算法设计:负责设计并实现基于Pytorch的图像分类算法,处理速度比传统方法快30%。\n数据管理:协助搭建Mysql数据库,管理超过10万条训练数据,确保数据完整性。",
+    "cont_research": "2023.08-2023.11  基于Pytorch的目标检测算法优化  算法实习生\n研究描述:参与字节跳动算法团队,针对工业场景下的目标检测任务进行算法优化。\n个人职责:使用Pytorch框架实现模型训练,编写Python脚本处理数据,通过C++优化模型推理速度。\n研究成果:将模型推理速度提升30%,在Mysql数据库中验证了优化效果。",
+    "cont_certificate": "Python编程认证,Pytorch开发者认证,C++程序设计认证,Linux系统管理认证,数据库管理认证(如MySQL OCP)",
+    "raw_text": "个·人·简·历\nPERSONAL\n张三\n年龄:25  经验:2\n手机:1*********8  邮箱:****@zcmima.cn\n性别:男\n求职意向\n意向岗位:算法工程师  薪资要求:25k  期望行业:互联网\n自我评价\n:具备扎实的Python、Pytorch、C++编程能力,熟悉Linux环境和Mysql数据库操作,掌握人工智能领域\n核心算法。\n核心优势:拥有字节跳动算法工程师实习经验,实战能力强,能快速适应团队需求,解决复杂技术问题。\n综合素质:本科毕业于上海大学人工智能专业,学习能力强,具备良好的沟通协作能力和创新思维。\n教育经历\n2021.09-2025.06  上海大学  人工智能  本科\n学分绩点:3.7(专业前8%)\n核心课程:机器学习,深度学习,计算机视觉,自然语言处理,数据挖掘\n实习经历\n2023.10-2023.11  字节跳动  算法工程师\n工作职责及业绩:\n模型优化:使用Pytorch优化推荐模型,将准确率提升5%。\n代码开发:编写Python脚本处理数据,处理效率提高30%。\n系统维护:在Linux环境下部署算法服务,系统稳定性达99.9%。\n数据库管理:利用Mysql优化查询,查询速度加快20%。\n校园实践\n2023.10-2023.11  上海大学人工智能学院  人工智能项目组成员\n工作职责及业绩:\n模型优化:参与深度学习模型的参数调优,将模型准确率提升了15%。\n算法设计:负责设计并实现基于Pytorch的图像分类算法,处理速度比传统方法快30%。\n数据管理:协助搭建Mysql数据库,管理超过10万条训练数据,确保数据完整性。\n研究经历\n2023.08-2023.11  基于Pytorch的目标检测算法优化  算法实习生\n研究描述:参与字节跳动算法团队,针对工业场景下的目标检测任务进行算法优化。\n个人职责:使用Pytorch框架实现模型训练,编写Python脚本处理数据,通过C++优化模型推理速度。\n研究成果:将模型推理速度提升30%,在Mysql数据库中验证了优化效果。\n技能证书\n:Python编程认证,Pytorch开发者认证,C++程序设计认证,Linux系统管理认证,数据库管理认证(如MySQL OCP)\n技能:Pytorch,Python,C++,Linux操作系统,MySQL数据库"
+  },
+  "tags": {
+    "industries": [],
+    "pos_types": [
+      {
+        "tag_name": "算法工程师",
+        "tag_weight": 3.335920684324327
+      },
+      {
+        "tag_name": "高级软件工程师",
+        "tag_weight": 0.6927486247044297
+      },
+      {
+        "tag_name": "软件工程师",
+        "tag_weight": 0.6508648593126728
+      },
+      {
+        "tag_name": "其他",
+        "tag_weight": 0.5145971970323152
+      },
+      {
+        "tag_name": "技术总监/经理",
+        "tag_weight": 0.099811439037323
+      }
+    ],
+    "pos_tags": [
+      {
+        "tag_name": "算法工程师",
+        "tag_weight": 2.2
+      },
+      {
+        "tag_name": "人脸识别算法工程师",
+        "tag_weight": 0.49905719518661495
+      },
+      {
+        "tag_name": "机器学习算法工程师",
+        "tag_weight": 0.49822501659393303
+      },
+      {
+        "tag_name": "高级图像算法工程师",
+        "tag_weight": 0.4964662063121795
+      },
+      {
+        "tag_name": "高级算法工程师",
+        "tag_weight": 0.4948420143127441
+      },
+      {
+        "tag_name": "反作弊算法工程师",
+        "tag_weight": 0.49349909663200375
+      },
+      {
+        "tag_name": "人工智能算法工程师",
+        "tag_weight": 0.4925969338417053
+      },
+      {
+        "tag_name": "高级图像处理算法工程师",
+        "tag_weight": 0.4905348193645477
+      },
+      {
+        "tag_name": "深度学习算法工程师",
+        "tag_weight": 0.49010653495788575
+      },
+      {
+        "tag_name": "图像识别",
+        "tag_weight": 0.4892394232749939
+      }
+    ],
+    "skills_tags": [
+      {
+        "tag_name": "算法",
+        "tag_weight": 2.1448871994018552
+      },
+      {
+        "tag_name": "c++",
+        "tag_weight": 0.6773698806762696
+      },
+      {
+        "tag_name": "python",
+        "tag_weight": 0.6345010280609131
+      },
+      {
+        "tag_name": "c++编程",
+        "tag_weight": 0.6250566482543946
+      },
+      {
+        "tag_name": "mysql",
+        "tag_weight": 0.5739669799804688
+      },
+      {
+        "tag_name": "人工智能",
+        "tag_weight": 0.4131508350372315
+      },
+      {
+        "tag_name": "数据库管理",
+        "tag_weight": 0.3427223920822144
+      },
+      {
+        "tag_name": "系统维护",
+        "tag_weight": 0.29970214366912845
+      },
+      {
+        "tag_name": "算法优化",
+        "tag_weight": 0.15767443418502808
+      },
+      {
+        "tag_name": "python脚本",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "linux环境",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "mysql数据库操作",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "沟通协作",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "linux操作",
+        "tag_weight": 0.08000000000000002
+      }
+    ]
+  },
+  "eval": {
+    "salary": 22600
+  },
+  "profiler_result": {
+    "basic": [
+      {
+        "tag": "男",
+        "type": "gender"
+      },
+      {
+        "tag": "25-30岁",
+        "type": "age"
+      },
+      {
+        "tag": "1-3年经验",
+        "type": "experience"
+      },
+      {
+        "tag": "期望20-30K",
+        "type": "expect_salary"
+      }
+    ],
+    "education": [
+      {
+        "tag": "本科学历",
+        "type": "degree"
+      },
+      {
+        "tag": "人工智能专业",
+        "type": "major"
+      },
+      {
+        "tag": "上海大学",
+        "type": "college"
+      },
+      {
+        "tag": "211院校",
+        "type": "college_level"
+      }
+    ],
+    "job_exp": [
+      {
+        "tag": "算法工程师",
+        "type": "position"
+      },
+      {
+        "tag": "互联网技术-人工智能-算法工程师",
+        "type": "position_type"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-计算机软件",
+        "type": "industry"
+      },
+      {
+        "tag": "专业服务/教育/培训-专业服务(咨询、人力资源、财会)",
+        "type": "industry"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-计算机服务(系统、数据服务、维修)",
+        "type": "industry"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-互联网/电子商务",
+        "type": "industry"
+      }
+    ],
+    "skills": {
+      "job_skills": [
+        {
+          "tag": "Python",
+          "type": "后端开发",
+          "weight": 81
+        },
+        {
+          "tag": "算法",
+          "type": "人工智能",
+          "weight": 81
+        },
+        {
+          "tag": "Python脚本",
+          "type": "后端开发",
+          "weight": 76
+        },
+        {
+          "tag": "Pytorch",
+          "type": "人工智能",
+          "weight": 75
+        },
+        {
+          "tag": "Linux环境",
+          "type": "运维/技术支持",
+          "weight": 73
+        },
+        {
+          "tag": "C++",
+          "type": "后端开发",
+          "weight": 73
+        },
+        {
+          "tag": "Linux操作",
+          "type": "运维/技术支持",
+          "weight": 71
+        },
+        {
+          "tag": "C++编程",
+          "type": "电子/电器/仪器仪表",
+          "weight": 71
+        },
+        {
+          "tag": "模型优化",
+          "type": "人工智能",
+          "weight": 59
+        },
+        {
+          "tag": "Mysql数据库操作",
+          "type": "后端开发",
+          "weight": 58
+        },
+        {
+          "tag": "系统稳定性",
+          "type": "电子/电器/仪器仪表",
+          "weight": 55
+        },
+        {
+          "tag": "Mysql优化",
+          "type": "后端开发",
+          "weight": 51
+        },
+        {
+          "tag": "处理数据",
+          "type": "数据",
+          "weight": 50
+        },
+        {
+          "tag": "人工智能",
+          "type": "人工智能",
+          "weight": 49
+        },
+        {
+          "tag": "数据库管理",
+          "type": "运维/技术支持",
+          "weight": 47
+        },
+        {
+          "tag": "系统维护",
+          "type": "运维/技术支持",
+          "weight": 24
+        }
+      ],
+      "soft_skills": [
+        {
+          "tag": "学习能力强"
+        },
+        {
+          "tag": "良好的沟通"
+        },
+        {
+          "tag": "协作能力"
+        }
+      ],
+      "hobbies": [],
+      "languages": [],
+      "certificates": [],
+      "awards": []
+    },
+    "stability": {
+      "average_job_time": 0,
+      "average_job_type_time": 0,
+      "average_industry_time": 0,
+      "long_job_time_num": 0,
+      "short_job_time_num": 0,
+      "job_stability": ""
+    },
+    "capacity": {
+      "education": 30,
+      "honor": 10,
+      "language": 10,
+      "management": 10,
+      "job_exp": 55,
+      "social_exp": 30
+    },
+    "predicted_pos_types": [
+      {
+        "c1": "互联网技术",
+        "c2": "人工智能",
+        "c3": "算法工程师",
+        "weight": 94
+      }
+    ],
+    "predicted_industries_c1": [
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "weight": 87
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "weight": 12
+      },
+      {
+        "c1": "房地产/建筑",
+        "weight": 0
+      },
+      {
+        "c1": "会计/金融/银行/保险",
+        "weight": 0
+      },
+      {
+        "c1": "政府/非营利组织/其他",
+        "weight": 0
+      },
+      {
+        "c1": "物流/运输",
+        "weight": 0
+      },
+      {
+        "c1": "服务业",
+        "weight": 0
+      },
+      {
+        "c1": "制药/医疗",
+        "weight": 0
+      },
+      {
+        "c1": "能源/环保/化工",
+        "weight": 0
+      },
+      {
+        "c1": "贸易/消费/制造/营运",
+        "weight": 0
+      },
+      {
+        "c1": "广告/媒体",
+        "weight": 0
+      }
+    ],
+    "predicted_industries_c2": [
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "计算机软件",
+        "weight": 43
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "c2": "专业服务(咨询、人力资源、财会)",
+        "weight": 8
+      },
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "计算机服务(系统、数据服务、维修)",
+        "weight": 7
+      },
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "互联网/电子商务",
+        "weight": 6
+      }
+    ],
+    "predicted_salary": "20-30K",
+    "highlights": [
+      {
+        "title": "技能丰富",
+        "content": "【较丰富】的【后端开发】经验：在Python、Python脚本、C++、Mysql数据库操作、Mysql优化等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "211院校",
+        "content": "【较不错】的教育背景：本科学历，毕业于【211院校】",
+        "type": "education"
+      }
+    ],
+    "risks": []
+  }
+}

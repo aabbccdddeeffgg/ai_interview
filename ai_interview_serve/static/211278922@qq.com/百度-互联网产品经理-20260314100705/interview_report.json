@@ -1,0 +1,223 @@
+{
+  "interview_id": 28,
+  "total_rounds": 9,
+  "score": "20",
+  "summary": "面试者在面试过程中整体表现不佳。语言表达不够流畅，存在较多停顿和语气词，且多次表示不知道问题答案，反映出专业知识水平和技能匹配度较低。不过，面试者在视觉行为上表现较好，面部表情正向，眼神交流专注。",
+  "mbti": "难以准确判断。面试者在语言表达上较为被动，多次回避问题，但仅根据现有信息难以确定其MBTI类型。不过从其面对问题时的反应，可能更倾向于内向型，但还需要更多信息来明确。",
+  "knowledge_analysis": [
+    {
+      "knowledge_name": "个人介绍",
+      "knowledge_num": 30
+    },
+    {
+      "knowledge_name": "产品需求拆解与优先级确定",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "用户画像构建",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "产品功能与流程规划",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "模型准确率与计算资源平衡",
+      "knowledge_num": 20
+    },
+    {
+      "knowledge_name": "技术效果与业务落地效率平衡",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "产品创新点",
+      "knowledge_num": 30
+    },
+    {
+      "knowledge_name": "资源协调保障上线",
+      "knowledge_num": 10
+    },
+    {
+      "knowledge_name": "职业规划与转型原因",
+      "knowledge_num": 10
+    }
+  ],
+  "scores": {
+    "专业知识水平": 20,
+    "技能匹配度": 20,
+    "语言表达能力": 30,
+    "逻辑思维能力": 20,
+    "创新能力": 20,
+    "应变抗压能力": 20
+  },
+  "round_analysis": [
+    {
+      "round": 1,
+      "audio_analysis": "语音情绪为surprise，平均音高较高。语速适中，但停顿次数较多，停顿时间占比较大，使用了较多语气词，整体表达不够流畅。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构简单，内容提及了学校专业和实习经历，但表述不完整，缺乏具体细节。",
+      "question_analysis": "面试者对自我介绍的知识点掌握一般，能够说出基本信息，但内容不够丰富。"
+    },
+    {
+      "round": 2,
+      "audio_analysis": "语音情绪为neutral，平均音高适中。语速较快，停顿时间占比非常大，表达极为不流畅。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构单一，直接表示不知道问题答案，未提供有效信息。",
+      "question_analysis": "面试者对产品需求拆解与优先级确定的知识点掌握较差。"
+    },
+    {
+      "round": 3,
+      "audio_analysis": "语音情绪为sad，平均音高较高。语速较快，停顿时间占比较大，表达不流畅。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构简单，同样表示不知道问题答案，没有实质内容。",
+      "question_analysis": "面试者对用户画像构建的知识点掌握不足。"
+    },
+    {
+      "round": 4,
+      "audio_analysis": "语音情绪为neutral，平均音高适中。语速较快，停顿时间占比大，表达不流畅。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构单一，重复表示不知道问题答案，未提供有效内容。",
+      "question_analysis": "面试者对产品功能与流程规划的知识点掌握较差。"
+    },
+    {
+      "round": 5,
+      "audio_analysis": "语音情绪为angry，平均音高适中。语速适中，但停顿次数较多，停顿时间占比较大，使用语气词较多，表达不够流畅。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构不完整，表达没有明确逻辑，未给出问题的有效回答。",
+      "question_analysis": "面试者对模型准确率与计算资源平衡的知识点掌握一般。"
+    },
+    {
+      "round": 6,
+      "audio_analysis": "语音情绪为surprise，平均音高较低。语速较快，停顿时间占比极大，表达极不流畅。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构简单，直接表示不知道问题答案，未提供有效信息。",
+      "question_analysis": "面试者对技术效果与业务落地效率平衡的知识点掌握较差。"
+    },
+    {
+      "round": 7,
+      "audio_analysis": "语音情绪为sad，平均音高较高。语速适中，停顿时间占比适中，表达相对流畅一些，但仍有语气词。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构较清晰，提到了方案的核心创新点，但表述不够完整。",
+      "question_analysis": "面试者对产品创新点的知识点有一定掌握。"
+    },
+    {
+      "round": 8,
+      "audio_analysis": "语音情绪为neutral，平均音高适中。语速较快，停顿时间占比较大，表达不流畅。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构单一，再次表示不知道问题答案，未提供有效内容。",
+      "question_analysis": "面试者对资源协调保障上线的知识点掌握较差。"
+    },
+    {
+      "round": 9,
+      "audio_analysis": "语音情绪为happy，平均音高适中。语速较快，停顿时间占比大，表达不流畅。",
+      "video_analysis": "面部表情正向，眼神交流专注。",
+      "text_analysis": "语言结构简单，还是表示不知道问题答案，未提供有效信息。",
+      "question_analysis": "面试者对职业规划与转型原因的知识点掌握较差。"
+    }
+  ],
+  "multimodal_signal_summary": {
+    "audio": "语音表现不佳，存在语速不稳定、停顿多、语气词多等问题，情绪波动较大。",
+    "video": "视觉信号较好，面部表情正向，眼神交流专注。",
+    "text": "文本内容质量低，多次表示不知道问题答案，缺乏有效信息，语言结构和逻辑不清晰。"
+  },
+  "recommendations": [
+    {
+      "dimension": "语言表达能力",
+      "issue": "语速不稳定，停顿多，使用语气词多，表达不流畅",
+      "suggestion": "进行口语表达训练，如朗读文章、演讲练习等，提高表达的流畅度，减少语气词的使用。同时，训练停顿的节奏，避免不必要的停顿。"
+    },
+    {
+      "dimension": "专业知识水平",
+      "issue": "对岗位相关知识点掌握不足，回答问题缺乏有效内容",
+      "suggestion": "系统学习互联网产品经理相关的专业知识，包括产品需求分析、用户画像构建、产品功能规划等。可以通过阅读专业书籍、参加培训课程等方式提升。"
+    },
+    {
+      "dimension": "逻辑思维能力",
+      "issue": "回答问题缺乏逻辑，内容结构不清晰",
+      "suggestion": "学习逻辑推理和结构化思维的方法，如使用思维导图、金字塔原理等，在回答问题前先梳理思路，使表达更有条理。"
+    }
+  ],
+  "highlight_abilities": [
+    {
+      "ability": "视觉专注度",
+      "evidence": "面试过程中始终保持良好的眼神交流，面部表情正向"
+    }
+  ],
+  "learning_path": [
+    {
+      "stage": "基础强化阶段",
+      "target_skills": [
+        "专业知识学习",
+        "语言表达基础训练"
+      ],
+      "improvements": [
+        "掌握互联网产品经理的基本概念和知识点",
+        "提高口语表达的流畅度和准确性"
+      ],
+      "recommended_practice": [
+        "阅读互联网产品经理相关的专业书籍",
+        "进行口语朗读练习"
+      ],
+      "resources": [
+        {
+          "name": "《人人都是产品经理》",
+          "url": "https://book.douban.com/subject/6860988/"
+        },
+        {
+          "name": "喜马拉雅朗读练习素材",
+          "url": "https://www.ximalaya.com/"
+        }
+      ]
+    },
+    {
+      "stage": "进阶提升阶段",
+      "target_skills": [
+        "逻辑思维训练",
+        "案例分析能力提升"
+      ],
+      "improvements": [
+        "学会用结构化思维分析问题",
+        "提高对实际案例的分析和解决能力"
+      ],
+      "recommended_practice": [
+        "做逻辑推理题",
+        "分析实际的产品案例"
+      ],
+      "resources": [
+        {
+          "name": "MBA智库",
+          "url": "https://wiki.mbalib.com/"
+        },
+        {
+          "name": "产品壹佰",
+          "url": "https://www.woshipm.com/"
+        }
+      ]
+    },
+    {
+      "stage": "综合实战阶段",
+      "target_skills": [
+        "模拟面试实战",
+        "应变能力提升"
+      ],
+      "improvements": [
+        "熟悉面试流程和常见问题",
+        "提高面对问题的应变能力和解决问题的能力"
+      ],
+      "recommended_practice": [
+        "进行模拟面试",
+        "参加产品相关的实战项目"
+      ],
+      "resources": [
+        {
+          "name": "牛客网面试题库",
+          "url": "https://www.nowcoder.com/"
+        },
+        {
+          "name": "GitHub开源项目",
+          "url": "https://github.com/"
+        }
+      ]
+    }
+  ]
+}

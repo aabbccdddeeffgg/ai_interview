@@ -1,0 +1,698 @@
+{
+  "status": {
+    "code": 200,
+    "message": "success"
+  },
+  "result": {
+    "name": "张三",
+    "email": "zhangsan@example.como",
+    "gender": "男",
+    "birthday": "1995.01.01",
+    "grad_time": "2018.06",
+    "college": "XX大学",
+    "major": "计算机科学与技术",
+    "degree": "本科",
+    "college_type": "0",
+    "surname": "张",
+    "age": "31",
+    "work_year": "0",
+    "work_year_inf": "0",
+    "work_position": "算法工程师实习生",
+    "work_pos_type_p": "算法工程师",
+    "work_company": "XX科技公司",
+    "work_job_nature": "实习",
+    "expect_job": "人工智能算法工程师",
+    "expect_industry": "人工智能、大数据、云计算",
+    "work_year_norm": "0",
+    "languages": "英语",
+    "english_level": "大学英语6级",
+    "resume_type": "0",
+    "resume_name": "cv20260318_122731233_523.pdf",
+    "resume_parse_time": "2026-03-18 12:27:31",
+    "resume_integrity": "64",
+    "education_objs": [
+      {
+        "start_date": "2014.09",
+        "end_date": "2018.06",
+        "edu_college": "XX大学",
+        "edu_college_type": "0",
+        "edu_major": "计算机科学与技术",
+        "edu_degree": "本科",
+        "edu_degree_norm": "本科",
+        "edu_content": "4. 主修课程:数据结构、操作系统、计算机网络、数据库原理、机器学习、深度学习\n等"
+      },
+      {
+        "start_date": "2011.09",
+        "end_date": "2014.06",
+        "edu_college": "XX中学",
+        "edu_college_type": "5",
+        "edu_degree": "高中",
+        "edu_degree_norm": "高中"
+      }
+    ],
+    "job_exp_objs": [
+      {
+        "start_date": "2017.07",
+        "end_date": "2017.09",
+        "job_cpy": "XX科技公司",
+        "job_position": "算法工程师实习生",
+        "job_pos_type_p": "算法工程师",
+        "job_nature": "实习",
+        "job_duration": "2个月",
+        "job_content": "3. 工作内容:\no 负责图像识别算法的研究与实现\no 参与项目需求分析与方案设计\no 调试优化算法,提高识别准确率"
+      },
+      {
+        "start_date": "2016.09",
+        "end_date": "2017.06",
+        "job_cpy": "XX大学计算机实验室",
+        "job_pos_type_p": "科研人员",
+        "job_nature": "实习",
+        "job_duration": "9个月",
+        "job_content": "5. 岗位:实验室成员\n6. 工作内容:\no 参与实验室的深度学习项目\no 负责数据预处理、模型训练与优化\no 撰写项目报告,总结项目成果"
+      }
+    ],
+    "proj_exp_objs": [
+      {
+        "proj_name": "基于深度学习的图像识别系统",
+        "proj_content": "2. 项目简介:利用卷积神经网络(CNN)实现图像分类与识别\n3. 负责内容:模型设计与优化、数据预处理、测试与评估"
+      },
+      {
+        "proj_name": "基于TensorFlow的文本分类系统",
+        "proj_content": "5. 项目简介:利用循环神经网络(RNN)实现文本分类\n6. 负责内容:模型设计、数据预处理、测试与评估"
+      },
+      {
+        "proj_name": "基于Kubernetes的云计算平台",
+        "proj_content": "8. 项目简介:搭建一个可扩展的云计算平台,提供虚拟机、容器等服务\n9. 负责内容:平台架构设计、容器编排、监控与运维"
+      }
+    ],
+    "social_exp_objs": [],
+    "training_objs": [],
+    "expect_job_objs": [
+      {
+        "expect_job": "人工智能算法工程师",
+        "expect_industry": "人工智能、大数据、云计算"
+      }
+    ],
+    "lang_objs": [
+      {
+        "language_name": "英语"
+      }
+    ],
+    "cert_objs": [
+      {
+        "langcert_lang": "英语",
+        "langcert_name": "大学英语6级"
+      }
+    ],
+    "all_cert_objs": [
+      {
+        "cert_name": "全国计算机等级考试二级证书",
+        "cert_type": "certificate"
+      },
+      {
+        "cert_name": "大学英语6级",
+        "cert_type": "certificate"
+      }
+    ],
+    "skills_objs": [
+      {
+        "skills_name": "深度学习框架",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "PyTorch",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "TensorFlow",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Python",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "数据结构",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "C++",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "计算机基础知识",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "深度学习"
+      },
+      {
+        "skills_name": "算法"
+      },
+      {
+        "skills_name": "模型训练"
+      },
+      {
+        "skills_name": "神经网络"
+      },
+      {
+        "skills_name": "图像分类"
+      },
+      {
+        "skills_name": "数据预处理"
+      },
+      {
+        "skills_name": "图像识别"
+      },
+      {
+        "skills_name": "RNN"
+      },
+      {
+        "skills_name": "CNN"
+      },
+      {
+        "skills_name": "人工智能"
+      },
+      {
+        "skills_name": "模型设计"
+      },
+      {
+        "skills_name": "虚拟机"
+      },
+      {
+        "skills_name": "Kubernetes"
+      },
+      {
+        "skills_name": "云计算平台"
+      },
+      {
+        "skills_name": "容器"
+      },
+      {
+        "skills_name": "平台架构"
+      },
+      {
+        "skills_name": "调试优化"
+      }
+    ],
+    "cont_basic_info": "在人工智能技术飞速发展的今天,越来越多的人选择投身这一热门领域。一份优秀的简历,\n不仅能让你在求职过程中脱颖而出,还能为你的职业生涯打下坚实的基础。本文将为您提供\n一份人工智能方向求职简历的范文,帮助您在求职路上顺利前行。\n一、基本信息\no 姓名:张三\no 性别:男\no 出生日期:1995年1月1日\no 手机:138-xxxx-xxxx\no 邮箱:zhangsan@example.como 毕业院校:XX大学\no 专业:计算机科学与技术\no 学历:本科\no 毕业时间:2018年6月",
+    "cont_expect_job": "o 岗位:人工智能算法工程师\no 行业:人工智能、大数据、云计算",
+    "cont_education": "1. XX大学(2014年9月 - 2018年6月)\n2. 专业:计算机科学与技术\n3. 学历:本科\n4. 主修课程:数据结构、操作系统、计算机网络、数据库原理、机器学习、深度学习\n等\n5. XX中学(2011年9月 - 2014年6月)\n6. 学历:高中",
+    "cont_internship": "1. XX科技公司(2017年7月 - 2017年9月)\n2. 岗位:算法工程师实习生\n3. 工作内容:\no 负责图像识别算法的研究与实现\no 参与项目需求分析与方案设计\no 调试优化算法,提高识别准确率\n4. XX大学计算机实验室(2016年9月 - 2017年6月)\n5. 岗位:实验室成员\n6. 工作内容:\no 参与实验室的深度学习项目\no 负责数据预处理、模型训练与优化\no 撰写项目报告,总结项目成果",
+    "cont_proj_exp": "1. 基于深度学习的图像识别系统\n2. 项目简介:利用卷积神经网络(CNN)实现图像分类与识别\n3. 负责内容:模型设计与优化、数据预处理、测试与评估\n4. 基于TensorFlow的文本分类系统\n5. 项目简介:利用循环神经网络(RNN)实现文本分类\n6. 负责内容:模型设计、数据预处理、测试与评估\n7. 基于Kubernetes的云计算平台\n8. 项目简介:搭建一个可扩展的云计算平台,提供虚拟机、容器等服务\n9. 负责内容:平台架构设计、容器编排、监控与运维",
+    "cont_job_skill": "1. 具备扎实的计算机基础知识,熟悉数据结构、操作系统、计算机网络等基本概念\n2. 熟悉Python、C++等编程语言,具备良好的编程习惯\n3. 熟悉TensorFlow、PyTorch等深度学习框架\n4. 具备良好的英语读写能力,通过CET-6\n5. 获得全国计算机等级考试二级证书",
+    "cont_my_desc": "1. 具有良好的团队协作能力和沟通能力,能够快速融入团队\n2. 对人工智能领域充满热情,具备较强的学习能力和研究精神\n3. 注重细节,具备较强的责任心和执行力\n4. 乐观积极,勇于面对挑战,具备较强的抗压能力",
+    "cont_extra_info": "1. 论文发表:在《XX学报》发表一篇关于深度学习算法的研究论文\n2. 专利申请:申请一项关于图像识别技术的专利\n3. 社团活动:担任校计算机协会副会长,组织举办多次技术交流活动",
+    "raw_text": "在人工智能技术飞速发展的今天,越来越多的人选择投身这一热门领域。一份优秀的简历,\n不仅能让你在求职过程中脱颖而出,还能为你的职业生涯打下坚实的基础。本文将为您提供\n一份人工智能方向求职简历的范文,帮助您在求职路上顺利前行。\n一、基本信息\no 姓名:张三\no 性别:男\no 出生日期:1995年1月1日\no 手机:138-xxxx-xxxx\no 邮箱:zhangsan@example.como 毕业院校:XX大学\no 专业:计算机科学与技术\no 学历:本科\no 毕业时间:2018年6月\n二、求职意向\no 岗位:人工智能算法工程师\no 行业:人工智能、大数据、云计算\n三、教育背景\n1. XX大学(2014年9月 - 2018年6月)\n2. 专业:计算机科学与技术\n3. 学历:本科\n4. 主修课程:数据结构、操作系统、计算机网络、数据库原理、机器学习、深度学习\n等\n5. XX中学(2011年9月 - 2014年6月)\n6. 学历:高中\n四、实习经历\n1. XX科技公司(2017年7月 - 2017年9月)\n2. 岗位:算法工程师实习生\n3. 工作内容:\no 负责图像识别算法的研究与实现\no 参与项目需求分析与方案设计\no 调试优化算法,提高识别准确率\n4. XX大学计算机实验室(2016年9月 - 2017年6月)\n5. 岗位:实验室成员\n6. 工作内容:\no 参与实验室的深度学习项目\no 负责数据预处理、模型训练与优化\no 撰写项目报告,总结项目成果\n五、项目经验\n1. 基于深度学习的图像识别系统\n2. 项目简介:利用卷积神经网络(CNN)实现图像分类与识别\n3. 负责内容:模型设计与优化、数据预处理、测试与评估\n4. 基于TensorFlow的文本分类系统\n5. 项目简介:利用循环神经网络(RNN)实现文本分类\n6. 负责内容:模型设计、数据预处理、测试与评估\n7. 基于Kubernetes的云计算平台\n8. 项目简介:搭建一个可扩展的云计算平台,提供虚拟机、容器等服务\n9. 负责内容:平台架构设计、容器编排、监控与运维\n六、技能证书\n1. 具备扎实的计算机基础知识,熟悉数据结构、操作系统、计算机网络等基本概念\n2. 熟悉Python、C++等编程语言,具备良好的编程习惯\n3. 熟悉TensorFlow、PyTorch等深度学习框架\n4. 具备良好的英语读写能力,通过CET-6\n5. 获得全国计算机等级考试二级证书\n七、自我评价\n1. 具有良好的团队协作能力和沟通能力,能够快速融入团队\n2. 对人工智能领域充满热情,具备较强的学习能力和研究精神\n3. 注重细节,具备较强的责任心和执行力\n4. 乐观积极,勇于面对挑战,具备较强的抗压能力\n八、附加信息\n1. 论文发表:在《XX学报》发表一篇关于深度学习算法的研究论文\n2. 专利申请:申请一项关于图像识别技术的专利\n3. 社团活动:担任校计算机协会副会长,组织举办多次技术交流活动"
+  },
+  "tags": {
+    "industries": [],
+    "pos_types": [
+      {
+        "tag_name": "算法工程师",
+        "tag_weight": 2.912932702840629
+      },
+      {
+        "tag_name": "软件工程师",
+        "tag_weight": 1.664126039888966
+      },
+      {
+        "tag_name": "高级软件工程师",
+        "tag_weight": 0.6273396745380979
+      },
+      {
+        "tag_name": "语音/视频开发工程师",
+        "tag_weight": 0.6096754099835049
+      },
+      {
+        "tag_name": "数据库工程师/管理员",
+        "tag_weight": 0.29525203250482407
+      }
+    ],
+    "pos_tags": [
+      {
+        "tag_name": "人工智能算法工程师",
+        "tag_weight": 1.4239076972007751
+      },
+      {
+        "tag_name": "算法工程师",
+        "tag_weight": 1.0
+      },
+      {
+        "tag_name": "智能算法工程师",
+        "tag_weight": 0.5545759212970733
+      },
+      {
+        "tag_name": "人脸识别算法工程师",
+        "tag_weight": 0.5514309310913086
+      },
+      {
+        "tag_name": "深度学习算法工程师",
+        "tag_weight": 0.5469524145126343
+      },
+      {
+        "tag_name": "语音识别算法工程师",
+        "tag_weight": 0.5435826086997986
+      },
+      {
+        "tag_name": "算法研发工程师",
+        "tag_weight": 0.5431420683860779
+      },
+      {
+        "tag_name": "视频算法工程师",
+        "tag_weight": 0.5401511585712433
+      },
+      {
+        "tag_name": "计算机视觉工程师",
+        "tag_weight": 0.5395181035995483
+      },
+      {
+        "tag_name": "音视频算法工程师",
+        "tag_weight": 0.5378397345542907
+      }
+    ],
+    "skills_tags": [
+      {
+        "tag_name": "深度学习",
+        "tag_weight": 0.7024805736541748
+      },
+      {
+        "tag_name": "python",
+        "tag_weight": 0.6793117046356202
+      },
+      {
+        "tag_name": "c++",
+        "tag_weight": 0.6660664558410645
+      },
+      {
+        "tag_name": "人工智能算法",
+        "tag_weight": 0.6
+      },
+      {
+        "tag_name": "测试",
+        "tag_weight": 0.4900155639648438
+      },
+      {
+        "tag_name": "模型设计",
+        "tag_weight": 0.482176992893219
+      },
+      {
+        "tag_name": "设计",
+        "tag_weight": 0.36640029549598696
+      },
+      {
+        "tag_name": "算法",
+        "tag_weight": 0.35492486000061035
+      },
+      {
+        "tag_name": "图像识别",
+        "tag_weight": 0.3208262825012207
+      },
+      {
+        "tag_name": "图像",
+        "tag_weight": 0.28113411903381347
+      },
+      {
+        "tag_name": "平台架构",
+        "tag_weight": 0.0821943199634552
+      },
+      {
+        "tag_name": "项目需求分析",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "通过cet-6",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "云计算",
+        "tag_weight": 0.07991742253303528
+      },
+      {
+        "tag_name": "容器",
+        "tag_weight": 0.06196705460548401
+      }
+    ]
+  },
+  "eval": {
+    "salary": 19400
+  },
+  "profiler_result": {
+    "basic": [
+      {
+        "tag": "男",
+        "type": "gender"
+      },
+      {
+        "tag": "30-35岁",
+        "type": "age"
+      },
+      {
+        "tag": "无工作经验",
+        "type": "experience"
+      }
+    ],
+    "education": [
+      {
+        "tag": "本科学历",
+        "type": "degree"
+      },
+      {
+        "tag": "计算机科学与技术专业",
+        "type": "major"
+      },
+      {
+        "tag": "XX大学",
+        "type": "college"
+      },
+      {
+        "tag": "XX中学",
+        "type": "college"
+      }
+    ],
+    "job_exp": [
+      {
+        "tag": "算法工程师实习生",
+        "type": "position"
+      },
+      {
+        "tag": "互联网技术-人工智能-算法工程师",
+        "type": "position_type"
+      },
+      {
+        "tag": "科研/教育/培训-科研-科研人员",
+        "type": "position_type"
+      },
+      {
+        "tag": "医药/医疗-生物制药-医药技术研发人员",
+        "type": "position_type"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-计算机软件",
+        "type": "industry"
+      },
+      {
+        "tag": "专业服务/教育/培训-教育/培训/院校",
+        "type": "industry"
+      },
+      {
+        "tag": "计算机/互联网/通信/电子-电子技术/半导体/集成电路",
+        "type": "industry"
+      },
+      {
+        "tag": "专业服务/教育/培训-学术/科研",
+        "type": "industry"
+      }
+    ],
+    "skills": {
+      "job_skills": [
+        {
+          "tag": "深度学习",
+          "type": "人工智能",
+          "weight": 84
+        },
+        {
+          "tag": "深度学习框架",
+          "type": "人工智能",
+          "weight": 83
+        },
+        {
+          "tag": "算法",
+          "type": "人工智能",
+          "weight": 83
+        },
+        {
+          "tag": "模型训练",
+          "type": "人工智能",
+          "weight": 82
+        },
+        {
+          "tag": "神经网络",
+          "type": "人工智能",
+          "weight": 79
+        },
+        {
+          "tag": "PyTorch",
+          "type": "人工智能",
+          "weight": 77
+        },
+        {
+          "tag": "图像分类",
+          "type": "人工智能",
+          "weight": 77
+        },
+        {
+          "tag": "TensorFlow",
+          "type": "人工智能",
+          "weight": 76
+        },
+        {
+          "tag": "数据预处理",
+          "type": "人工智能",
+          "weight": 76
+        },
+        {
+          "tag": "图像识别",
+          "type": "人工智能",
+          "weight": 73
+        },
+        {
+          "tag": "RNN",
+          "type": "人工智能",
+          "weight": 73
+        },
+        {
+          "tag": "Python",
+          "type": "后端开发",
+          "weight": 70
+        },
+        {
+          "tag": "CNN",
+          "type": "人工智能",
+          "weight": 69
+        },
+        {
+          "tag": "数据结构",
+          "type": "后端开发",
+          "weight": 64
+        },
+        {
+          "tag": "C++",
+          "type": "后端开发",
+          "weight": 63
+        },
+        {
+          "tag": "人工智能",
+          "type": "人工智能",
+          "weight": 57
+        },
+        {
+          "tag": "模型设计",
+          "type": "后端开发",
+          "weight": 57
+        },
+        {
+          "tag": "虚拟机",
+          "type": "运维/技术支持",
+          "weight": 57
+        },
+        {
+          "tag": "Kubernetes",
+          "type": "运维/技术支持",
+          "weight": 55
+        },
+        {
+          "tag": "云计算平台",
+          "type": "运维/技术支持",
+          "weight": 53
+        },
+        {
+          "tag": "容器",
+          "type": "后端开发",
+          "weight": 44
+        },
+        {
+          "tag": "平台架构",
+          "type": "后端开发",
+          "weight": 44
+        },
+        {
+          "tag": "调试优化",
+          "type": "工程/机械",
+          "weight": 43
+        },
+        {
+          "tag": "运维",
+          "type": "运维/技术支持",
+          "weight": 36
+        }
+      ],
+      "soft_skills": [
+        {
+          "tag": "团队协作能力"
+        },
+        {
+          "tag": "沟通能力"
+        },
+        {
+          "tag": "学习能力"
+        },
+        {
+          "tag": "责任心"
+        },
+        {
+          "tag": "执行力"
+        },
+        {
+          "tag": "乐观"
+        },
+        {
+          "tag": "抗压能力"
+        }
+      ],
+      "hobbies": [],
+      "languages": [
+        {
+          "tag": "英语"
+        }
+      ],
+      "certificates": [
+        {
+          "tag": "全国计算机等级考试二级证书"
+        },
+        {
+          "tag": "大学英语6级"
+        }
+      ],
+      "awards": []
+    },
+    "stability": {
+      "average_job_time": 0,
+      "average_job_type_time": 0,
+      "average_industry_time": 0,
+      "long_job_time_num": 0,
+      "short_job_time_num": 0,
+      "job_stability": ""
+    },
+    "capacity": {
+      "education": 10,
+      "honor": 10,
+      "language": 50,
+      "management": 10,
+      "job_exp": 48,
+      "social_exp": 10
+    },
+    "predicted_pos_types": [
+      {
+        "c1": "互联网技术",
+        "c2": "人工智能",
+        "c3": "算法工程师",
+        "weight": 52
+      },
+      {
+        "c1": "科研/教育/培训",
+        "c2": "科研",
+        "c3": "科研人员",
+        "weight": 18
+      },
+      {
+        "c1": "医药/医疗",
+        "c2": "生物制药",
+        "c3": "医药技术研发人员",
+        "weight": 10
+      }
+    ],
+    "predicted_industries_c1": [
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "weight": 61
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "weight": 38
+      },
+      {
+        "c1": "制药/医疗",
+        "weight": 0
+      },
+      {
+        "c1": "房地产/建筑",
+        "weight": 0
+      },
+      {
+        "c1": "政府/非营利组织/其他",
+        "weight": 0
+      },
+      {
+        "c1": "广告/媒体",
+        "weight": 0
+      },
+      {
+        "c1": "贸易/消费/制造/营运",
+        "weight": 0
+      },
+      {
+        "c1": "服务业",
+        "weight": 0
+      },
+      {
+        "c1": "物流/运输",
+        "weight": 0
+      },
+      {
+        "c1": "会计/金融/银行/保险",
+        "weight": 0
+      },
+      {
+        "c1": "能源/环保/化工",
+        "weight": 0
+      }
+    ],
+    "predicted_industries_c2": [
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "计算机软件",
+        "weight": 33
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "c2": "教育/培训/院校",
+        "weight": 20
+      },
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "c2": "电子技术/半导体/集成电路",
+        "weight": 11
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "c2": "学术/科研",
+        "weight": 8
+      }
+    ],
+    "predicted_salary": "10-20K",
+    "highlights": [
+      {
+        "title": "实习经验丰富",
+        "content": "【较丰富】的实习经验：毕业前有过【2段】实习或者工作经历",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【很丰富】的【人工智能】经验：在深度学习、深度学习框架、算法、模型训练、神经网络、PyTorch、图像分类、TensorFlow、数据预处理、图像识别、RNN、CNN、人工智能等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【较丰富】的【后端开发】经验：在Python、数据结构、C++、模型设计、容器、平台架构等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "",
+        "content": "拥有【较丰富】的项目经验",
+        "type": "project"
+      }
+    ],
+    "risks": []
+  }
+}

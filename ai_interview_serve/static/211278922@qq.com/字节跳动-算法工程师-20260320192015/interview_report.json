@@ -1,0 +1,167 @@
+{
+  "interview_id": 33,
+  "total_rounds": 3,
+  "score": "35",
+  "summary": "面试者在面试过程中，视觉表现有一定亮点，眼神交流和面部表情较好，但在专业知识、语言表达、逻辑思维等方面存在明显不足，尤其是专业知识掌握不够扎实，语言表达不够流畅，逻辑不够清晰。",
+  "mbti": "可能是 ISTP。依据是面试者在回答问题时较为直接简洁，面对不会的问题也能直接表明，情绪相对稳定，没有过多的情绪起伏，符合 ISTP 冷静、务实的特点。",
+  "knowledge_analysis": [
+    {
+      "knowledge_name": "个人介绍",
+      "knowledge_num": 30
+    },
+    {
+      "knowledge_name": "动态规划",
+      "knowledge_num": 60
+    },
+    {
+      "knowledge_name": "Python 回文串判断",
+      "knowledge_num": 0
+    }
+  ],
+  "scores": {
+    "专业知识水平": 20,
+    "技能匹配度": 20,
+    "语言表达能力": 30,
+    "逻辑思维能力": 30,
+    "创新能力": 10,
+    "应变抗压能力": 40
+  },
+  "round_analysis": [
+    {
+      "round": 1,
+      "audio_analysis": "面试者语音情绪为悲伤，平均音高较高，停顿时间占比达 0.59，停顿次数为 2 次，语速 189.39 词/分钟，整体语音表现不够自信和流畅。",
+      "video_analysis": "面部表情正向，眼神交流良好，视觉表现较好。",
+      "text_analysis": "语言结构简单，仅介绍了学校和专业，内容过于简略，缺乏必要的信息。",
+      "question_analysis": "面试者对自我介绍的知识点掌握不足，没有全面展示自己的优势和特点。"
+    },
+    {
+      "round": 2,
+      "audio_analysis": "语音情绪为中性，平均音高较高，停顿时间占比 0.32，停顿次数 1 次，语速 126.49 词/分钟，表达有一定停顿，使用语气词较多。",
+      "video_analysis": "面部表情正向，眼神交流良好，视觉表现较好。",
+      "text_analysis": "语言结构较简单，能说出动态规划的核心思想和适用问题，但表述不够完整和准确。",
+      "question_analysis": "面试者对动态规划的知识点有一定掌握，但不够深入和全面。"
+    },
+    {
+      "round": 3,
+      "audio_analysis": "语音情绪为中性，平均音高较低，停顿时间占比 0.69，停顿次数为 0，语速 208.33 词/分钟，回答简短直接。",
+      "video_analysis": "面部表情正向，但眼神交流不专注。",
+      "text_analysis": "语言结构简单，直接表明不会，缺乏解决问题的思路和尝试。",
+      "question_analysis": "面试者对 Python 回文串判断的知识点未掌握。"
+    }
+  ],
+  "multimodal_signal_summary": {
+    "audio": "语音表现不稳定，存在停顿较多、使用语气词、语速波动等问题，情绪有悲伤和中性。",
+    "video": "面部表情正向，但在第三轮眼神交流不专注，整体视觉表现有好有坏。",
+    "text": "语言结构简单，内容不够丰富和准确，专业知识回答存在不足。"
+  },
+  "recommendations": [
+    {
+      "dimension": "专业知识水平",
+      "issue": "对专业知识点掌握不扎实，如 Python 回文串判断完全不会，动态规划回答不完整。",
+      "suggestion": "系统学习专业知识，多做练习题和项目，加深对知识点的理解和掌握。"
+    },
+    {
+      "dimension": "语言表达能力",
+      "issue": "表达不够流畅，停顿较多，使用语气词，语速不稳定。",
+      "suggestion": "进行口语表达训练，练习停顿换气策略，减少语气词的使用，控制语速。"
+    },
+    {
+      "dimension": "逻辑思维能力",
+      "issue": "内容结构简单，缺乏因果链条和层次展开。",
+      "suggestion": "学习逻辑推理和结构化表达的方法，在回答问题时先理清思路，再有条理地表达。"
+    },
+    {
+      "dimension": "创新能力",
+      "issue": "未展现独特观点和新颖表达。",
+      "suggestion": "多关注行业前沿动态，培养创新思维，尝试从不同角度思考问题。"
+    },
+    {
+      "dimension": "应变抗压能力",
+      "issue": "面对不会的问题直接放弃，缺乏解决问题的尝试。",
+      "suggestion": "学习应对压力的方法，遇到问题时尝试分析思路，积极寻求解决方案。"
+    }
+  ],
+  "highlight_abilities": [
+    {
+      "ability": "视觉表现较好",
+      "evidence": "在第一轮和第二轮面试中，面部表情正向，眼神交流良好。"
+    }
+  ],
+  "learning_path": [
+    {
+      "stage": "基础强化阶段",
+      "target_skills": [
+        "专业知识学习",
+        "语言表达训练"
+      ],
+      "improvements": [
+        "掌握专业核心知识点",
+        "提高表达流畅度"
+      ],
+      "recommended_practice": [
+        "做专业练习题",
+        "进行口语表达练习"
+      ],
+      "resources": [
+        {
+          "name": "LeetCode",
+          "url": "https://leetcode-cn.com/"
+        },
+        {
+          "name": "TED演讲",
+          "url": "https://www.ted.com/"
+        }
+      ]
+    },
+    {
+      "stage": "进阶提升阶段",
+      "target_skills": [
+        "逻辑思维培养",
+        "创新能力提升"
+      ],
+      "improvements": [
+        "提高逻辑推理能力",
+        "培养创新思维"
+      ],
+      "recommended_practice": [
+        "做逻辑推理题",
+        "参加创新比赛"
+      ],
+      "resources": [
+        {
+          "name": "Coursera逻辑课程",
+          "url": "https://www.coursera.org/"
+        },
+        {
+          "name": "知乎创新话题",
+          "url": "https://www.zhihu.com/"
+        }
+      ]
+    },
+    {
+      "stage": "综合实战阶段",
+      "target_skills": [
+        "面试技巧提升",
+        "应变抗压能力训练"
+      ],
+      "improvements": [
+        "熟悉面试流程和技巧",
+        "增强应对压力的能力"
+      ],
+      "recommended_practice": [
+        "进行模拟面试",
+        "参加压力测试"
+      ],
+      "resources": [
+        {
+          "name": "BOSS直聘面试经验分享",
+          "url": "https://www.zhipin.com/"
+        },
+        {
+          "name": "喜马拉雅压力管理课程",
+          "url": "https://www.ximalaya.com/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "status": {
+    "code": 200,
+    "message": "success"
+  },
+  "result": {
+    "work_status": "随时到岗",
+    "college": "幻主简历大学",
+    "major": "软件工程",
+    "college_type": "0",
+    "work_year": "0",
+    "work_year_inf": "0",
+    "work_position": "JAVA开发实习生",
+    "work_pos_type_p": "软件工程师",
+    "work_company": "幻主简历",
+    "work_job_nature": "实习",
+    "expect_job": "Java/安卓开发工程师",
+    "expect_jlocation": "广东广州",
+    "expect_salary": "面议",
+    "expect_jnature": "全职",
+    "expect_jlocation_norm": "中国-广东省-广州市",
+    "work_year_norm": "0",
+    "resume_type": "0",
+    "resume_name": "cv20260305_203053227_131.pdf",
+    "resume_parse_time": "2026-03-05 20:30:53",
+    "resume_integrity": "43",
+    "education_objs": [
+      {
+        "edu_college": "幻主简历大学",
+        "edu_college_type": "0",
+        "edu_major": "软件工程",
+        "edu_content": "学校描述:主修课程:java程序设计,数据库,数据结构与算法,jsp,j2ee,javaweb,android,\nweb前端 ,linux,C++,C#,android\n.net,计算机网络基础......"
+      }
+    ],
+    "job_exp_objs": [
+      {
+        "job_cpy": "幻主简历",
+        "job_position": "JAVA开发实习生",
+        "job_pos_type_p": "软件工程师",
+        "job_dept": "普惠金融开发组",
+        "job_nature": "实习"
+      }
+    ],
+    "proj_exp_objs": [
+      {
+        "proj_name": "幻主简历(1)项目案例",
+        "proj_position": "个人项目",
+        "proj_content": "技术支持:SpringMvc,mybatis , layui,tomcat7.0\n数据库:Mysql\n项目简介:共分为了四大模块和20几个小模块,考生管理,新生管理,新生缴费管理,系\n统维护管理;\n考生管理模块:分为考生信息维护管理、考生成绩录入管理、考生录取管理以及考生录取通\n知管理。\n新生管理模块:分为班级管理、班级分配、学号生成、宿舍管理、宿舍分配以及学生报道。\n新生缴费管理:分为银行卡信息管理、各专业费用管理、新生缴费情况管理。\n系统管理模块:分为用户权限管理、我的账户管理,信息发布管理。\n学生模块:可查看各专业招生情况及费用、查看我的分班信息、查看我的宿舍信息、查看我\n的银行卡、查看我的缴费情况等等。\n项目负责部分 : 全部"
+      },
+      {
+        "proj_name": "幻主简历",
+        "proj_position": "后端开发组员",
+        "proj_content": "技术支持:SpringMvc, mybatis,Vue ,tomcat10.0\n数据库:Oracle\n项目简介:\n1)登录注册功能: 当用户想登录到4S汽车首页的时候,用户首先要填写相应的用户信息,\n用户名和密码,在进入系统的主页界面之前,系统首先会进行身份的判断,判断的依据是根\n据管理员输入的用户名和密码进行验证登录的,如果用户名不存在的时和密码错误时,会提\n示用户登陆失败,并有注册功能,填写用户,姓名,密码等来注册用户,并且默认用户权限\n为普通用户权限,后台管理员可以查看并修改这些信息。\n2)汽车查询功能 根据车型的不同,价格区间的不同,汽车品牌的不同,可以分别对汽车进\n行不同的查询,筛选出不同的车型,以方便用户选取合适的车型。\n3)订单功能 当客户贷款办理完或者全额付款后,相当于汽车4S店卖成功了一辆车,这个\n时候管理系统的订单管理会自动生成一个订单,管理员也可以对订单进行删除操作。\n4)后台管理功能 当登录时,权限为管理员权限时,可以进入管理员后台管理页面,后台可\n以对车辆的属性进行增删改查,也可以对生成的订单和用户的权限进行修改,方便了车辆的\n跟新,和用户想对购买生成的订单进行修改时,方便后台订单的修改。管理员可以查看所有\n的订单及相应的信息,可以通过用户关键词进行模糊查询,以便后台修改。\n项目负责部分:后台管理员系统。"
+      },
+      {
+        "proj_name": "幻主简历(3)项目案例",
+        "proj_position": "组员",
+        "proj_content": "技术支持:SpringMvc,mybatis,layui,tomcat10.0\n数据库 :Mysql\n项目简介:平台使用区块链构建普惠金融体系:在保护数据安全与隐私的情况下,用区块链\n联盟链的方式,将政务链上的全量公民与法人数据对银行有序开放,连接银行、保险、证券\n等金融机构,通过共识的智能合约,合法并且有监督和授权地使用数据,借助政府的数据、\n窗口以及信息化的基础支撑,为市民和法人提供精准的金融服务如房产按揭贷款、信用贷款、\n智慧保险等金融相关服务。普惠金融平台将成为政务服务向社会化服务公开的一个可信通\n道,并逐步成为金融机构、服务机构之间互相认可的安全可靠的沟通渠道,大幅提升了金融\n的可获得性。\n项目负责部分 : 报表系统开发、短信功能开发。"
+      }
+    ],
+    "social_exp_objs": [],
+    "training_objs": [],
+    "expect_job_objs": [
+      {
+        "expect_job": "Java/安卓开发工程师",
+        "expect_salary": "面议",
+        "expect_jnature": "全职",
+        "expect_jlocation": "广东广州",
+        "expect_jlocation_norm": "中国-广东省-广州市"
+      }
+    ],
+    "lang_objs": [],
+    "cert_objs": [],
+    "all_cert_objs": [],
+    "skills_objs": [
+      {
+        "skills_name": "myBatis",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "SpringBoot",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "springmvc",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "spring",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "Tomcat服务器",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "软件开发",
+        "skills_level": "熟悉"
+      },
+      {
+        "skills_name": "版本控制工具SVN",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "git",
+        "skills_level": "熟练"
+      },
+      {
+        "skills_name": "layui",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "myEclipse",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "Eclipse",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "前端",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "bootstrap",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "JavaScript",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "JQery",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "WebStorm",
+        "skills_level": "掌握"
+      },
+      {
+        "skills_name": "docker",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "linux",
+        "skills_level": "了解"
+      },
+      {
+        "skills_name": "redis"
+      },
+      {
+        "skills_name": "Vue"
+      },
+      {
+        "skills_name": "后台管理"
+      },
+      {
+        "skills_name": "Mysql"
+      },
+      {
+        "skills_name": "JAVA开发"
+      },
+      {
+        "skills_name": "权限管理"
+      },
+      {
+        "skills_name": "功能开发"
+      },
+      {
+        "skills_name": "增删改查"
+      },
+      {
+        "skills_name": "系统开发"
+      },
+      {
+        "skills_name": "后端开发"
+      },
+      {
+        "skills_name": "账户管理"
+      },
+      {
+        "skills_name": "区块链"
+      },
+      {
+        "skills_name": "政务服务"
+      },
+      {
+        "skills_name": "订单管理"
+      },
+      {
+        "skills_name": "内存数据库"
+      },
+      {
+        "skills_name": "信息维护"
+      },
+      {
+        "skills_name": "政务"
+      },
+      {
+        "skills_name": "数据开发"
+      },
+      {
+        "skills_name": "数据安全"
+      },
+      {
+        "skills_name": "项目负责"
+      },
+      {
+        "skills_name": "班级管理"
+      },
+      {
+        "skills_name": "金融服务"
+      }
+    ],
+    "cont_expect_job": "求职类型:全职\n意向岗位:Java/安卓开发工程师\n意向城市:广东广州\n薪资要求:面议\n求职状态:随时到岗",
+    "cont_education": "时间:20xx.9-20xx.7 学校名称:幻主简历大学(1) 专业名称:软件工程\n学校描述:主修课程:java程序设计,数据库,数据结构与算法,jsp,j2ee,javaweb,android,\nweb前端 ,linux,C++,C#,android\n.net,计算机网络基础......",
+    "cont_proj_exp": "时间:20xx.9-20xx.10 项目名称:幻主简历(1)项目案例 项目角色:个人项目\n技术支持:SpringMvc,mybatis , layui,tomcat7.0\n数据库:Mysql\n项目简介:共分为了四大模块和20几个小模块,考生管理,新生管理,新生缴费管理,系\n统维护管理;\n考生管理模块:分为考生信息维护管理、考生成绩录入管理、考生录取管理以及考生录取通\n知管理。\n新生管理模块:分为班级管理、班级分配、学号生成、宿舍管理、宿舍分配以及学生报道。\n新生缴费管理:分为银行卡信息管理、各专业费用管理、新生缴费情况管理。\n系统管理模块:分为用户权限管理、我的账户管理,信息发布管理。\n学生模块:可查看各专业招生情况及费用、查看我的分班信息、查看我的宿舍信息、查看我\n的银行卡、查看我的缴费情况等等。\n项目负责部分 : 全部\n时间:20xx.4-20xx.5 项目名称:幻主简历(2)项目案例 项目角色:后端开发组员\n技术支持:SpringMvc, mybatis,Vue ,tomcat10.0\n数据库:Oracle\n项目简介:\n1)登录注册功能: 当用户想登录到4S汽车首页的时候,用户首先要填写相应的用户信息,\n用户名和密码,在进入系统的主页界面之前,系统首先会进行身份的判断,判断的依据是根\n据管理员输入的用户名和密码进行验证登录的,如果用户名不存在的时和密码错误时,会提\n示用户登陆失败,并有注册功能,填写用户,姓名,密码等来注册用户,并且默认用户权限\n为普通用户权限,后台管理员可以查看并修改这些信息。\n2)汽车查询功能 根据车型的不同,价格区间的不同,汽车品牌的不同,可以分别对汽车进\n行不同的查询,筛选出不同的车型,以方便用户选取合适的车型。\n3)订单功能 当客户贷款办理完或者全额付款后,相当于汽车4S店卖成功了一辆车,这个\n时候管理系统的订单管理会自动生成一个订单,管理员也可以对订单进行删除操作。\n4)后台管理功能 当登录时,权限为管理员权限时,可以进入管理员后台管理页面,后台可\n以对车辆的属性进行增删改查,也可以对生成的订单和用户的权限进行修改,方便了车辆的\n跟新,和用户想对购买生成的订单进行修改时,方便后台订单的修改。管理员可以查看所有\n的订单及相应的信息,可以通过用户关键词进行模糊查询,以便后台修改。\n项目负责部分:后台管理员系统。\n时间:20xx.11-20xx.5 项目名称:幻主简历(3)项目案例 项目角色:组员\n技术支持:SpringMvc,mybatis,layui,tomcat10.0\n数据库 :Mysql\n项目简介:平台使用区块链构建普惠金融体系:在保护数据安全与隐私的情况下,用区块链\n联盟链的方式,将政务链上的全量公民与法人数据对银行有序开放,连接银行、保险、证券\n等金融机构,通过共识的智能合约,合法并且有监督和授权地使用数据,借助政府的数据、\n窗口以及信息化的基础支撑,为市民和法人提供精准的金融服务如房产按揭贷款、信用贷款、\n智慧保险等金融相关服务。普惠金融平台将成为政务服务向社会化服务公开的一个可信通\n道,并逐步成为金融机构、服务机构之间互相认可的安全可靠的沟通渠道,大幅提升了金融\n的可获得性。\n项目负责部分 : 报表系统开发、短信功能开发。",
+    "cont_internship": "时间:20xx.11-20xx.6 公司名称:幻主简历实习经验案例(1) 职位名称:普惠金融开发组\nJAVA开发实习生",
+    "cont_my_desc": "热爱数据开发工作,对工作认真负责、有团体精神。比较细心、有耐心、适应能力强 ,善于沟通,可以吃苦耐劳。学习能力较强,勇于面对困难和挑战,有比较好的分析 问题与解决问题的能力。",
+    "cont_job_skill": "1.7个月的软件开发实习经验,业务熟悉快,开发效率高\n2.熟悉使用myBatis,spring,springmvc,SpringBoot等框架,部署Tomcat服务器。\n3.熟悉使用Oracle,Mysql等主流数据库,非关系型内存数据库redis,熟练掌握数据库理论知识和SQL语句\n4.前端方面主要掌握bootstrap, JavaScript, JQery, layui\n5.熟练使用版本控制工具SVN、git。\n6.熟练掌握linux常用语句,了解docker引擎\n7.掌握IDEA,myEclipse,Eclipse,WebStorm等工具使用。",
+    "raw_text": "求职意向\n求职类型:全职\n意向岗位:Java/安卓开发工程师\n意向城市:广东广州\n薪资要求:面议\n求职状态:随时到岗\n教育背景\n时间:20xx.9-20xx.7 学校名称:幻主简历大学(1) 专业名称:软件工程\n学校描述:主修课程:java程序设计,数据库,数据结构与算法,jsp,j2ee,javaweb,android,\nweb前端 ,linux,C++,C#,android\n.net,计算机网络基础......\n项目经验\n时间:20xx.9-20xx.10 项目名称:幻主简历(1)项目案例 项目角色:个人项目\n技术支持:SpringMvc,mybatis , layui,tomcat7.0\n数据库:Mysql\n项目简介:共分为了四大模块和20几个小模块,考生管理,新生管理,新生缴费管理,系\n统维护管理;\n考生管理模块:分为考生信息维护管理、考生成绩录入管理、考生录取管理以及考生录取通\n知管理。\n新生管理模块:分为班级管理、班级分配、学号生成、宿舍管理、宿舍分配以及学生报道。\n新生缴费管理:分为银行卡信息管理、各专业费用管理、新生缴费情况管理。\n系统管理模块:分为用户权限管理、我的账户管理,信息发布管理。\n学生模块:可查看各专业招生情况及费用、查看我的分班信息、查看我的宿舍信息、查看我\n的银行卡、查看我的缴费情况等等。\n项目负责部分 : 全部\n时间:20xx.4-20xx.5 项目名称:幻主简历(2)项目案例 项目角色:后端开发组员\n技术支持:SpringMvc, mybatis,Vue ,tomcat10.0\n数据库:Oracle\n项目简介:\n1)登录注册功能: 当用户想登录到4S汽车首页的时候,用户首先要填写相应的用户信息,\n用户名和密码,在进入系统的主页界面之前,系统首先会进行身份的判断,判断的依据是根\n据管理员输入的用户名和密码进行验证登录的,如果用户名不存在的时和密码错误时,会提\n示用户登陆失败,并有注册功能,填写用户,姓名,密码等来注册用户,并且默认用户权限\n为普通用户权限,后台管理员可以查看并修改这些信息。\n2)汽车查询功能 根据车型的不同,价格区间的不同,汽车品牌的不同,可以分别对汽车进\n行不同的查询,筛选出不同的车型,以方便用户选取合适的车型。\n3)订单功能 当客户贷款办理完或者全额付款后,相当于汽车4S店卖成功了一辆车,这个\n时候管理系统的订单管理会自动生成一个订单,管理员也可以对订单进行删除操作。\n4)后台管理功能 当登录时,权限为管理员权限时,可以进入管理员后台管理页面,后台可\n以对车辆的属性进行增删改查,也可以对生成的订单和用户的权限进行修改,方便了车辆的\n跟新,和用户想对购买生成的订单进行修改时,方便后台订单的修改。管理员可以查看所有\n的订单及相应的信息,可以通过用户关键词进行模糊查询,以便后台修改。\n项目负责部分:后台管理员系统。\n时间:20xx.11-20xx.5 项目名称:幻主简历(3)项目案例 项目角色:组员\n技术支持:SpringMvc,mybatis,layui,tomcat10.0\n数据库 :Mysql\n项目简介:平台使用区块链构建普惠金融体系:在保护数据安全与隐私的情况下,用区块链\n联盟链的方式,将政务链上的全量公民与法人数据对银行有序开放,连接银行、保险、证券\n等金融机构,通过共识的智能合约,合法并且有监督和授权地使用数据,借助政府的数据、\n窗口以及信息化的基础支撑,为市民和法人提供精准的金融服务如房产按揭贷款、信用贷款、\n智慧保险等金融相关服务。普惠金融平台将成为政务服务向社会化服务公开的一个可信通\n道,并逐步成为金融机构、服务机构之间互相认可的安全可靠的沟通渠道,大幅提升了金融\n的可获得性。\n项目负责部分 : 报表系统开发、短信功能开发。\n实习经验\n时间:20xx.11-20xx.6 公司名称:幻主简历实习经验案例(1) 职位名称:普惠金融开发组\nJAVA开发实习生\n自我评价\n热爱数据开发工作,对工作认真负责、有团体精神。比较细心、有耐心、适应能力强 ,善\n于沟通,可以吃苦耐劳。学习能力较强,勇于面对困难和挑战,有比较好的分析 问题与解\n决问题的能力。\n专业技能\n1.7个月的软件开发实习经验,业务熟悉快,开发效率高\n2.熟悉使用myBatis,spring,springmvc,SpringBoot等框架,部署Tomcat服务器。\n3.熟悉使用Oracle,Mysql等主流数据库,非关系型内存数据库redis,熟练掌握数据库理论知\n识和SQL语句\n4.前端方面主要掌握bootstrap, JavaScript, JQery, layui\n5.熟练使用版本控制工具SVN、git。\n6.熟练掌握linux常用语句,了解docker引擎\n7.掌握IDEA,myEclipse,Eclipse,WebStorm等工具使用。"
+  },
+  "tags": {
+    "industries": [],
+    "pos_types": [
+      {
+        "tag_name": "软件工程师",
+        "tag_weight": 2.982442418735432
+      },
+      {
+        "tag_name": "高级软件工程师",
+        "tag_weight": 1.267337725555579
+      },
+      {
+        "tag_name": "互联网软件开发工程师",
+        "tag_weight": 1.024081106673972
+      },
+      {
+        "tag_name": "多媒体/游戏开发工程师",
+        "tag_weight": 0.5212311625294349
+      },
+      {
+        "tag_name": "手机应用开发工程师",
+        "tag_weight": 0.2908562962538244
+      }
+    ],
+    "pos_tags": [
+      {
+        "tag_name": "java开发工程师",
+        "tag_weight": 2.2
+      },
+      {
+        "tag_name": "android开发工程师",
+        "tag_weight": 1.2
+      },
+      {
+        "tag_name": "java服务器开发",
+        "tag_weight": 0.5390708470344543
+      },
+      {
+        "tag_name": "中级java",
+        "tag_weight": 0.5268804180622101
+      },
+      {
+        "tag_name": "java游戏服务器开发",
+        "tag_weight": 0.5251790821552276
+      },
+      {
+        "tag_name": "中级开发工程师",
+        "tag_weight": 0.5250559902191162
+      },
+      {
+        "tag_name": "中级java开发工程师",
+        "tag_weight": 0.5220202338695525
+      },
+      {
+        "tag_name": "后端java工程师",
+        "tag_weight": 0.5199075293540953
+      },
+      {
+        "tag_name": "java服务器研发工程师",
+        "tag_weight": 0.5194799137115478
+      },
+      {
+        "tag_name": "java服务端工程师",
+        "tag_weight": 0.5173970675468444
+      }
+    ],
+    "skills_tags": [
+      {
+        "tag_name": "springmvc",
+        "tag_weight": 1.0304251289367676
+      },
+      {
+        "tag_name": "mybatis",
+        "tag_weight": 0.9790972387790681
+      },
+      {
+        "tag_name": "mysql",
+        "tag_weight": 0.9361958646774293
+      },
+      {
+        "tag_name": "java",
+        "tag_weight": 0.6
+      },
+      {
+        "tag_name": "安卓开发",
+        "tag_weight": 0.6
+      },
+      {
+        "tag_name": "eclipse",
+        "tag_weight": 0.5797785758972168
+      },
+      {
+        "tag_name": "javascript",
+        "tag_weight": 0.5760585308074951
+      },
+      {
+        "tag_name": "oracle",
+        "tag_weight": 0.5586834263801574
+      },
+      {
+        "tag_name": "bootstrap",
+        "tag_weight": 0.5577645301818848
+      },
+      {
+        "tag_name": "spring",
+        "tag_weight": 0.557571840286255
+      },
+      {
+        "tag_name": "redis",
+        "tag_weight": 0.5340184688568116
+      },
+      {
+        "tag_name": "myeclipse",
+        "tag_weight": 0.5110023498535157
+      },
+      {
+        "tag_name": "软件开发",
+        "tag_weight": 0.49886369705200195
+      },
+      {
+        "tag_name": "前端",
+        "tag_weight": 0.45648512840271
+      },
+      {
+        "tag_name": "docker",
+        "tag_weight": 0.44934935569763185
+      },
+      {
+        "tag_name": "系统管理",
+        "tag_weight": 0.2665556335449219
+      },
+      {
+        "tag_name": "宿舍管理",
+        "tag_weight": 0.2601655149459839
+      },
+      {
+        "tag_name": "费用管理",
+        "tag_weight": 0.23800482988357544
+      },
+      {
+        "tag_name": "账户管理",
+        "tag_weight": 0.21657269239425658
+      },
+      {
+        "tag_name": "生管",
+        "tag_weight": 0.21509372234344482
+      },
+      {
+        "tag_name": "后台",
+        "tag_weight": 0.1434835386276245
+      },
+      {
+        "tag_name": "后台管理",
+        "tag_weight": 0.1383929443359375
+      },
+      {
+        "tag_name": "订单管理",
+        "tag_weight": 0.09714198827743531
+      },
+      {
+        "tag_name": "springboot",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "tomcat服务器",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "内存数据库",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "jqery",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "版本控制工具svn",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "webstorm",
+        "tag_weight": 0.08000000000000002
+      },
+      {
+        "tag_name": "后台管理员",
+        "tag_weight": 0.07844444036483765
+      },
+      {
+        "tag_name": "系统开发",
+        "tag_weight": 0.07371408939361572
+      },
+      {
+        "tag_name": "数据安全",
+        "tag_weight": 0.0489543616771698
+      },
+      {
+        "tag_name": "普惠",
+        "tag_weight": 0.04883087277412415
+      },
+      {
+        "tag_name": "区块链",
+        "tag_weight": 0.04545634090900422
+      },
+      {
+        "tag_name": "金融平台",
+        "tag_weight": 0.03811624050140381
+      }
+    ]
+  },
+  "eval": {
+    "salary": 10600
+  },
+  "profiler_result": {
+    "basic": [
+      {
+        "tag": "无工作经验",
+        "type": "experience"
+      }
+    ],
+    "education": [
+      {
+        "tag": "软件工程专业",
+        "type": "major"
+      },
+      {
+        "tag": "幻主简历大学",
+        "type": "college"
+      }
+    ],
+    "job_exp": [
+      {
+        "tag": "JAVA开发实习生",
+        "type": "position"
+      },
+      {
+        "tag": "互联网技术-后端开发-Java开发工程师",
+        "type": "position_type"
+      },
+      {
+        "tag": "服务业-娱乐/休闲/体育",
+        "type": "industry"
+      },
+      {
+        "tag": "广告/媒体-文字媒体/出版",
+        "type": "industry"
+      }
+    ],
+    "skills": {
+      "job_skills": [
+        {
+          "tag": "myBatis",
+          "type": "后端开发",
+          "weight": 78
+        },
+        {
+          "tag": "SpringBoot",
+          "type": "后端开发",
+          "weight": 77
+        },
+        {
+          "tag": "springmvc",
+          "type": "后端开发",
+          "weight": 76
+        },
+        {
+          "tag": "redis",
+          "type": "后端开发",
+          "weight": 75
+        },
+        {
+          "tag": "Vue",
+          "type": "前端开发",
+          "weight": 74
+        },
+        {
+          "tag": "layui",
+          "type": "前端开发",
+          "weight": 73
+        },
+        {
+          "tag": "spring",
+          "type": "后端开发",
+          "weight": 71
+        },
+        {
+          "tag": "后台管理",
+          "type": "业务运营",
+          "weight": 71
+        },
+        {
+          "tag": "myEclipse",
+          "type": "后端开发",
+          "weight": 70
+        },
+        {
+          "tag": "Eclipse",
+          "type": "后端开发",
+          "weight": 70
+        },
+        {
+          "tag": "Mysql",
+          "type": "后端开发",
+          "weight": 70
+        },
+        {
+          "tag": "前端",
+          "type": "前端开发",
+          "weight": 69
+        },
+        {
+          "tag": "JAVA开发",
+          "type": "后端开发",
+          "weight": 69
+        },
+        {
+          "tag": "权限管理",
+          "type": "运维/技术支持",
+          "weight": 68
+        },
+        {
+          "tag": "bootstrap",
+          "type": "前端开发",
+          "weight": 68
+        },
+        {
+          "tag": "功能开发",
+          "type": "后端开发",
+          "weight": 67
+        },
+        {
+          "tag": "增删改查",
+          "type": "运维/技术支持",
+          "weight": 66
+        },
+        {
+          "tag": "系统开发",
+          "type": "后端开发",
+          "weight": 62
+        },
+        {
+          "tag": "Tomcat服务器",
+          "type": "运维/技术支持",
+          "weight": 60
+        },
+        {
+          "tag": "后端开发",
+          "type": "后端开发",
+          "weight": 59
+        },
+        {
+          "tag": "docker",
+          "type": "运维/技术支持",
+          "weight": 58
+        },
+        {
+          "tag": "JavaScript",
+          "type": "前端开发",
+          "weight": 55
+        },
+        {
+          "tag": "JQery",
+          "type": "其它",
+          "weight": 53
+        },
+        {
+          "tag": "账户管理",
+          "type": "财务",
+          "weight": 51
+        },
+        {
+          "tag": "区块链",
+          "type": "后端开发",
+          "weight": 49
+        },
+        {
+          "tag": "政务服务",
+          "type": "咨询/顾问",
+          "weight": 48
+        },
+        {
+          "tag": "订单管理",
+          "type": "贸易",
+          "weight": 48
+        },
+        {
+          "tag": "内存数据库",
+          "type": "其它",
+          "weight": 45
+        },
+        {
+          "tag": "信息维护",
+          "type": "人力资源",
+          "weight": 45
+        },
+        {
+          "tag": "软件开发",
+          "type": "后端开发",
+          "weight": 44
+        },
+        {
+          "tag": "政务",
+          "type": "咨询/顾问",
+          "weight": 44
+        },
+        {
+          "tag": "数据开发",
+          "type": "数据",
+          "weight": 43
+        },
+        {
+          "tag": "版本控制工具SVN",
+          "type": "后端开发",
+          "weight": 42
+        },
+        {
+          "tag": "WebStorm",
+          "type": "其它",
+          "weight": 39
+        },
+        {
+          "tag": "数据安全",
+          "type": "运维/技术支持",
+          "weight": 38
+        },
+        {
+          "tag": "git",
+          "type": "后端开发",
+          "weight": 37
+        },
+        {
+          "tag": "项目负责",
+          "type": "工程/机械",
+          "weight": 34
+        },
+        {
+          "tag": "班级管理",
+          "type": "教师",
+          "weight": 32
+        },
+        {
+          "tag": "linux",
+          "type": "运维/技术支持",
+          "weight": 31
+        },
+        {
+          "tag": "金融服务",
+          "type": "金融销售",
+          "weight": 28
+        }
+      ],
+      "soft_skills": [
+        {
+          "tag": "细心"
+        },
+        {
+          "tag": "适应能力强"
+        },
+        {
+          "tag": "吃苦耐劳"
+        },
+        {
+          "tag": "学习能力"
+        },
+        {
+          "tag": "解决问题的能力"
+        }
+      ],
+      "hobbies": [],
+      "languages": [],
+      "certificates": [],
+      "awards": []
+    },
+    "stability": {
+      "average_job_time": 0,
+      "average_job_type_time": 0,
+      "average_industry_time": 0,
+      "long_job_time_num": 0,
+      "short_job_time_num": 0,
+      "job_stability": ""
+    },
+    "capacity": {
+      "education": 10,
+      "honor": 10,
+      "language": 10,
+      "management": 10,
+      "job_exp": 31,
+      "social_exp": 10
+    },
+    "predicted_pos_types": [
+      {
+        "c1": "互联网技术",
+        "c2": "后端开发",
+        "c3": "Java开发工程师",
+        "weight": 99
+      }
+    ],
+    "predicted_industries_c1": [
+      {
+        "c1": "服务业",
+        "weight": 71
+      },
+      {
+        "c1": "广告/媒体",
+        "weight": 28
+      },
+      {
+        "c1": "能源/环保/化工",
+        "weight": 0
+      },
+      {
+        "c1": "贸易/消费/制造/营运",
+        "weight": 0
+      },
+      {
+        "c1": "专业服务/教育/培训",
+        "weight": 0
+      },
+      {
+        "c1": "物流/运输",
+        "weight": 0
+      },
+      {
+        "c1": "制药/医疗",
+        "weight": 0
+      },
+      {
+        "c1": "会计/金融/银行/保险",
+        "weight": 0
+      },
+      {
+        "c1": "房地产/建筑",
+        "weight": 0
+      },
+      {
+        "c1": "计算机/互联网/通信/电子",
+        "weight": 0
+      },
+      {
+        "c1": "政府/非营利组织/其他",
+        "weight": 0
+      }
+    ],
+    "predicted_industries_c2": [
+      {
+        "c1": "服务业",
+        "c2": "娱乐/休闲/体育",
+        "weight": 69
+      },
+      {
+        "c1": "广告/媒体",
+        "c2": "文字媒体/出版",
+        "weight": 28
+      }
+    ],
+    "predicted_salary": "10-20K",
+    "highlights": [
+      {
+        "title": "技能丰富",
+        "content": "【很丰富】的【后端开发】经验：在myBatis、SpringBoot、springmvc、redis、spring、myEclipse、Eclipse、Mysql、JAVA开发、功能开发、系统开发、后端开发、区块链、软件开发、版本控制工具SVN、git等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【较丰富】的【运维/技术支持】经验：在权限管理、增删改查、Tomcat服务器、docker、数据安全、linux等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "技能丰富",
+        "content": "【较丰富】的【前端开发】经验：在Vue、layui、前端、bootstrap、JavaScript等技能上有深入的理解",
+        "type": "job_exp"
+      },
+      {
+        "title": "",
+        "content": "拥有【较丰富】的项目经验",
+        "type": "project"
+      }
+    ],
+    "risks": []
+  }
+}

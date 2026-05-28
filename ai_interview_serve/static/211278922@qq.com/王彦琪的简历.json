@@ -1,0 +1,237 @@
+{
+  "industries": [],
+  "pos_types": [
+    {
+      "tag_name": "算法工程师",
+      "tag_weight": 1.8195931005405426
+    },
+    {
+      "tag_name": "高级软件工程师",
+      "tag_weight": 0.37786288620241615
+    },
+    {
+      "tag_name": "软件工程师",
+      "tag_weight": 0.3550171959887306
+    },
+    {
+      "tag_name": "其他",
+      "tag_weight": 0.28068938019944467
+    },
+    {
+      "tag_name": "招聘经理/主管",
+      "tag_weight": 0.06
+    }
+  ],
+  "pos_tags": [
+    {
+      "tag_name": "算法工程师",
+      "tag_weight": 1.2
+    },
+    {
+      "tag_name": "负责人",
+      "tag_weight": 0.6
+    },
+    {
+      "tag_name": "人脸识别算法工程师",
+      "tag_weight": 0.2722130155563354
+    },
+    {
+      "tag_name": "机器学习算法工程师",
+      "tag_weight": 0.27175909996032716
+    },
+    {
+      "tag_name": "高级图像算法工程师",
+      "tag_weight": 0.2707997488975525
+    },
+    {
+      "tag_name": "高级算法工程师",
+      "tag_weight": 0.2699138259887695
+    },
+    {
+      "tag_name": "反作弊算法工程师",
+      "tag_weight": 0.26918132543563844
+    },
+    {
+      "tag_name": "人工智能算法工程师",
+      "tag_weight": 0.26868923664093014
+    },
+    {
+      "tag_name": "高级图像处理算法工程师",
+      "tag_weight": 0.2675644469261169
+    },
+    {
+      "tag_name": "深度学习算法工程师",
+      "tag_weight": 0.26733083724975587
+    }
+  ],
+  "skills_tags": [
+    {
+      "tag_name": "算法",
+      "tag_weight": 0.6946201241016388
+    },
+    {
+      "tag_name": "mysql",
+      "tag_weight": 0.6157345056533814
+    },
+    {
+      "tag_name": "机器学习",
+      "tag_weight": 0.607579803466797
+    },
+    {
+      "tag_name": "设计",
+      "tag_weight": 0.5756584882736206
+    },
+    {
+      "tag_name": "自然语言处理",
+      "tag_weight": 0.5612205028533935
+    },
+    {
+      "tag_name": "数据挖掘",
+      "tag_weight": 0.5391883373260499
+    },
+    {
+      "tag_name": "语音合成",
+      "tag_weight": 0.49505851268768314
+    },
+    {
+      "tag_name": "软件开发",
+      "tag_weight": 0.48141083717346195
+    },
+    {
+      "tag_name": "自动化",
+      "tag_weight": 0.4746958076953888
+    },
+    {
+      "tag_name": "测试",
+      "tag_weight": 0.4678026533126831
+    },
+    {
+      "tag_name": "github",
+      "tag_weight": 0.46336297988891606
+    },
+    {
+      "tag_name": "深度学习",
+      "tag_weight": 0.4480759620666504
+    },
+    {
+      "tag_name": "数据处理",
+      "tag_weight": 0.4215453624725342
+    },
+    {
+      "tag_name": "分布式",
+      "tag_weight": 0.3537020862102509
+    },
+    {
+      "tag_name": "javascrip",
+      "tag_weight": 0.3359560489654541
+    },
+    {
+      "tag_name": "搜索",
+      "tag_weight": 0.3243202447891236
+    },
+    {
+      "tag_name": "数据分析",
+      "tag_weight": 0.29344773292541504
+    },
+    {
+      "tag_name": "音频",
+      "tag_weight": 0.28809580802917484
+    },
+    {
+      "tag_name": "嵌入",
+      "tag_weight": 0.2213533878326416
+    },
+    {
+      "tag_name": "ielts",
+      "tag_weight": 0.18228666782379152
+    },
+    {
+      "tag_name": "采样",
+      "tag_weight": 0.15345843136310577
+    },
+    {
+      "tag_name": "逻辑设计",
+      "tag_weight": 0.1278235197067261
+    },
+    {
+      "tag_name": "flask",
+      "tag_weight": 0.10971497297286988
+    },
+    {
+      "tag_name": "存储过程",
+      "tag_weight": 0.10782569646835327
+    },
+    {
+      "tag_name": "前端",
+      "tag_weight": 0.09612725973129273
+    },
+    {
+      "tag_name": "python",
+      "tag_weight": 0.08584302067756654
+    },
+    {
+      "tag_name": "数据清洗",
+      "tag_weight": 0.08031972646713258
+    },
+    {
+      "tag_name": "运用office办公软件",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "c++/python",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "前端开发语言",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "linux开发环境",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "git代码管理",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "ai技术",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "pandas",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "c/c++程序设计",
+      "tag_weight": 0.08000000000000002
+    },
+    {
+      "tag_name": "硬件",
+      "tag_weight": 0.07823675632476806
+    },
+    {
+      "tag_name": "概念设计",
+      "tag_weight": 0.07619673609733582
+    },
+    {
+      "tag_name": "西班牙语",
+      "tag_weight": 0.07442305088043213
+    },
+    {
+      "tag_name": "ocr",
+      "tag_weight": 0.07139891386032104
+    },
+    {
+      "tag_name": "语音",
+      "tag_weight": 0.07113714218139648
+    },
+    {
+      "tag_name": "翻译",
+      "tag_weight": 0.05135696530342102
+    },
+    {
+      "tag_name": "知识库",
+      "tag_weight": 0.04369474649429322
+    }
+  ]
+}
